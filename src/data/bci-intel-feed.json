@@ -1,5 +1,447 @@
 [
   {
+    "id": "12aacff9",
+    "title": "Structural correlates of paired-pulse TMS in cognitive impairment",
+    "date": "2026-11-29",
+    "url": "hxxps://www[.]sciencedirect[.]com/science/article/pii/S1935861X26002445?dgcid=rss_sd_all",
+    "source": "Brain Stimulation",
+    "source_category": "research",
+    "summary": "Publication date: January–February 2027Source: Brain Stimulation, Volume 20, Issue 1Author(s): Miika Korhonen, Laura Säisänen, Abbe Ullgren, Jelena Hyppönen, Sara Määttä, Johanna Krüger, Annakaisa Haa",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "e1fb9e7b",
+    "title": "Effects of transcutaneous auricular vagus nerve stimulation on experimentally induced nausea in healthy adults: A double-blind randomized controlled trial",
+    "date": "2026-11-29",
+    "url": "hxxps://www[.]sciencedirect[.]com/science/article/pii/S1935861X26002469?dgcid=rss_sd_all",
+    "source": "Brain Stimulation",
+    "source_category": "research",
+    "summary": "Publication date: January–February 2027Source: Brain Stimulation, Volume 20, Issue 1Author(s): Fleur Veldman, Francesco Innocenti, Montserrat Elizalde, Daniel Keszthelyi",
+    "tags": [
+      "research"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "588f62c4",
+    "title": "From variability to synchrony: non-linear development of auditory neural responses during the first year of life",
+    "date": "2026-11-29",
+    "url": "hxxps://www[.]sciencedirect[.]com/science/article/pii/S1053811926006725?dgcid=rss_sd_all",
+    "source": "NeuroImage",
+    "source_category": "research",
+    "summary": "Publication date: 15 December 2026Source: NeuroImage, Volume 344Author(s): Eva Reisenberger, Manuel Schabus, Cristina Florea, Monika Angerer, Michaela Reimann-Ayiköz, Jasmin Preiß, Dietmar Roehm, Domi",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "7ff8fcaf",
+    "title": "Aperiodic EEG–pupil coupling during naturalistic video viewing in children and adolescents",
+    "date": "2026-11-29",
+    "url": "hxxps://www[.]frontiersin[.]org/articles/10[.]3389/fnhum[.]2026[.]1865076",
+    "source": "Frontiers Human Neuro",
+    "source_category": "research",
+    "summary": "IntroductionMultimodal physiological approaches can characterize complementary aspects of emotional processing that are not available from a single signal.MethodsWe analyzed synchronized high-density ",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "c332f74a",
+    "title": "Cyborg dementia: could structural disembodiment accelerate brain aging via loss of muscle-bone trophic signaling? A matter of perspective",
+    "date": "2026-11-29",
+    "url": "hxxps://www[.]frontiersin[.]org/articles/10[.]3389/fnhum[.]2026[.]2016031",
+    "source": "Frontiers Human Neuro",
+    "source_category": "research",
+    "summary": "Advances in brain-machine interfaces and neuroprosthetics are often framed as a path toward overcoming the biological limits of the body, with the eventual replacement of failing limbs and organs by d",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "9208466e",
+    "title": "FDA Phonetic and Orthographic Computer Analysis (POCA)",
+    "date": "2026-11-29",
+    "url": "hxxps://poca-public[.]fda[.]gov/name_search",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Article URL: https://poca-public.fda.gov/name_search Comments URL: https://news.ycombinator.com/item?id=50691425 Points: 3 # Comments: 0",
+    "tags": [
+      "regulatory",
+      "opinion"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "505efe1f",
+    "title": "OpenBot: Run a team of AI agents on your computer",
+    "date": "2026-11-29",
+    "url": "hxxps://openbot[.]run/",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Article URL: https://openbot.run/ Comments URL: https://news.ycombinator.com/item?id=50687772 Points: 1 # Comments: 0",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "3318a625",
+    "title": "French computer museum Aconit could dissapear",
+    "date": "2026-11-29",
+    "url": "hxxps://france3-regions[.]franceinfo[.]fr/auvergne-rhone-alpes/isere/grenoble/2700-ordinateurs-et-machines-historiques-en-peril-l-une-des-plus-grandes-collections-informatiques-d-europe-risque-de-disparaitre-3457349[.]html",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Article URL: https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/2700-ordinateurs-et-machines-historiques-en-peril-l-une-des-plus-grandes-collections-informatiques-d-europe-risqu",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "fa650b18",
+    "title": "Niobium Phosphide for Computer Interconnects",
+    "date": "2026-11-29",
+    "url": "hxxps://www[.]nytimes[.]com/2026/11/25/science/chips-wires-copper-niobium[.]html",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Article URL: https://www.nytimes.com/2026/11/25/science/chips-wires-copper-niobium.html Comments URL: https://news.ycombinator.com/item?id=50685134 Points: 1 # Comments: 1",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "8ef52cac",
+    "title": "Do EEG models fit users or actions? Zero-calibration BCI and limits of cross-user transfer",
+    "date": "2026-11-28",
+    "url": "hxxps://www[.]biorxiv[.]org/content/10[.]64898/2026[.]11[.]27[.]765080v1?rss=1",
+    "source": "bioRxiv Neuro",
+    "source_category": "research",
+    "summary": "A brain-computer interface (BCI) that decodes movement must be able to add commands. The gold standard is zero calibration: a new action, learned once from existing users, works for a new user who has",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "92ec682f",
+    "title": "Spatiotemporal dynamics of pulvinar-cortical coupling during human seizures with implications for neuromodulation",
+    "date": "2026-11-28",
+    "url": "hxxps://www[.]biorxiv[.]org/content/10[.]64898/2026[.]11[.]27[.]769822v1?rss=1",
+    "source": "bioRxiv Neuro",
+    "source_category": "research",
+    "summary": "Despite growing interest in the pulvinar as a neuromodulation target, its dynamic engagement in human seizure networks remains poorly characterized. We analyzed simultaneous pulvinar and cortical ster",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "2aee98df",
+    "title": "Hemodynamic responses measured with fNIRS scale with transcranial direct current stimulation intensity up to 6 mA",
+    "date": "2026-11-28",
+    "url": "hxxps://www[.]biorxiv[.]org/content/10[.]64898/2026[.]11[.]27[.]767075v1?rss=1",
+    "source": "bioRxiv Neuro",
+    "source_category": "research",
+    "summary": "Background: High-capacity (HC) technology enables tolerated transcranial direct current stimulation (tDCS) with intensities up to 6 mA, above the conventional [&le;]2 mA range. We used functional near",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "5864b72b",
+    "title": "Show HN: Lanes, computer-use agents that find your first users",
+    "date": "2026-11-28",
+    "url": "hxxps://trylanes[.]com",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Hi HN, I'm Saam. Every hour I spent on outreach was an hour I wasn't building. I figured that if a person can do GTM on a computer, a lot of computer-use agents can do it faster. So I built Lanes.You ",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "f811fcac",
+    "title": "Bipolar intracortical microstimulation expands the repertoire of neuronal activation patterns",
+    "date": "2026-11-27",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aebb67",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Objective. Intracortical microstimulation is a promising approach for sensory restoration, but its spatial selectivity is limited, and the variability of evoked percepts is influenced by current sprea",
+    "tags": [
+      "funding",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "9d5d3666",
+    "title": "Disentangling homogeneous and heterogeneous representation of human functional connectome via graph learning",
+    "date": "2026-11-27",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aebefe",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Objective. Functional connectivity analysis of functional magnetic resonance imaging (fMRI) data provides critical insight into large-scale brain organization; however, conventional approaches often i",
+    "tags": [
+      "opinion"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "eb7cffa7",
+    "title": "Long-term stability of cellular-resolution brain-computer interface recordings after stroke",
+    "date": "2026-11-27",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aec32c",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Objective. Implantable brain-computer interfaces (iBCIs) with single-neuron resolution are showing great promise for restoring mobility and communication in individuals with spinal cord injury or moto",
+    "tags": [
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "1e99f8fa",
+    "title": "Comprehensive benchmarking of EEG biomarkers for Parkinson’s disease: robustness, reliability, and clinical discriminability across multiple datasets",
+    "date": "2026-11-26",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aebe69",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Electroencephalography (EEG) provides a high-temporal-resolution, noninvasive window into some of the abnormalities underlying Parkinson’s disease (PD), yet reported electrophysiological biomarkers va",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "14037474",
+    "title": "A translational platform for brain-computer interfaces and adaptive neuromodulation: technical characterization, long-term validation, and implementation of the CorTec Brain Interchange–BCI2000 ecosystem",
+    "date": "2026-11-26",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aec198",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Objective. Adaptive neuromodulation systems and implantable brain-computer interfaces (BCIs) are promising therapies for neurological and psychiatric disorders. However, their broader translation into",
+    "tags": [
+      "product",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "914fc44b",
+    "title": "Neuralink Wins FDA Clearance for Pivotal Trial, Implantable Brain-Computer Interface Nears Market Filing - BigGo Finance",
+    "date": "2026-11-26",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMidkFVX3lxTE9mQ3ZkTTlrSkJHY3ZLTGRlUXBxa0ZfT1V4Nm1SVWYtcWFtMF9CeU14dUdXMmRhMDE1dDBzSVBqV25NNFNKMDF2U2dHWTQxdGxjVlRpVllXZmk3YmthN2M3VkIwNUdfemdidElFYngtYS1SSG1lTGc?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Neuralink Wins FDA Clearance for Pivotal Trial, Implantable Brain-Computer Interface Nears Market Filing&nbsp;&nbsp;BigGo Finance",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "5f345467",
+    "title": "Neuralink receives FDA approval to launch pivotal brain implant trial for ALS - MobiHealthNews",
+    "date": "2026-11-26",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqgFBVV95cUxNV3c3N252YjdzdTZpR3hXWkN6WnpuVUJ3Q0pmOHRnWjAxT1dXRUZCeC0wbnFpNEY5MWZHc3JPcTdDMUx4UHpVZWk5WmU2YUYyRzR6a2FsQldiSW5fUjlBU3VuTXI5WkJQNHBBN2JXUjlRT1pjUnROckNoRkFvZ1JoaDBsdnpGT3RjU210M0RYSjd0VlFiNWtuSHVYanhvYlNRcTQwbUdxY3BDdw?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "Neuralink receives FDA approval to launch pivotal brain implant trial for ALS&nbsp;&nbsp;MobiHealthNews",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "6c269ad2",
+    "title": "Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients - Engadget",
+    "date": "2026-11-26",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqAFBVV95cUxQQ1ZrSnZRTS1ndFpITTNpLVE2QVlDNkhUTkMzTWZBdmQ5ZVZlRGxMMVlzUzkwOGdjanNHeFVheFV1VlNfUXBjVkxLMElVNllIQ0hMSEVpZ21rT1p5VXdJVzEzNmxIOV9xSEhSVEg2anY5cm9WbXlGd1JWbFVkbE8tSVRtcTBoWERVZ0w1YUtmQzdoS3RLdDNtblh3OTJLX2RKYXpwaDJRNmU?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients&nbsp;&nbsp;Engadget",
+    "tags": [
+      "product",
+      "regulatory",
+      "research",
+      "clinical"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "7fae36ad",
+    "title": "Neuralink Obtains FDA Approval for ALS Brain Implant Trial - Gizmodo",
+    "date": "2026-11-26",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMikwFBVV95cUxQa3Y2SXhMQ0JNTFVidGdnVTh5VmxiRHVHanF2QkxxRktHemNmY1lWdjI5QVdOQ3BPUVBCYm84NHljOXh6RDQ4ZHBDdS1BdkNTVEx4MVJ6NmNpbVV5REVnVUlaYWszdFpuV1hWb2tqSlNfRjNCTk1DLTJmc2NHdkktdjBYVEcwQk9TRlJlQzR3bVFhbXM?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "Neuralink Obtains FDA Approval for ALS Brain Implant Trial&nbsp;&nbsp;Gizmodo",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "5cc6df80",
+    "title": "Neuralink Wins FDA Approval For Pivotal Brain Implant Trial - Dataconomy",
+    "date": "2026-11-26",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMimgFBVV95cUxPYkQ2dThTZjFPaXI2RmZVZmlNckdCZjdtUVJyS3E2OEZFY0huTDY5N19Sc01zRDNfQmR4bkJNOE56NFBuWGVhOHBUcmwxUFJ6VzJyZTR3WEdESXlFY1htbURscTdOblY2ZFlSY3dnNmZjbVhab19fRl9ZNkJWWnRWTFJSTHVrWHUxV28wVnJZVTJlZHk0NE9XMU5R?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "Neuralink Wins FDA Approval For Pivotal Brain Implant Trial&nbsp;&nbsp;Dataconomy",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "0b027d65",
+    "title": "Musk's Neuralink gets FDA approval for pivotal brain implant trial - Anadolu Ajansı",
+    "date": "2026-11-26",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqgFBVV95cUxQWWFVcXJ6cmF2T1Q4cGtyamRRZHZOTlBDMWZxb2ZLcldvV21aN2JXX1E0OXI3R09Eb2huZTd6UW9CZDZpVXdiZE9lbjg4SmwxYnk5RERzc0F4aUpzTVFDeEVhc2tBN1NoX1VHb3NvUHhQZzNEREpobENNQURPX24xbFFOSzd6QVRHdWFQYlRjQlV5VEkxVWI0OVlPdVVFdmlRaG1XRDBkc0hSdw?oc=5",
+    "source": "GN: BCI Trials",
+    "source_category": "clinical",
+    "summary": "Musk's Neuralink gets FDA approval for pivotal brain implant trial&nbsp;&nbsp;Anadolu Ajansı",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "99d81dd8",
+    "title": "Neuralink LINK: First US Pivotal BCI Trial in ALS - CASRAI",
+    "date": "2026-11-26",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMigAFBVV95cUxQSWd3b252ZzdFODY1NGNGdkdVaTNpT2RNeVVFVGlJSWlFajVwSDZLcC1TM1lNaTB6dExmSUVSRXVBZ3VzSXRJbkFRbnlpR0dia2tpZlM1bmNVdU9VczNJa2R1d2t5Wm1GS2RncFlmTk8yLVBVVGFXTVdfRGpBdFI1aQ?oc=5",
+    "source": "GN: BCI Trials",
+    "source_category": "clinical",
+    "summary": "Neuralink LINK: First US Pivotal BCI Trial in ALS&nbsp;&nbsp;CASRAI",
+    "tags": [
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "ab999213",
+    "title": "Conductive Dyes Could Turn Hair Into EEG Electrodes",
+    "date": "2026-11-25",
+    "url": "hxxps://spectrum[.]ieee[.]org/hair-dye-eeg-electroencephalography",
+    "source": "IEEE Spectrum",
+    "source_category": "research",
+    "summary": "The most common way to analyze brain signals, electroencephalography (EEG), requires sticking electrodes onto the scalp to detect electrical activity. However, a person’s hair can hinder electrode-ski",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "061c0273",
+    "title": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study | Updates - Neuralink",
+    "date": "2026-11-25",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMilgFBVV95cUxPWHRPbnJXWmYxWUZSNlBDTElZQlhhLWcxZUVHaVdkU3ZjSGpQVjBxdWNvWUZKV1FRRUh1MkVWLTNYRklyeTRqTjJRLXVnREZiZmlWWTQwMUs4UmUtczJpNV8ycFZ6TFVNOVhuQVNPbE9oRTJLazlxZlBvTTFRRWhRaUZIQ3AyOXVhUFI0MDBuZ3M4c052NFE?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study | Updates&nbsp;&nbsp;Neuralink",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "e1b8d22f",
+    "title": "Danfoss AK-SM 8xxA Series",
+    "date": "2026-11-24",
+    "url": "hxxps://www[.]cisa[.]gov/news-events/ics-advisories/icsa-26-328-03",
+    "source": "CISA ICS Advisories",
+    "source_category": "regulatory",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are aff",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "b957ebdf",
+    "title": "Neuralink secures U.S. patent for BCI that uses living neurons - MobiHealthNews",
+    "date": "2026-11-23",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMikAFBVV95cUxOb2gwZjJVcGRJSm9yaHhfUWJXMURiY1k2a1NmVDBUR2VSWWJMTzRHQUdSbDJGaU9LYmZsbmJCLVZGcGFCQnBkd3Zfa244aW5SamRFQlpDYWFHZER3LWlLUlNNVzZyVEc5VkxOWHgtNFlOSmNucGxJbjEtbjI2c1hlY0FVZm44LVBnNElGOHVaSlM?oc=5",
+    "source": "GN: Neurotech Patents",
+    "source_category": "product",
+    "summary": "Neuralink secures U.S. patent for BCI that uses living neurons&nbsp;&nbsp;MobiHealthNews",
+    "tags": [
+      "patent"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
     "id": "ea3765f3",
     "title": "Corrigendum to “Optical cortico-cortical evoked potentials reveal structural and state-dependent cortical communication” [Brain Stimul 19 (6)]",
     "date": "2026-11-22",
@@ -54,6 +496,20 @@
     ],
     "companies": [],
     "fetched": "2026-11-22"
+  },
+  {
+    "id": "a8c448a5",
+    "title": "Is privacy at stake in the age of neurotechnology? - Daily Observer",
+    "date": "2026-11-22",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiSkFVX3lxTFB6Vlowdlc1X1NzUUlFWlZHUTUxYm1QWldNaFB3ZVZRYXZmRlB3YVFjUnY3Um9GVzdPOVc3R1A5STJQLWRqOXlWQTln?oc=5",
+    "source": "GN: Neurorights",
+    "source_category": "policy",
+    "summary": "Is privacy at stake in the age of neurotechnology?&nbsp;&nbsp;Daily Observer",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
   },
   {
     "id": "c7a9e43e",
@@ -114,6 +570,35 @@
     ],
     "companies": [],
     "fetched": "2026-11-22"
+  },
+  {
+    "id": "ea598cdf",
+    "title": "Precision Science plans to double headcount as new owner funds Phoenix expansion - The Business Journals",
+    "date": "2026-11-20",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMingFBVV95cUxQWVdJYkFOUFNsU3QyOUFsNXAtcUE5bF9iRFYtUlNHc29Oei1fR0VoeHVqazVJMW4xX2EtYU4yRFNGQlZ6MmllR21jQlFwTDBubGJDOHBZemZsWGhFaVNyWjRqTUZfNkRfRTdKUXR5ZGROb2xfZUpWZ3lMWkM5bDItQ3Z1S0pfcW9VeHljVk5hemJ3WVNWNXhPYUxyQnBoZw?oc=5",
+    "source": "GN: BCI Companies",
+    "source_category": "product",
+    "summary": "Precision Science plans to double headcount as new owner funds Phoenix expansion&nbsp;&nbsp;The Business Journals",
+    "tags": [
+      "research"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "ca79e88e",
+    "title": "Science Raises $400M Series D as PRIMA Sight-Restoring Implant Eyes US Launch - Wowtale",
+    "date": "2026-11-20",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiU0FVX3lxTFB1ZDYwdWpUeXJDMzlsU2Z1U0plQVNuZ2k4ckRxNy1QN0w3anIwbVhhZDR5QnpIZE9aMDU4cHBueDFJTXJNb2hSdXplQ0dIX041R3FJ?oc=5",
+    "source": "GN: BCI Companies",
+    "source_category": "product",
+    "summary": "Science Raises $400M Series D as PRIMA Sight-Restoring Implant Eyes US Launch&nbsp;&nbsp;Wowtale",
+    "tags": [
+      "funding",
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
   },
   {
     "id": "9f29c8ee",
@@ -177,6 +662,22 @@
     "fetched": "2026-11-22"
   },
   {
+    "id": "74405c1d",
+    "title": "Science Corporation raises $400M to commercialize BCI device - MedTech Dive",
+    "date": "2026-11-18",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiogFBVV95cUxQbVVQTFUweE96YnZQcTlidHpNV0xLSUNkOHFKc3Z4R1JmaXRUY05fMXZYQkUxTF9tNXM1cGY3OURTQ2MtYm5hTHlfLVd4WHlkdkdodWRiZkJpUldEaVdMeDhzWi0xMjcyNjZ3ZVFmdW1kWEVfQlhCY3RXY1hxakNCcjZlT2dJcGJoTkpHNGtVT1J4b1FJN3hRMEZaNEFsbXkxREE?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Science Corporation raises $400M to commercialize BCI device&nbsp;&nbsp;MedTech Dive",
+    "tags": [
+      "product"
+    ],
+    "companies": [
+      "Science Corporation"
+    ],
+    "fetched": "2026-11-29"
+  },
+  {
     "id": "5263078f",
     "title": "Can Flashing Lights Slow Alzheimer’s? Only if You Start Early",
     "date": "2026-11-17",
@@ -219,6 +720,37 @@
     ],
     "companies": [],
     "fetched": "2026-11-22"
+  },
+  {
+    "id": "2a064750",
+    "title": "Bill Ackman-Backed Retina Implant Startup Science Corp. Valued at $3.5 Billion - Bloomberg",
+    "date": "2026-11-17",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMivAFBVV95cUxOdUlFZFd6LTJYWkhoclJCZHh0NWJFM2FmOHdOVzgwaWloX095b1ZTby14U0NtRXV2UElIb3ZEV2pEeDM5VV9xVXl2UGU4bHpHcFBxOC1YaVRuNzg5MDcyNkFvazFfSGJHSm5PMDkycU5hN2U3SlZkWFAtOUg2VTd5Q2FjM2lnblBVVTVKWHV6UFFTY2hvcnVLT3pUd2dsTzcwQmVZYW9Za2luUDEyTEtKeFdQdUFYbmx1WkRZZw?oc=5",
+    "source": "GN: BCI Companies",
+    "source_category": "product",
+    "summary": "Bill Ackman-Backed Retina Implant Startup Science Corp. Valued at $3.5 Billion&nbsp;&nbsp;Bloomberg",
+    "tags": [
+      "product",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "f7643229",
+    "title": "Precision Neuroscience and Team Gleason Partner to Give the ALS Community a Voice in Brain-Computer Interface Development - The Manila Times",
+    "date": "2026-11-16",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMioAJBVV95cUxPdVJIcnFxdHZ6YWhWamxCUzh1NnVmU0RZcV92R21fQ0JxcjhhYU5jOGJXVlpFSDYzQklCZlEwX3R6aGd0X0l6N0NUc3A5ZzNsQ1dmM0o2VnpZZmNNdG9SYUxhdTM5SzJYMjRkaGNoYTJ1bXgxVDBpX3ZvOE0zdWhKalJGc3l0Z29ZRVdjaVBJbXB6ZlZBVjFQajlCVFJzOThEWXRlaGtUaTB6UWZ3SnRNNnpVMEZ0YlRhN3BEbTQ4a0I5SVlSQklXQ3BmdWRSV1pWZGl2aTRNU3p4SWpoSmFTb1BiYWczTFBfNVJXY1VXRkhoYUZfR3l2OW12dmMtQnU5YW9kTG9nN0h6Y0lIYlJPYVFUVTVrYVdvX0xoQjF1Zk3SAaYCQVVfeXFMTWVnVHMyLVJCd0Q4WWZINHg2T01ieFJvbkRNLVJYQnA4a2ZOM0JxeTFvbDNjQTFyQW1pdm5JRS1LYzRPTmI2YzdicElmNnJYM3ZVQ3NaMmpkNWpWeTMyYTJMVzBYTHZwM0xZcDU2cFlsYXg0X0NPY1RrWEtER2tFRVJnaldaSXVDRWg0enF1LUMyS1NlUEhuOG02cFJxY2Z1NFhHUUhERlJhRnFsY19MWjY2QmNiamdfWEFGTUxZbDhjeEhlOW9YTEctaXppS3FxS1RQY0piNmMyR3pRMkxPWFg1WGZlUWR6YmhQWDB2UzRDWUw3cDVVeU9kcWhYNHZvRXZHTzN1QzNfYWliMU5vUDJmdXEzUnhOQ3BxOFZOX0J1OUdjSmtB?oc=5",
+    "source": "GN: BCI Companies",
+    "source_category": "product",
+    "summary": "Precision Neuroscience and Team Gleason Partner to Give the ALS Community a Voice in Brain-Computer Interface Development&nbsp;&nbsp;The Manila Times",
+    "tags": [
+      "partnership"
+    ],
+    "companies": [
+      "Precision Neuroscience"
+    ],
+    "fetched": "2026-11-29"
   },
   {
     "id": "a02c9d2b",
@@ -2335,6 +2867,22 @@
     "fetched": "2026-10-18"
   },
   {
+    "id": "6f35e266",
+    "title": "Load-Decomposition Learning Enhances Ground Reaction Force Estimation Using IMUs",
+    "date": "2026-10-01",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11718857",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Accurate estimation of ground reaction forces (GRFs) is fundamental to gait analysis and supports functional gait assessment, surgical planning, and rehabilitation. We propose a physics-learning hybri",
+    "tags": [
+      "funding",
+      "policy",
+      "opinion"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
     "id": "365395a7",
     "title": "World’s First Fully Implanted Cochlear Implant Reaches Patients",
     "date": "2026-09-30",
@@ -2349,6 +2897,35 @@
     ],
     "companies": [],
     "fetched": "2026-10-11"
+  },
+  {
+    "id": "1c9512db",
+    "title": "Evaluation of the Recognition Performance for Four-Class Fine Hand Movement Intention Under a Hybrid Action Observation and Motor Imagery Task",
+    "date": "2026-09-30",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11715829",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Decoding fine hand movement intention from electroencephalography (EEG) remains challenging due to the poorly discriminative spatial features extracted from sensorimotor areas. A novel action observat",
+    "tags": [
+      "funding",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
+  },
+  {
+    "id": "67346eab",
+    "title": "Nanopatterned Black Silicon Electrodes for High-Charge-Density Intraspinal Microstimulation",
+    "date": "2026-09-30",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11715825",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Restoring motor and sensory function after spinal cord injury (SCI) through intraspinal microstimulation (ISMS) has primarily focused on gray matter targets, while the longitudinally organized axon tr",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
   },
   {
     "id": "53dd0b26",
@@ -2397,6 +2974,20 @@
       "Precision Neuroscience"
     ],
     "fetched": "2026-11-01"
+  },
+  {
+    "id": "7bd4b42d",
+    "title": "Sensory Survey 3-D: An Open Source Utility for the Annotation of Projected Fields for Sensory Neural Interfaces",
+    "date": "2026-09-28",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11711232",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "One goal of neuroprosthetics is to restore sensation to those who have lost it due to disease or injury. This is often accomplished with electrical stimulation of nervous tissue. Common approaches to ",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
   },
   {
     "id": "f3f8bb3f",
@@ -2494,6 +3085,20 @@
       "Precision Neuroscience"
     ],
     "fetched": "2026-10-25"
+  },
+  {
+    "id": "2b81dce2",
+    "title": "Characterizing ECAP Detection Thresholds and Therapeutic Spinal Cord Stimulation Dose",
+    "date": "2026-09-25",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11711234",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Evoked Compound Action Potentials (ECAPs) have been studied for their potential use as a feedback signal for paresthesia-based spinal cord stimulation (SCS) for chronic neuropathic pain. While paresth",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
   },
   {
     "id": "eae12c49",
@@ -2930,6 +3535,20 @@
     ],
     "companies": [],
     "fetched": "2026-11-08"
+  },
+  {
+    "id": "26910ccb",
+    "title": "Boston Scientific Cyberattack Stalls Cardiac Device Supply Chain for Hospitals - Tech Times",
+    "date": "2026-08-27",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiyAFBVV95cUxPRm93emh4d05zRDh2azZfYWt1OHFqOE42RUJxWF9KRHF5QVVwU0k3UDJiQm9KN19meHdLQ2lxQlFiaUZLTmNlcUdhcnFnYmhXRHRfZXhjWXZhX29PUGlsdjF4dlJ4M2IxdUNsaGhoc2xtLW94cUtuY1ZRMlFJT2JVY3dvT3FJS0hONUFPU0k3c1YtcTFQdDExZ3NjejZtXzNtZ3d1LXJhMHNnVXQwTWNGbzVJQlEway1yOThsS3lQaDY1T3RjdFh0RA?oc=5",
+    "source": "GN: MedDevice Security",
+    "source_category": "regulatory",
+    "summary": "Boston Scientific Cyberattack Stalls Cardiac Device Supply Chain for Hospitals&nbsp;&nbsp;Tech Times",
+    "tags": [
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
   },
   {
     "id": "eb8118ce",
@@ -13626,6 +14245,21 @@
     ],
     "companies": [],
     "fetched": "2026-04-26"
+  },
+  {
+    "id": "ce065793",
+    "title": "How EU CRA and IEC 62443 impact CANopen device manufacturers - Control Design",
+    "date": "2026-03-09",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi5AFBVV95cUxPdVhfajlZU2QtNUt6UFpMXzVMQzRILWFUXzZMQUxsZHpweFRFeHl5RUJtMW1tX0tTRXVmT01pVVRYRkdrSXQxcnFpal9YMktKU1pOS1ZCVFZQTDVFbl9Vb2d3SldEaGZGcWMxeXY0cmFOWTF1OGlva3ZVSWM2MldaVDhyR2NRc0NSYUpmUnFGMXlVNzZDOGJhR1lGZllYS3M4YXVqN0ZCYjVqOTJndHpMS0FjdDlBWjQ2cnF5aDI4Q2syeUdtLUxyRWNObUhXN1VuVXJ4WC1GRHRJVlhiOGQ1UGpOMkM?oc=5",
+    "source": "GN: MedDevice Security",
+    "source_category": "regulatory",
+    "summary": "How EU CRA and IEC 62443 impact CANopen device manufacturers&nbsp;&nbsp;Control Design",
+    "tags": [
+      "product",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-11-29"
   },
   {
     "id": "4a896b34",
