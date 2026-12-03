@@ -1,6 +1,15 @@
 [
   {
     "type": "external",
+    "title": "Cyclic Brain Network Gradients in Epilepsy",
+    "date": "2026-12-03",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]03116",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.03116v1 Announce Type: new Abstract: Conventional network gradients assign a value to each node to summarize variation in brain connectivity. However, differences between these node values ",
+    "category": "research"
+  },
+  {
+    "type": "external",
     "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind - Science Daily",
     "date": "2026-12-02",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMib0FVX3lxTE0wOWtQMVQxT0ZzclhVMzk1dU82RTYyWEgxMERWNGhqMUR0MFRvMjlSanVVWFd6NElFekxnc0tqN1lvT282cVVGb3pOY1JCWURCQkdmRThHblRyS0Y1SmRxVGlJX0RBUm0wZTc2dm1jaw?oc=5",
@@ -10,12 +19,21 @@
   },
   {
     "type": "external",
-    "title": "Identifying direction and temporal weighting in predictive cognitive maps",
+    "title": "Elon Musk’s Empire Expands as Neuralink Receives a Key FDA Approval for a Brain Implant Trial. What It Means for Investors. - Barchart.com",
     "date": "2026-12-02",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]00566",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.00566v1 Announce Type: new Abstract: The successor representation (SR) describes a current state through discounted occupancy of future states. Interpreting neural data in these terms requi",
-    "category": "research"
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi9wFBVV95cUxOUnlQQjhaeTlRRkUyeUNtUnVEQ25lc3h3VDlpZEdiUTVwY0VzNUZGS19PZG9rNU9qVEJYTEpCNHJXWXhHRGs2RmIyMHRhMWtJR2lHRTNYZHNfLWVnTzhEdWpOWUJlVFJVckt3QzlGSVl5UEltcWItMTU1WndHWlJabDAtN0gxRkczUzhRYmFGTFMwMm9ibUoweVVCLURvb0RSMUpJejRWekJQanRRU09QMUViY29YOTI5VldjME12dDh5ZW1vTDEyOVpSak1HQllBdGV5ZW1DVGMtblE1aTZPZ1JqRThuX01UMTNZVU1hUUN3ZkRFV3lB?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Elon Musk’s Empire Expands as Neuralink Receives a Key FDA Approval for a Brain Implant Trial. What It Means for Investors.&nbsp;&nbsp;Barchart.com",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "FDA clears pivotal trial of Neuralink’s brain-computer interface for ALS - ALS News Today",
+    "date": "2026-12-02",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMijAFBVV95cUxPMWRTLUh4YW1QU2pZQXhOYVhZQWowWWJVLS1OMkp2aHM2eURVN250ZnFYa2hUcTNJWHBtcGZfNjJhSG5GbTVHSG1yeHhTX0hqVjY1aGJpOVdTWl9MOUJiYkZZOFB2Ymh2OWd3QVgwU3JJbVdreS1qWXVNbENRdzZoV0tqM3lPQ0dMdW04bg?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "FDA clears pivotal trial of Neuralink’s brain-computer interface for ALS&nbsp;&nbsp;ALS News Today",
+    "category": "neurotechnology"
   },
   {
     "type": "external",
@@ -24,6 +42,15 @@
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiigFBVV95cUxQa2szSlczeEg3bDQwd2paNlhmU0dIblpObEI0X0oxRDFyemNaWi1LSmNOLXBsd3g2SDI4N3VpdFM4MVVXQVFqc2lheXoxV2Jpd2pTVFAzWGlCUG15bm5CaGtvN2lDdzFrUFNkaEozTkVxbTFWc0JWdzJzZU54M01vb01TUzRQQ3RWTmc?oc=5",
     "source": "Google News — BCI",
     "summary": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race&nbsp;&nbsp;WIRED",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time - South China Morning Post",
+    "date": "2026-11-30",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMivgFBVV95cUxNOWxDdFh6M3ZyME92S0RGLUhDa29fNVpzczZKLUMyY0tGaXJfcnFzajJOMkF6dU5aY0licjUyVW5TNkhqTDV5WDliQVFaR1NBNFFVaEstTzFPclc0YkIxOUJjUFhpaVViYnZFQ29HbzdiblRrQWRUUV9USUREYWhMVnBMeFE0eHF0RVZuc3RZU3pCeEM3bW5saE5kYkZDUUhxcDNaamNsMEswSXcwYU44cnNIejhNa0ozOXJ5RG9B0gG-AUFVX3lxTE05bEN0WHozdnIwT3ZLREYtSENrb181WnNzNkotQzJjS0Zpcl9ycXNqMk4yQXp1TlpjSWJyNTJVblM2SGpMNXlYOWJBUVpHU0E0UVVoSy1PMU9yVzRiQjE5QmNQWGlpVWJidkVDb0dvN2JuVGtBZFRRX1RJRERhaExWcEx4UTR4cXRFVm5zdFlTekJ4QzdtbmxoTmRiRkNRSHFwM1pqY2wwSzBJdzBhTjhyc0h6OE1rSjM5cnlEb0E?oc=5",
+    "source": "Google News — BCI",
+    "summary": "Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time&nbsp;&nbsp;South China Morning Post",
     "category": "neurotechnology"
   },
   {
@@ -37,29 +64,11 @@
   },
   {
     "type": "external",
-    "title": "Meta AI chief Alexandr Wang made what he now calls ‘bad timing’ and ‘unadvisable’ suggestions, when he sa - The Times of India",
-    "date": "2026-11-29",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi0wJBVV95cUxPTkw3RVJ1MmZPcVRpMkxUZm8yRVkzNXBuWHNETWg4VUI0WkNDR3RHQnl0WlY1NEpzdFo2QzUyY0hzNlJTZ3NBUGZvQ291NkViREN1QjRpUEE2ay0yeXoyV2N2Y1lrX1k0TU5uZndHbmZaRDAwM3BpZ0lxMWFCa3RaSm9kYUxvaXdCT2c2blpwT0ZDd2Y4OW8xNEdDSDJaT0l3Znczak5SRllaa3N6LXpULXprYmNpdGtBQi1VX2hQZnZ6dFkyR0xqMUtRaE1HRkFBNDhmbGYzY2U1dFBib1JQWlU1ZG9tb2VKcjNDaUNJV0tzaGRia1VESDlNUm00R0tIQlZQOWNzVnRpQ1lGd0EzNTB4Ykh6enY5YUhxdWFnekZXUmVwVlRvd25VNGY4ejB2a3lFaUtvTzRWS1h5Yk41RzFvbXVQTjJuV2htbkREZUs2bnPSAdgCQVVfeXFMUDM2U2Nwa2k1WjBBY2drNHFMNGExNmcydGEyX3JDd0docDBoVzR1a1BfT19SeC1TT1FYZmcwVkpVeGpKRkF4SUJXYU5BbjVIZk53MG5EYTd3YUs5a0hLN1ZRMDUzbEltTmtxYndFNFRCbGM5ZjRUbDlBR0s1TjI1WUhLbTdaZ1lyWXB0UnZmanFrT001YWo1YzhFZi1tNXg1RjR4ZmRRU2RuaXpDbDZWempVendHOERWdjVCcEs2QnBjelNnMnZQS1NSc1NHcnRIWGE0cWJQcjNsMXQwNXdJWlVKWU0wLUIzMHp4U1BDcWxDOWZDOWRsbi1KSk54M3pLQU9KTlMyYmYxNUJYQ0ZnZVZlZ19PSnI1T01uZlAteUFjTjBxN2VCRTE0dU9uZUhNUGszeVVNay1pTE4zNkN6MF9MUXpnREtjaWhQRlNvUzVkbnBVQUczTkI?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Meta AI chief Alexandr Wang made what he now calls ‘bad timing’ and ‘unadvisable’ suggestions, when he sa&nbsp;&nbsp;The Times of India",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
     "title": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period - Nature",
     "date": "2026-11-26",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiX0FVX3lxTE1NSUE4VGxPbmVtdnhjNVo2c0FJUHh6RjNmTjB3WmNuWnhLbV9XOE9fdVpGMm5vNHNNZHNIdGxYVDBoZzhNeVhKOFZ6dG5NdWlSV2Z5OFdySzV2RnVacHN3?oc=5",
     "source": "Google News — BCI",
     "summary": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period&nbsp;&nbsp;Nature",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Neuralink Trial Participant Plays GTA 6 Through His Brain Implant - TechPowerUp",
-    "date": "2026-11-26",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiogFBVV95cUxQbXA0QnlZMzItcV9nX1g2YlNjV1FZR09kc1dPRy1kcDZ2emdRY1dPd2pDUklKU0lPQjhrdmhHY1VXWVR0dGYtS2YzVGtaQlVPRTh4Q0h5My1MYjZPeDdvSE94NW9KdjBuTFpibjFjaFdwczVDVVM5UlBpd1ROQkVMVDlaYzFFWEdtLVBrQUFha3lLVnlYZ3FrS1J1T0s1a3p5alHSAacBQVVfeXFMT0d0amwwWHRKVjlFZXlXdG81d0lLMnY0ZlFrMEctdENFM1NEd0lia1R4S3haTnhXOFJxQ0hzbkc0X1FJN3ZnN3hUa0JmNVJuTTNJM0pkZ1dzWnZ4ckg5Mml1dVdRWTQxRWpsUkdHd1hZMXUta1luX3dIa0c0NFFseWtHbTNYVGVXNWdoY3ZGbHVVbzZlR05Ob2FWdGZ2ajdrMUMwaEV2Skk?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Neuralink Trial Participant Plays GTA 6 Through His Brain Implant&nbsp;&nbsp;TechPowerUp",
     "category": "neurotechnology"
   },
   {
@@ -78,15 +87,6 @@
     "url": "hxxps://spectrum[.]ieee[.]org/hair-dye-eeg-electroencephalography",
     "source": "IEEE Spectrum",
     "summary": "The most common way to analyze brain signals, electroencephalography (EEG), requires sticking electrodes onto the scalp to detect electrical activity. However, a person’s hair can hinder electrode-ski",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Can China lead the brain-computer interface race? New standards drive next phase - South China Morning Post",
-    "date": "2026-11-23",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi3AFBVV95cUxNc3gzYUVLZFY1YzB3UlU5ajNlV3U1RDQyZU5yZU81VFBpTzl2MUItV1RUZXc0RFdzQ0FaWWFXal9fVGt6OUZydGNReXVxRExJYjN4QWhzRGVnMjd5bTJSNTRzRUE4YUw4WG1fZVZVWVNvV0pGLW5RSHBIVEJxNjFxR2J0elprSnFUVFRNUEFNcUktcGF0RnhBMzRUYmhRbTBzQldkeHlzck54ZmNRaWl6UVRFZE9fR3ZyRkNUSXNpNW9jaTNubV9kenhRcXFGTGlucEF5eGpWYXlfMW5Y0gHcAUFVX3lxTE9aYmRjRnBCUnM3Sm5hUmxkcHcwZ2FqbHhJemxJZDNPVzJzT1U5NE54eDVmM3F6cmI2MnNPdTN0MmotZUtqbTUyMnowZE5Pbkw2Wlh3MGdrT0trRkU1clVTUnptRWZXdzY3REVtaFlsV0s0ZFM0RDNDSXdYbzc1aFJ0c0I3LThpajJ0czVMVGthVjF0eUJFb3d2MVBFdDliM3A4NWNSU1UxaW9McmFyTy1ZcGNEU0dzdWd1NGRSUl9xUk45WmhyRmJwZ0Z2eHpUcVNiM0pYU2tmNEV0WUE?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Can China lead the brain-computer interface race? New standards drive next phase&nbsp;&nbsp;South China Morning Post",
     "category": "neurotechnology"
   },
   {
@@ -151,50 +151,5 @@
     "source": "Google News — Neural Startups",
     "summary": "Post-2000s Tsinghua doctoral student launches a \"neural interface\" startup: turning human muscle reactions into tokens&nbsp;&nbsp;eu.36kr.com",
     "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "All the World's Neural Data, No Common Rule - Davis Wright Tremaine",
-    "date": "2026-05-28",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMipwFBVV95cUxNSzZsakgxaUlpX0ZBZHV2d2s5NVQzUmQ5OGtLV09VWUdXWEc4d21BZnIzMzNKdGJ3aloyTUVZbjBudXplSkRfV3JXczN4RWJ6N3dXR1RENU9pR0dNcmRobTgtaE83SERyVm45SklOQ1FJOXZfQ0hOTGZSX1ZoY3lYM2ZyYXAzSmh2NFV0QXBfUHdzdW80Q0ZMc0MxRzc5M1Q1NVR4cDZFSQ?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "All the World's Neural Data, No Common Rule&nbsp;&nbsp;Davis Wright Tremaine",
-    "category": "neuroethics"
-  },
-  {
-    "type": "external",
-    "title": "AI-powered military neurotech: Mind enhancement or control? - Institute for National Strategic Studies (INSS)",
-    "date": "2026-01-26",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi0wFBVV95cUxPRkVaRGVUZUV6ZlNZOWpHanZxdVZFTzRvaDBoWUJySkM5S3JmVXJ6TC1hRmtNeHFIb0JsTTZobmRjRjU0dlpIVjRJTDJsRXAtZnFuMUoxcndxTU1DM0pzV0xveHJ3WloycVBsVmx2VzJzY3J5TzNaNDJ1blh0ZDBuNERaM2hwMUM0S3JDa3F3dWV5MkZSWUtybHNFSmdwcDRaUnl5ZHVWeDJqaUJrTlROdzZ4cW56UEkwblpiY3dVUkVVYTJmNzJxaDY1MlFvT3JVOG04?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "AI-powered military neurotech: Mind enhancement or control?&nbsp;&nbsp;Institute for National Strategic Studies (INSS)",
-    "category": "neuroethics"
-  },
-  {
-    "type": "external",
-    "title": "When Thought Becomes Data: The MIND Act and the Coming Debate Over Neurotechnology - CSIS | Center for Strategic and International Studies",
-    "date": "2025-11-04",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMipgFBVV95cUxPanNMOEN0Yy16RElvSXJjMk4zR25qd2tGQXhDZDI2cmo0Yk5kSmZNQXJfSnhQb0tOdUJUY3BOQlc0akVlOGZ5aGpBekVWd0NNV1R6enN5Q0RVRnFKX2JhSWRuVVA2MUNkNHJOd0k4NjRLdjZtVUxkZlluWFVUNU0zN21VajFiOW9Udl9aTjhTQ1dkSEphZTAtWVR5MU5ZalQySDdJWTFB?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "When Thought Becomes Data: The MIND Act and the Coming Debate Over Neurotechnology&nbsp;&nbsp;CSIS | Center for Strategic and International Studies",
-    "category": "neuroethics"
-  },
-  {
-    "type": "external",
-    "title": "Senators ask FTC to study neurotechnology's promises, implications - IAPP",
-    "date": "2025-10-03",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMikwFBVV95cUxNS3FBelpMZGNUWExYbEtEQzZtLXNYRGJnRjhsNjFTYTRrMHpMYW9iU2ZlM3JqM3BBendfblNmNHVNUURrNG4xNzlRNU1xLWN5ZmIzNVJSR1JBRTFBclU5NHFQMTUxLVQ2OEY4bVJJS3VRRFVFcm95NEZpbTRtY1lhWDdBdmJydTI2MHBLNVJvVkxUS0E?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "Senators ask FTC to study neurotechnology's promises, implications&nbsp;&nbsp;IAPP",
-    "category": "neuroethics"
-  },
-  {
-    "type": "external",
-    "title": "Mind over Machine: Navigating the Legal and Ethical Frontier of Neurotech - Petrie-Flom Center",
-    "date": "2025-02-27",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiuwFBVV95cUxPN0RJTWI5UzFiUUxSbnFfZFh0RUdQYkw0LUJDTkctc21sNFUteENfTHFBZk1lSnpVaW42NWJ2a3VmaHlDQ2xiR0VLWDVBVnBpNWV4UWQ2UDVualBoQTlkTkpiYWo4V0J3Wmo5SkhSQ2JmUFg1em5zLVlNQ0Z6dXJtenhObDR2a0dQMUFCQXJ0cDFiUXpnYWFmNDdhNXBlT1laUGhlNFB3cV81UzJYc3UtaDR4S1BfRVhQek0w?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "Mind over Machine: Navigating the Legal and Ethical Frontier of Neurotech&nbsp;&nbsp;Petrie-Flom Center",
-    "category": "neuroethics"
   }
 ]
