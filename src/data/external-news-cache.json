@@ -1,12 +1,66 @@
 [
   {
     "type": "external",
-    "title": "Cyclic Brain Network Gradients in Epilepsy",
-    "date": "2026-12-03",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]03116",
+    "title": "Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant - The University of North Carolina at Chapel Hill",
+    "date": "2026-12-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiZEFVX3lxTFB2TlMzc3RLLXpBUUVkOG9zeVBTNS1RcTRnbnQ0ZGg4YVVfNkNDN2xKYTlUOWZ4emdoWFBzYXVCZ3pLeE1uT0pqT3p6RVVGNk9ja09PaWxGejQtQnNRNDdaTV9MNHk?oc=5",
+    "source": "Google News — BCI",
+    "summary": "Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant&nbsp;&nbsp;The University of North Carolina at Chapel Hill",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces - PCMag",
+    "date": "2026-12-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiowFBVV95cUxOdzJyanhGdkJlYzMyZFc3VnVTT3RjRWJEUFBQQWF2TnJNRmxyLTVhRVVxY3Z1eVg2MERnYkxWcG1QUExsRnotUGhYUC1QQ2pxWmRlc1ZKOTg2aUVpUzJkOUZmdjY1QTNYeEQyYjN4SkxwM1N1NTJVcDlYMEpnNHBSNHN6NHZFenhQZnRJQWEwYTBlTDY0VGFSU0R5OURtUFZvSnRF?oc=5",
+    "source": "Google News — Neural Startups",
+    "summary": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces&nbsp;&nbsp;PCMag",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Brain-interface startup Alljoined files for $18.7M raise - Dealroom",
+    "date": "2026-12-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMikwFBVV95cUxOTl9hNXo0RmZkUGcwZER1NzdMV25Wb0JxNDdoNzJURnFSWmZzX25jdEFfR0VXQkMta3ZwazVoWV9LUU1fRnBTY3BZNU9SWjhDblA1MUZGeFRYUFJabTJGdW9RcnJXd0NhS09ERlNVSWszNm1pNkZ1bHU0MEJOcXZvLW5tOVJCcF9xMThDeTJKdzdTSFU?oc=5",
+    "source": "Google News — Neural Startups",
+    "summary": "Brain-interface startup Alljoined files for $18.7M raise&nbsp;&nbsp;Dealroom",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+    "date": "2026-12-04",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]05765",
     "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.03116v1 Announce Type: new Abstract: Conventional network gradients assign a value to each node to summarize variation in brain connectivity. However, differences between these node values ",
+    "summary": "arXiv:2612.05765v1 Announce Type: new Abstract: For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogene",
     "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
+    "date": "2026-12-04",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]05334",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.05334v1 Announce Type: cross Abstract: Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as ",
+    "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "Neuralink gets FDA approval for its brain implant trial - Audacy",
+    "date": "2026-12-03",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMilwFBVV95cUxPaTFzRW5FeE40UXdBb0pKVVVZbkExN2dBQkJGc2w5RXFsVUlZaUhYZTlqQzZZdS1PX09UVVdLTlFRU0czWU55bFM2MndWdWJDUFBSTkFZRTBsaHdJQ1JzZklaVUxLZDdQb3ZmMjJ5MlgzUWE5ZjcyZ3N0ZzNUdkh3ZklOWDdKS3Ywc0R0V0hFekhSTmYyZkQ4?oc=5",
+    "source": "Google News — BCI",
+    "summary": "Neuralink gets FDA approval for its brain implant trial&nbsp;&nbsp;Audacy",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "New brain-computer interface lets users control a video game with their thoughts - The Brighter Side of News",
+    "date": "2026-12-03",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiuwFBVV95cUxNSTdwWnVXMXp0blJVbjhWSTBKeFduOEFFQWRyRTc5YjBnYmwya3pBdlJfY3hnMVVZU1U0ajNFRlpWRDhpdDNyNHFRVXNOUWx4UFphTDlFMk84Sy0ySFEzY2pRU0ducDJ2YmhwTWdCRm02MUNjNjdTT1YyUXhtLXJ6cnRINlBoeklGaWRuQ0UtVHBNcXdFRUVUT3VEb0xISWZoSkVkTEtSNlNES0F1SzRRSWJ1QnFqcUk3RGVj?oc=5",
+    "source": "Google News — BCI",
+    "summary": "New brain-computer interface lets users control a video game with their thoughts&nbsp;&nbsp;The Brighter Side of News",
+    "category": "neurotechnology"
   },
   {
     "type": "external",
@@ -15,15 +69,6 @@
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMib0FVX3lxTE0wOWtQMVQxT0ZzclhVMzk1dU82RTYyWEgxMERWNGhqMUR0MFRvMjlSanVVWFd6NElFekxnc0tqN1lvT282cVVGb3pOY1JCWURCQkdmRThHblRyS0Y1SmRxVGlJX0RBUm0wZTc2dm1jaw?oc=5",
     "source": "Google News — BCI",
     "summary": "Yale scientists develop brain-computer interface that lets you play video games with your mind&nbsp;&nbsp;Science Daily",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Elon Musk’s Empire Expands as Neuralink Receives a Key FDA Approval for a Brain Implant Trial. What It Means for Investors. - Barchart.com",
-    "date": "2026-12-02",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi9wFBVV95cUxOUnlQQjhaeTlRRkUyeUNtUnVEQ25lc3h3VDlpZEdiUTVwY0VzNUZGS19PZG9rNU9qVEJYTEpCNHJXWXhHRGs2RmIyMHRhMWtJR2lHRTNYZHNfLWVnTzhEdWpOWUJlVFJVckt3QzlGSVl5UEltcWItMTU1WndHWlJabDAtN0gxRkczUzhRYmFGTFMwMm9ibUoweVVCLURvb0RSMUpJejRWekJQanRRU09QMUViY29YOTI5VldjME12dDh5ZW1vTDEyOVpSak1HQllBdGV5ZW1DVGMtblE1aTZPZ1JqRThuX01UMTNZVU1hUUN3ZkRFV3lB?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Elon Musk’s Empire Expands as Neuralink Receives a Key FDA Approval for a Brain Implant Trial. What It Means for Investors.&nbsp;&nbsp;Barchart.com",
     "category": "neurotechnology"
   },
   {
@@ -37,38 +82,20 @@
   },
   {
     "type": "external",
+    "title": "Elon Musk’s Empire Expands as Neuralink Receives a Key FDA Approval for a Brain Implant Trial. What It Means for Investors. - Barchart.com",
+    "date": "2026-12-02",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi9wFBVV95cUxOUnlQQjhaeTlRRkUyeUNtUnVEQ25lc3h3VDlpZEdiUTVwY0VzNUZGS19PZG9rNU9qVEJYTEpCNHJXWXhHRGs2RmIyMHRhMWtJR2lHRTNYZHNfLWVnTzhEdWpOWUJlVFJVckt3QzlGSVl5UEltcWItMTU1WndHWlJabDAtN0gxRkczUzhRYmFGTFMwMm9ibUoweVVCLURvb0RSMUpJejRWekJQanRRU09QMUViY29YOTI5VldjME12dDh5ZW1vTDEyOVpSak1HQllBdGV5ZW1DVGMtblE1aTZPZ1JqRThuX01UMTNZVU1hUUN3ZkRFV3lB?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Elon Musk’s Empire Expands as Neuralink Receives a Key FDA Approval for a Brain Implant Trial. What It Means for Investors.&nbsp;&nbsp;Barchart.com",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
     "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race - WIRED",
     "date": "2026-12-01",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiigFBVV95cUxQa2szSlczeEg3bDQwd2paNlhmU0dIblpObEI0X0oxRDFyemNaWi1LSmNOLXBsd3g2SDI4N3VpdFM4MVVXQVFqc2lheXoxV2Jpd2pTVFAzWGlCUG15bm5CaGtvN2lDdzFrUFNkaEozTkVxbTFWc0JWdzJzZU54M01vb01TUzRQQ3RWTmc?oc=5",
     "source": "Google News — BCI",
     "summary": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race&nbsp;&nbsp;WIRED",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time - South China Morning Post",
-    "date": "2026-11-30",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMivgFBVV95cUxNOWxDdFh6M3ZyME92S0RGLUhDa29fNVpzczZKLUMyY0tGaXJfcnFzajJOMkF6dU5aY0licjUyVW5TNkhqTDV5WDliQVFaR1NBNFFVaEstTzFPclc0YkIxOUJjUFhpaVViYnZFQ29HbzdiblRrQWRUUV9USUREYWhMVnBMeFE0eHF0RVZuc3RZU3pCeEM3bW5saE5kYkZDUUhxcDNaamNsMEswSXcwYU44cnNIejhNa0ozOXJ5RG9B0gG-AUFVX3lxTE05bEN0WHozdnIwT3ZLREYtSENrb181WnNzNkotQzJjS0Zpcl9ycXNqMk4yQXp1TlpjSWJyNTJVblM2SGpMNXlYOWJBUVpHU0E0UVVoSy1PMU9yVzRiQjE5QmNQWGlpVWJidkVDb0dvN2JuVGtBZFRRX1RJRERhaExWcEx4UTR4cXRFVm5zdFlTekJ4QzdtbmxoTmRiRkNRSHFwM1pqY2wwSzBJdzBhTjhyc0h6OE1rSjM5cnlEb0E?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time&nbsp;&nbsp;South China Morning Post",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Neuralink receives FDA go-ahead for pivotal brain implant trial - MassDevice",
-    "date": "2026-11-30",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMilgFBVV95cUxORVByeXQ4Z2huNlZpbGROOWxrV0p3dDdlZFlPdWxIb05hOWlZd0ZweFFrUEp0R0pabWUyLU84d3pVeG5uWEh5LWktR0F0R0F1WEFIWFVnb21XVWhnbnhhY2UyeVdNWjJNVDhqTWptSDl1V09uTWtZSW1Cc0RkWkRFX1kyeTRKNTh1UHdja1pDUzdBZTlkZXc?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Neuralink receives FDA go-ahead for pivotal brain implant trial&nbsp;&nbsp;MassDevice",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period - Nature",
-    "date": "2026-11-26",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiX0FVX3lxTE1NSUE4VGxPbmVtdnhjNVo2c0FJUHh6RjNmTjB3WmNuWnhLbV9XOE9fdVpGMm5vNHNNZHNIdGxYVDBoZzhNeVhKOFZ6dG5NdWlSV2Z5OFdySzV2RnVacHN3?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period&nbsp;&nbsp;Nature",
     "category": "neurotechnology"
   },
   {
@@ -100,24 +127,6 @@
   },
   {
     "type": "external",
-    "title": "Brain-computer interfaces: A new voice for people with paralysis - Medical Xpress",
-    "date": "2026-11-14",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiiwFBVV95cUxQbW1DSGdoRUFyMm9kRjVWUjdQVU9lMzBLVnVUOUU5YWNRZHB2YTE1SG91SWx1b0tZYUVUMWZ6SGhtQkpsYjVKbTNtUndUcnBZMFdmX1NpNVNSd3g0aFlrUjFadjVPWHpvN1RxZ0VzcHRMS3ZjdWVIMDNDYWowaHAxalh2RU40T3UzSnNv?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Brain-computer interfaces: A new voice for people with paralysis&nbsp;&nbsp;Medical Xpress",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "U.K. Startup Demonstrates Controlling Drones via Brain Signals - National Defense Magazine",
-    "date": "2026-10-26",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMivAFBVV95cUxQVk5HcW1BNjY2M295M1k4YjFSNl9jS09WZ0ZSUktPU1ZVRDYxMVMwNEdib0g2QmU0UzlTZThWRGRDSWFfck9Id1RfTFNBcGZLOElIaV9nbUFWT3dJZkVpd2g3WGFpazNiUWlScEJ4TE1hZlI5a21CUGlDdkJHTDNLaXdKT1pDOGdSN3RFTHo3SmpkWTJ3X25SWHlwLUtRemNCd1JBRkpMMWoxMVhrOExWSzJCRmxXNGRENzVYYg?oc=5",
-    "source": "Google News — Neural Startups",
-    "summary": "U.K. Startup Demonstrates Controlling Drones via Brain Signals&nbsp;&nbsp;National Defense Magazine",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
     "title": "A New Neurotech Startup Launches to Rival Sam Altman’s Merge Labs - WIRED",
     "date": "2026-10-06",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiiAFBVV95cUxPZHdGc3pUdVhTQWdlTFRnSXl5VmVTZFR1NlpnRmVuVHJ4dzhrbkZ3dWw5QXZaOXA5WUI1Q1dEN0ItNmN6c0huU2kyMW4zZWNXNktYUEg5QVo2aWlfZXNWU2FtZjgxb0ZtTkxiNDdsM3BkZ01Fa1hFLW5WMkhLanhaSzVrWW91eXp0?oc=5",
@@ -136,20 +145,56 @@
   },
   {
     "type": "external",
-    "title": "Butterfly Network, Merge Labs partner on ultrasound brain-computer interfaces - MobiHealthNews",
-    "date": "2026-09-03",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMirgFBVV95cUxOLXpXNkJyYkhncDE1N3lYTGg3Tk5kd2tocGVjaDdaR21jcDQ3TXpVZ3BZQVdiVEFmelEtM1A0dVNXVDB6MG5wSjEtUlZlN2FmeW8xT0taLUN3ODZ3YmJHWXdmakVGUDlMLTVFd21vamRTdVlSZkd0bk13RDVUTVFhZ2QwVHlqaFlscmJldkxBeURMSUtBNV9JOVRZMkViRVVNM2pxUFlXS0xyZUM2X2c?oc=5",
-    "source": "Google News — Neural Startups",
-    "summary": "Butterfly Network, Merge Labs partner on ultrasound brain-computer interfaces&nbsp;&nbsp;MobiHealthNews",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
     "title": "Post-2000s Tsinghua doctoral student launches a \"neural interface\" startup: turning human muscle reactions into tokens - eu.36kr.com",
     "date": "2026-08-23",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiU0FVX3lxTFBLOXdWeEQ1NlF3MlNyVDJmSTFxdHdxbkRzRkV1dFdVUlBYcThRbkgwQU15MExOLThCbm1PTG5NdlpCQ3o4ekc4cFhiVC16UWpKVjJr?oc=5",
     "source": "Google News — Neural Startups",
     "summary": "Post-2000s Tsinghua doctoral student launches a \"neural interface\" startup: turning human muscle reactions into tokens&nbsp;&nbsp;eu.36kr.com",
     "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Would you trust your boss with data about your brain? California moves to regulate neurotech - CalMatters",
+    "date": "2026-08-10",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMimwFBVV95cUxNSlR3UERFeVEtdWVqVHFfR19fUldCYTB4RXFXSVBqUkFZSVgtMG1oMF9PNV9scU5VRnAtdDFobmVjeDcydWR0MXhGLU5KT2pGdERMWVFCYVpoM1B2VC1xSEt0R2tMdkxja2RaaVl3TWpEZGVaTmdTdFB4TUVLU3dMdWlPa2hqak1CUWZyeUdqMmpFbnZ4TVk0aXBucw?oc=5",
+    "source": "Google News — MIND Act",
+    "summary": "Would you trust your boss with data about your brain? California moves to regulate neurotech&nbsp;&nbsp;CalMatters",
+    "category": "neuroethics"
+  },
+  {
+    "type": "external",
+    "title": "Safeguarding Neural Data - Neurology® Journals",
+    "date": "2026-04-30",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiakFVX3lxTE1NTzE3XzVPMjd4MXB3dkZCbDRzMTNSNUpLRE96MWNaeFpuNkFhMkRaV1hDZnFBSG9hOVNPQ3dFcXhjSG5nNnd1cVdBQzg2M3c3TDlaMzU0RnNZRlZhdm1fZS1SMlg1NDhNM3c?oc=5",
+    "source": "Google News — MIND Act",
+    "summary": "Safeguarding Neural Data&nbsp;&nbsp;Neurology® Journals",
+    "category": "neuroethics"
+  },
+  {
+    "type": "external",
+    "title": "Law, neuroscience, and authenticity by design: protecting users’ minds in the digital sphere - Frontiers",
+    "date": "2026-03-25",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMikgFBVV95cUxQZUFUOVBDMW1iS2JjRlQ0cV9zaktfTkhTWlNUTHVYbWVGVGlGYlhfY3VtUGRUbXpLbjNORWloaWVYRGxjeVVWcnBJWFFzNUFGd3JrWi1HWHFZaFVhcV9xS2N0aEttUlFoX09JeEg4QmQtcWVpbWhQdDZYR1cwUTl3OE51RDF1NVBvT3ZkYlROR2JEZw?oc=5",
+    "source": "Google News — MIND Act",
+    "summary": "Law, neuroscience, and authenticity by design: protecting users’ minds in the digital sphere&nbsp;&nbsp;Frontiers",
+    "category": "neuroethics"
+  },
+  {
+    "type": "external",
+    "title": "When Thought Becomes Data: The MIND Act and the Coming Debate Over Neurotechnology - CSIS | Center for Strategic and International Studies",
+    "date": "2025-11-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMipgFBVV95cUxPanNMOEN0Yy16RElvSXJjMk4zR25qd2tGQXhDZDI2cmo0Yk5kSmZNQXJfSnhQb0tOdUJUY3BOQlc0akVlOGZ5aGpBekVWd0NNV1R6enN5Q0RVRnFKX2JhSWRuVVA2MUNkNHJOd0k4NjRLdjZtVUxkZlluWFVUNU0zN21VajFiOW9Udl9aTjhTQ1dkSEphZTAtWVR5MU5ZalQySDdJWTFB?oc=5",
+    "source": "Google News — MIND Act",
+    "summary": "When Thought Becomes Data: The MIND Act and the Coming Debate Over Neurotechnology&nbsp;&nbsp;CSIS | Center for Strategic and International Studies",
+    "category": "neuroethics"
+  },
+  {
+    "type": "external",
+    "title": "U.S. Senators Propose \"MIND Act\" to Study and Recommend National Standards for Protecting Consumers' Neural Data - Davis Wright Tremaine",
+    "date": "2025-10-15",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMipgFBVV95cUxPR0g3MFdtRG5ZekMyUFlxbXEzVkJ3SVJ5c2hqTTlIRHVyb0lNc2NzRTdSN3VYT2NNSl9VQ043b3l1ei1aZEpkajNiU1FRY2tYb3hBWE9IOUVmRVoxZTh2bzM0MGRTa00yeDFVT2d5c21aa1VJRFJzNExhRVlvTl9TejNKaFB5eHEwTUd2eHFQcHlKTWhtWHJseWxFNmU0aWJvZGZzSVh3?oc=5",
+    "source": "Google News — MIND Act",
+    "summary": "U.S. Senators Propose \"MIND Act\" to Study and Recommend National Standards for Protecting Consumers' Neural Data&nbsp;&nbsp;Davis Wright Tremaine",
+    "category": "neuroethics"
   }
 ]
