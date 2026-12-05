@@ -1,6 +1,24 @@
 [
   {
     "type": "external",
+    "title": "Neuralink just got its biggest FDA green light yet. Here's how the brain chip actually works - Yahoo",
+    "date": "2026-12-05",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMihgFBVV95cUxNb1lidGlPeXVlYUtvdHlUR0ExdkN6Z3ZEbjNYTWlBZ29CWWRXNW9UZ1RxdTBEcDhnclVZZzJ0aC1GTnBCcVhsRDhEVHZRMHV6ejUyeWVoYk81NVdoejd0aUZWNVBvSkYwanNRTmt6azlPckhmX3JLR2hMZTlKOFh0UXpROFBOZw?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Neuralink just got its biggest FDA green light yet. Here's how the brain chip actually works&nbsp;&nbsp;Yahoo",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces - PCMag Middle East",
+    "date": "2026-12-05",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMisAFBVV95cUxPNUhmSjdyNUFDbXlEdGc4VmVycDBhTmhfVFlQSGJuOHVQaXZ2QzhDdkJNLS1SUDN5TzVwSjJoVURBbFNmR1pHS01WLUoxUHNaU2txWnN3SGxaZVV0WkNFeHNXdm5qdy04dVRMMVhHOFNKaEVndXlCLWtKWjNYX3RSenI2OVdBYVhTakUtV1NRUUJGemlVUFN4YXROX2Z2UWt3Y1h0eXFrcERUU1Boc2pTUg?oc=5",
+    "source": "Google News — Neural Startups",
+    "summary": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces&nbsp;&nbsp;PCMag Middle East",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
     "title": "Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant - The University of North Carolina at Chapel Hill",
     "date": "2026-12-04",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiZEFVX3lxTFB2TlMzc3RLLXpBUUVkOG9zeVBTNS1RcTRnbnQ0ZGg4YVVfNkNDN2xKYTlUOWZ4emdoWFBzYXVCZ3pLeE1uT0pqT3p6RVVGNk9ja09PaWxGejQtQnNRNDdaTV9MNHk?oc=5",
@@ -10,11 +28,11 @@
   },
   {
     "type": "external",
-    "title": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces - PCMag",
+    "title": "Initiative to develop brain-computer interfaces receives $15 million in federal funding - Princeton Engineering",
     "date": "2026-12-04",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiowFBVV95cUxOdzJyanhGdkJlYzMyZFc3VnVTT3RjRWJEUFBQQWF2TnJNRmxyLTVhRVVxY3Z1eVg2MERnYkxWcG1QUExsRnotUGhYUC1QQ2pxWmRlc1ZKOTg2aUVpUzJkOUZmdjY1QTNYeEQyYjN4SkxwM1N1NTJVcDlYMEpnNHBSNHN6NHZFenhQZnRJQWEwYTBlTDY0VGFSU0R5OURtUFZvSnRF?oc=5",
-    "source": "Google News — Neural Startups",
-    "summary": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces&nbsp;&nbsp;PCMag",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiygFBVV95cUxOeVFVdDIybWtBeDBveU4zV2RRTkVzV21vN1V3VkoxbVpRTV9CYkVoM2c4SU5GTFhjbmozamtaSzFQY19jOHQ0dlUyQ09pdW5YRm1Nc1lQQWN0WnBvYm05U0haSTBLY0RXNW1ocm9VejFjQXh2NDB2OFl0QnNwM0l5b3dvMHYtUy1xRnIwTzVqWExhdmt3R2xacG04TVhMbTNNOWFCZUxIUElSSmZVTkFGMDQycFdlYm9DNmlDTHR5YUwwOVlnUU0tVzFR?oc=5",
+    "source": "Google News — BCI",
+    "summary": "Initiative to develop brain-computer interfaces receives $15 million in federal funding&nbsp;&nbsp;Princeton Engineering",
     "category": "neurotechnology"
   },
   {
@@ -28,38 +46,20 @@
   },
   {
     "type": "external",
-    "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
-    "date": "2026-12-04",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]05765",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.05765v1 Announce Type: new Abstract: For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogene",
-    "category": "research"
-  },
-  {
-    "type": "external",
-    "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
-    "date": "2026-12-04",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]05334",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.05334v1 Announce Type: cross Abstract: Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as ",
-    "category": "research"
+    "title": "New brain-computer interface lets users control a video game with their thoughts - The Brighter Side of News",
+    "date": "2026-12-03",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiuwFBVV95cUxNSTdwWnVXMXp0blJVbjhWSTBKeFduOEFFQWRyRTc5YjBnYmwya3pBdlJfY3hnMVVZU1U0ajNFRlpWRDhpdDNyNHFRVXNOUWx4UFphTDlFMk84Sy0ySFEzY2pRU0ducDJ2YmhwTWdCRm02MUNjNjdTT1YyUXhtLXJ6cnRINlBoeklGaWRuQ0UtVHBNcXdFRUVUT3VEb0xISWZoSkVkTEtSNlNES0F1SzRRSWJ1QnFqcUk3RGVj?oc=5",
+    "source": "Google News — BCI",
+    "summary": "New brain-computer interface lets users control a video game with their thoughts&nbsp;&nbsp;The Brighter Side of News",
+    "category": "neurotechnology"
   },
   {
     "type": "external",
     "title": "Neuralink gets FDA approval for its brain implant trial - Audacy",
     "date": "2026-12-03",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMilwFBVV95cUxPaTFzRW5FeE40UXdBb0pKVVVZbkExN2dBQkJGc2w5RXFsVUlZaUhYZTlqQzZZdS1PX09UVVdLTlFRU0czWU55bFM2MndWdWJDUFBSTkFZRTBsaHdJQ1JzZklaVUxLZDdQb3ZmMjJ5MlgzUWE5ZjcyZ3N0ZzNUdkh3ZklOWDdKS3Ywc0R0V0hFekhSTmYyZkQ4?oc=5",
-    "source": "Google News — BCI",
+    "source": "Google News — Neuralink",
     "summary": "Neuralink gets FDA approval for its brain implant trial&nbsp;&nbsp;Audacy",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "New brain-computer interface lets users control a video game with their thoughts - The Brighter Side of News",
-    "date": "2026-12-03",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiuwFBVV95cUxNSTdwWnVXMXp0blJVbjhWSTBKeFduOEFFQWRyRTc5YjBnYmwya3pBdlJfY3hnMVVZU1U0ajNFRlpWRDhpdDNyNHFRVXNOUWx4UFphTDlFMk84Sy0ySFEzY2pRU0ducDJ2YmhwTWdCRm02MUNjNjdTT1YyUXhtLXJ6cnRINlBoeklGaWRuQ0UtVHBNcXdFRUVUT3VEb0xISWZoSkVkTEtSNlNES0F1SzRRSWJ1QnFqcUk3RGVj?oc=5",
-    "source": "Google News — BCI",
-    "summary": "New brain-computer interface lets users control a video game with their thoughts&nbsp;&nbsp;The Brighter Side of News",
     "category": "neurotechnology"
   },
   {
@@ -76,7 +76,7 @@
     "title": "FDA clears pivotal trial of Neuralink’s brain-computer interface for ALS - ALS News Today",
     "date": "2026-12-02",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMijAFBVV95cUxPMWRTLUh4YW1QU2pZQXhOYVhZQWowWWJVLS1OMkp2aHM2eURVN250ZnFYa2hUcTNJWHBtcGZfNjJhSG5GbTVHSG1yeHhTX0hqVjY1aGJpOVdTWl9MOUJiYkZZOFB2Ymh2OWd3QVgwU3JJbVdreS1qWXVNbENRdzZoV0tqM3lPQ0dMdW04bg?oc=5",
-    "source": "Google News — Neuralink",
+    "source": "Google News — BCI",
     "summary": "FDA clears pivotal trial of Neuralink’s brain-computer interface for ALS&nbsp;&nbsp;ALS News Today",
     "category": "neurotechnology"
   },
@@ -94,17 +94,8 @@
     "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race - WIRED",
     "date": "2026-12-01",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiigFBVV95cUxQa2szSlczeEg3bDQwd2paNlhmU0dIblpObEI0X0oxRDFyemNaWi1LSmNOLXBsd3g2SDI4N3VpdFM4MVVXQVFqc2lheXoxV2Jpd2pTVFAzWGlCUG15bm5CaGtvN2lDdzFrUFNkaEozTkVxbTFWc0JWdzJzZU54M01vb01TUzRQQ3RWTmc?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race&nbsp;&nbsp;WIRED",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Neuralink Gets Clearance for Brain-Implant Trial in ALS Patients - Bloomberg.com",
-    "date": "2026-11-25",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMitgFBVV95cUxPQWN4ZHluMUFFcjNHN25ObnNSTmIxREtLTUZibEd2dmp2dGhkU2hMY2hwMEY5Z3FHT3R6b2g0eGdvVENyT1gtdVBWUFJ3ZHBZTU5DSHRQLS1lNzlPeHlxckVkM1ZHWkJuMmp4UXE5YkNCZEdDQXZ2ekRnUVg4R2xqemdHcDBkZTRxRF9OY1B6RW1weUlGQ28xWm1NTXlUOFpGOVNDMU9TVDFSNU81dXQwZ1NaZTFXUQ?oc=5",
     "source": "Google News — Neuralink",
-    "summary": "Neuralink Gets Clearance for Brain-Implant Trial in ALS Patients&nbsp;&nbsp;Bloomberg.com",
+    "summary": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race&nbsp;&nbsp;WIRED",
     "category": "neurotechnology"
   },
   {
