@@ -1,5 +1,383 @@
 [
   {
+    "id": "de78b670",
+    "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+    "date": "2026-12-06",
+    "url": "hxxps://www[.]wired[.]com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+    "source": "Wired",
+    "source_category": "news",
+    "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "9d069f98",
+    "title": "Clinical observational study on individualized targeted repetitive transcranial magnetic stimulation for drug-resistant epilepsy",
+    "date": "2026-12-06",
+    "url": "hxxps://www[.]sciencedirect[.]com/science/article/pii/S1935861X26002470?dgcid=rss_sd_all",
+    "source": "Brain Stimulation",
+    "source_category": "research",
+    "summary": "Publication date: January–February 2027Source: Brain Stimulation, Volume 20, Issue 1Author(s): Ruoxue Li, Xia Zhang, Jie Bai, Jing Chen, Wuling Guo, Zhigang Liu, Yanchun Deng",
+    "tags": [
+      "research"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "4ef7beaf",
+    "title": "Establishing dose-dependent cortical responses for accelerated theta burst stimulation",
+    "date": "2026-12-06",
+    "url": "hxxps://www[.]sciencedirect[.]com/science/article/pii/S105381192600697X?dgcid=rss_sd_all",
+    "source": "NeuroImage",
+    "source_category": "research",
+    "summary": "Publication date: 15 December 2026Source: NeuroImage, Volume 344Author(s): Jielin Chen, Yazhen Han, Shengqiao Wang, Jie Zhou, Bolin Tan, Zhimin Huang, Nantu Hu, Duanwei Wang, Paul B. Fitzgerald, Jingh",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "18c01704",
+    "title": "Effects of viewing discrete versus continuous action videos on action representation in elite halfpipe snowboarders: preliminary evidence from functional near-infrared spectroscopy",
+    "date": "2026-12-06",
+    "url": "hxxps://www[.]frontiersin[.]org/articles/10[.]3389/fnins[.]2026[.]1979486",
+    "source": "Frontiers Neuroscience",
+    "source_category": "research",
+    "summary": "ObjectiveTo examine whether two action-video organization formats discrete-maneuvers (DM) and continuous-runs (CR) are differentially associated with post-observation action working-memory performance",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "27c58cd7",
+    "title": "Temporal interference stimulation for deep brain circuits in autism spectrum disorder: a conceptual roadmap",
+    "date": "2026-12-06",
+    "url": "hxxps://www[.]frontiersin[.]org/articles/10[.]3389/fnhum[.]2026[.]1989019",
+    "source": "Frontiers Human Neuro",
+    "source_category": "research",
+    "summary": "Autism spectrum disorder (ASD) has a highly heterogeneous clinical presentation and underlying neurobiology. Core ASD features, including social communication difficulties and restricted, repetitive b",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "2862d463",
+    "title": "Closing the loop in psychiatry: an end-to-end translational framework for brain–computer interfaces",
+    "date": "2026-12-06",
+    "url": "hxxps://www[.]frontiersin[.]org/articles/10[.]3389/fnhum[.]2026[.]2027001",
+    "source": "Frontiers Human Neuro",
+    "source_category": "research",
+    "summary": "Psychiatric symptoms vary over timescales that are poorly captured by episodic assessments, motivating brain–computer interfaces (BCIs) that can identify clinically meaningful neural states and suppor",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "9f98b01a",
+    "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
+    "date": "2026-12-04",
+    "url": "hxxps://sifted[.]eu/articles/ai-neolabs-benevolent-capital-podcast/",
+    "source": "Sifted",
+    "source_category": "news",
+    "summary": "",
+    "tags": [
+      "funding",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "9385d6d4",
+    "title": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J",
+    "date": "2026-12-04",
+    "url": "hxxps://www[.]medtechdive[.]com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/",
+    "source": "MedTech Dive",
+    "source_category": "product",
+    "summary": "Leerink analysts see Seismiq 4CE as &ldquo;a potentially underappreciated source of upside&rdquo; for Boston Scientific.",
+    "tags": [
+      "product",
+      "regulatory"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "0b73da02",
+    "title": "Spinal cord–computer interfaces for neurorehabilitation: technical challenges and clinical perspectives",
+    "date": "2026-12-04",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aec0d0",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Objective. This Perspective aims to clarify the clinical and engineering scope of spinal cord–computer interfaces (SCCIs) in neurorehabilitation, distinguishing them from adjacent brain–computer inter",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "216ba958",
+    "title": "Capacity-controlled EEG denoising: diminishing reconstruction returns on semi-synthetic benchmarks and task-dependent downstream utility",
+    "date": "2026-12-04",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aec595",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Objective. Electroencephalography (EEG) denoising is often ranked by clean-reference reconstruction metrics, although downstream task performance is less often assessed. We tested capacity effects and",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "1878adeb",
+    "title": "Functional muscle connectivity as the indicator of perceived fatigue in manual handling tasks",
+    "date": "2026-12-04",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aec5e3",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Objective. Perceived fatigue significantly increases the risk of work-related incidents and injuries, making its effective monitoring essential for ensuring workplace safety. This study investigated c",
+    "tags": [
+      "research"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "c867526b",
+    "title": "Target-label-free cross-dataset monitoring detects failed motor-imagery BCI sessions",
+    "date": "2026-12-04",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aec66d",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Objective. We tested whether decoder posteriors identify failed motor-imagery (MI) brain–computer interface sessions without trustworthy intent labels. The monitor is target-label-free but source-supe",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "4e59c5c5",
+    "title": "Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG",
+    "date": "2026-12-04",
+    "url": "hxxps://iopscience[.]iop[.]org/article/10[.]1088/1741-2552/aec6dc",
+    "source": "J Neural Engineering",
+    "source_category": "research",
+    "summary": "Objective. Electroencephalography (EEG) is highly susceptible to electromyography (EMG) artifacts, which can obscure task-relevant neural oscillations and degrade downstream analysis. Existing denoisi",
+    "tags": [
+      "policy",
+      "opinion"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "f5d48d20",
+    "title": "Author Talks: Why broken hierarchies are so hard to fix",
+    "date": "2026-12-04",
+    "url": "hxxps://www[.]mckinsey[.]com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix",
+    "source": "McKinsey Insights",
+    "source_category": "market_research",
+    "summary": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir Halevy explores what separates healthy hierarchies from harmful ones.",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "f7cc0ebf",
+    "title": "Blackbird Health Raises $32M to Advance Pediatric Mental Health Support",
+    "date": "2026-12-04",
+    "url": "hxxps://medcitynews[.]com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/",
+    "source": "MedCity News",
+    "source_category": "funding",
+    "summary": "The Series B round was led by Questa Capital, with participation from New Markets Venture Partners, Frist Cressey Ventures, Define Ventures and Frank Williams. The post Blackbird Health Raises $32M to",
+    "tags": [
+      "funding",
+      "partnership"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "dd28beb5",
+    "title": "Initiative to develop brain-computer interfaces receives $15 million in federal funding - Princeton Engineering",
+    "date": "2026-12-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiygFBVV95cUxOeVFVdDIybWtBeDBveU4zV2RRTkVzV21vN1V3VkoxbVpRTV9CYkVoM2c4SU5GTFhjbmozamtaSzFQY19jOHQ0dlUyQ09pdW5YRm1Nc1lQQWN0WnBvYm05U0haSTBLY0RXNW1ocm9VejFjQXh2NDB2OFl0QnNwM0l5b3dvMHYtUy1xRnIwTzVqWExhdmt3R2xacG04TVhMbTNNOWFCZUxIUElSSmZVTkFGMDQycFdlYm9DNmlDTHR5YUwwOVlnUU0tVzFR?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Initiative to develop brain-computer interfaces receives $15 million in federal funding&nbsp;&nbsp;Princeton Engineering",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "f46554a2",
+    "title": "Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant - The University of North Carolina at Chapel Hill",
+    "date": "2026-12-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiZEFVX3lxTFB2TlMzc3RLLXpBUUVkOG9zeVBTNS1RcTRnbnQ0ZGg4YVVfNkNDN2xKYTlUOWZ4emdoWFBzYXVCZ3pLeE1uT0pqT3p6RVVGNk9ja09PaWxGejQtQnNRNDdaTV9MNHk?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant&nbsp;&nbsp;The University of North Carolina at Chapel Hill",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "03d3b339",
+    "title": "Global Brain-Computer Interface Funding Reaches 8 Times Commercial Revenue, How Will Capital Deliver After Racing Ahead? - BigGo Finance",
+    "date": "2026-12-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMidkFVX3lxTE94b3lwQk1RSVY0UDJUN0NyNUFOc2hzOGo0dGJUQmtGc1J1dlpnSUViUy1xWEFhT0FDZkNXSGtnb1RpUFIzVm81SkZCeXduckNmZ1E2dTlOSFJxOGJKTXhwY0NSaHI0dkt6MWdaTmY5UjN4MEtpdXc?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Global Brain-Computer Interface Funding Reaches 8 Times Commercial Revenue, How Will Capital Deliver After Racing Ahead?&nbsp;&nbsp;BigGo Finance",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "c87e60ca",
+    "title": "China's Gestala raises $45M for ultrasound brain interface - Dealroom",
+    "date": "2026-12-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMilgFBVV95cUxPWnpCYTVDSG9ENlhjamdweFVtRllMbUVJS1VDTFdzWmZrbFlWU2FJa1ItUGRFeENfQVJFRWVxRFpOSFJiY1VWRU9hamUxTGJPYWVkRFltaTc1bjJfYzRwT2NzelJLWHVHaWphWUp5cXF0anJTN1YtaFNGRGFGUUJWWURIYzZ5bmdBRkhCTzVLWE5hMGpXSkE?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "China's Gestala raises $45M for ultrasound brain interface&nbsp;&nbsp;Dealroom",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "f9ba2be2",
+    "title": "FDA clears Diatiro’s kidney temperature management system",
+    "date": "2026-12-03",
+    "url": "hxxps://www[.]medicaldevice-network[.]com/news/fda-clears-diatiros-kidney-temperature-management-system/",
+    "source": "Medical Device Network",
+    "source_category": "product",
+    "summary": "Designed to keep donor kidneys cool while being transplanted into recipients, Diatiro’s KidneyPod previously secured FDA breakthrough designation in 2022. The post FDA clears Diatiro’s kidney temperat",
+    "tags": [
+      "product",
+      "regulatory"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "e756e1b0",
+    "title": "NICE greenlights Caristo’s AI coronary inflammation software",
+    "date": "2026-12-03",
+    "url": "hxxps://www[.]medicaldevice-network[.]com/news/nice-greenlights-caristos-ai-coronary-inflammation-software/",
+    "source": "Medical Device Network",
+    "source_category": "product",
+    "summary": "NICE’s formal recommendation for Caristo’s CaRi-Heart software follows its receipt of FDA de novo authorisation in July 2026. The post NICE greenlights Caristo’s AI coronary inflammation software appe",
+    "tags": [
+      "regulatory"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "92f450f4",
+    "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+    "date": "2026-12-03",
+    "url": "hxxp://www[.]fda[.]gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+    "source": "FDA Press Releases",
+    "source_category": "regulatory",
+    "summary": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this ra",
+    "tags": [
+      "product",
+      "regulatory"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "f3dbad96",
+    "title": "FDA clears pivotal trial of Neuralink’s brain-computer interface for ALS - ALS News Today",
+    "date": "2026-12-02",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMijAFBVV95cUxPMWRTLUh4YW1QU2pZQXhOYVhZQWowWWJVLS1OMkp2aHM2eURVN250ZnFYa2hUcTNJWHBtcGZfNjJhSG5GbTVHSG1yeHhTX0hqVjY1aGJpOVdTWl9MOUJiYkZZOFB2Ymh2OWd3QVgwU3JJbVdreS1qWXVNbENRdzZoV0tqM3lPQ0dMdW04bg?oc=5",
+    "source": "GN: BCI Trials",
+    "source_category": "clinical",
+    "summary": "FDA clears pivotal trial of Neuralink’s brain-computer interface for ALS&nbsp;&nbsp;ALS News Today",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "d637765e",
+    "title": "BCI SONICS Announces Nearly US$42 Million in Cumulative Funding, Outlines NeuroAI Strategy - us.acrofan.com",
+    "date": "2026-12-02",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiXEFVX3lxTFB3WXVieWo2ZUZqbTU2b2t5emFyRXVFQmUteWdKNlF2TnNnT0lBOW1HNGRIVFJXYUR2NzdoVGNYTXd2TzQtWFBlT1B3Zm9qV2ZnWGtCMmMxYVFmS000?oc=5",
+    "source": "GN: Emerging Modalities",
+    "source_category": "research",
+    "summary": "BCI SONICS Announces Nearly US$42 Million in Cumulative Funding, Outlines NeuroAI Strategy&nbsp;&nbsp;us.acrofan.com",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "0c964910",
+    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race - WIRED",
+    "date": "2026-12-01",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiigFBVV95cUxQa2szSlczeEg3bDQwd2paNlhmU0dIblpObEI0X0oxRDFyemNaWi1LSmNOLXBsd3g2SDI4N3VpdFM4MVVXQVFqc2lheXoxV2Jpd2pTVFAzWGlCUG15bm5CaGtvN2lDdzFrUFNkaEozTkVxbTFWc0JWdzJzZU54M01vb01TUzRQQ3RWTmc?oc=5",
+    "source": "GN: BCI Trials",
+    "source_category": "clinical",
+    "summary": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race&nbsp;&nbsp;WIRED",
+    "tags": [
+      "product"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "01a5f24a",
+    "title": "Neuralink Brain Chip: 30+ Implants, 0 Specs Disclosed - shattered.io",
+    "date": "2026-11-30",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMilgFBVV95cUxNVzdEZHh6d2ZIVzZJbVNJS05NTXdKb2p4WnZaanFZVWdFZ3k2X3ZIQW1adjItbnF2LVA3b2tOTXFaOWhrZ19veTNVUFZNRzVWQXlLQzIyU0ljaHdmTzFVaDR5Ylc0SUhkdlM4cEtPVDB3WEk5NzZvZ1ZpWGJuaFYzMlZjeHo2V2ZJWHJJak1EazNZTGJkYUE?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "Neuralink Brain Chip: 30+ Implants, 0 Specs Disclosed&nbsp;&nbsp;shattered.io",
+    "tags": [
+      "product"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-06"
+  },
+  {
     "id": "12aacff9",
     "title": "Structural correlates of paired-pulse TMS in cognitive impairment",
     "date": "2026-11-29",
@@ -380,6 +758,39 @@
     "fetched": "2026-11-29"
   },
   {
+    "id": "5f9953e3",
+    "title": "Elon Musk’s Neuralink Wins FDA Clearance for Brain Implant Trial in Patients With ALS - Benzinga",
+    "date": "2026-11-26",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi2AFBVV95cUxPcVJ6aU5nclFraXFLNDlHeGx6OWI4ODFKWWk3bmM3WDd3WGFsY21KbWNqME5qaGljcWhOV3pQelVkRXZtTm1IODVrQTdtLWI4M0tnUjRWQmRXWGYtbWs1U1pla0M5VE1SNjl0VXVveTdNMHJtZEZTSzljZFl0enEtRHEtSXRrT3pyUHJwN1VJWmExdjc3emJVbl9QMFZVajVBcmhrVV9EeVdjNm5yN2F3UjFyaVpiM1BkZU44YVhzMGx4Q0JpdTRFVzJzWnhvOHc0bEl3allmNWo?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "Elon Musk’s Neuralink Wins FDA Clearance for Brain Implant Trial in Patients With ALS&nbsp;&nbsp;Benzinga",
+    "tags": [
+      "product",
+      "regulatory",
+      "research",
+      "clinical"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-06"
+  },
+  {
+    "id": "c4caaa7f",
+    "title": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period - Nature",
+    "date": "2026-11-26",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiX0FVX3lxTE1NSUE4VGxPbmVtdnhjNVo2c0FJUHh6RjNmTjB3WmNuWnhLbV9XOE9fdVpGMm5vNHNNZHNIdGxYVDBoZzhNeVhKOFZ6dG5NdWlSV2Z5OFdySzV2RnVacHN3?oc=5",
+    "source": "GN: BCI Trials",
+    "source_category": "clinical",
+    "summary": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period&nbsp;&nbsp;Nature",
+    "tags": [
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
+  },
+  {
     "id": "ab999213",
     "title": "Conductive Dyes Could Turn Hair Into EEG Electrodes",
     "date": "2026-11-25",
@@ -410,6 +821,20 @@
       "Neuralink"
     ],
     "fetched": "2026-11-29"
+  },
+  {
+    "id": "82254560",
+    "title": "Science’s $400M Series D Tops Week’s 10 Biggest Rounds - shattered.io",
+    "date": "2026-11-25",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMijAFBVV95cUxOQ2FwZ3VnY1pCODkyQ2tpZm5mQlV1bGV6cEpHbXBuOEJVRURoMXA0NUVJWmxuZnhUZzRqMm03LWY0TUYwTmZTX3RnUTFKYnNna0tMWTQ2aFpQc3VMdDhuU000TzVXa3J2RGw1SFozbkR0Nk1vVm9PNi16V3Frelp0dm5kT1lHYjFycU1qZw?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Science’s $400M Series D Tops Week’s 10 Biggest Rounds&nbsp;&nbsp;shattered.io",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
   },
   {
     "id": "e1b8d22f",
@@ -510,6 +935,20 @@
     ],
     "companies": [],
     "fetched": "2026-11-29"
+  },
+  {
+    "id": "7f48d87d",
+    "title": "Science Corp.'s $400M series D, Inovalon acquires DrFirst - Axios",
+    "date": "2026-11-21",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMimgFBVV95cUxOX19TSy0tUHNMaWRFcmczdDhCaDdNU1ZPcjltcVpva05QTHI3dVJyQTVpWmZvcTVOdmJXX1JtVXZSTksxU25rLVlaTUt3OW1MOGVLaVBXRERTNFQ2WWo5aWtuNF9UN2ZPSEFzNVdxY1h1U1pCQzMyWFZ3Z1hLb2xhWmNmUTVHb0lXVWplSVBMYWdkN0poekdtX05n?oc=5",
+    "source": "GN: Neurotech VC",
+    "source_category": "funding",
+    "summary": "Science Corp.'s $400M series D, Inovalon acquires DrFirst&nbsp;&nbsp;Axios",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
   },
   {
     "id": "c7a9e43e",
@@ -1190,6 +1629,21 @@
     ],
     "companies": [],
     "fetched": "2026-11-15"
+  },
+  {
+    "id": "988d600d",
+    "title": "FDA Premarket Device Software Guidance Checklist - CASRAI",
+    "date": "2026-11-09",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMikgFBVV95cUxQZktwZy1QZ1BVbjM0VEROVWEtMTNJdjZkZjFhVWRSZG1IQ3ZBaXktenYtcVkxRmZobVREbFZaU1ZTWk4zWjJWWlBSNGFYTFpEbUE5OWtsdjkwTEh6eUd1THktMnNpTUFqNW1zVThMM25CRlJUOU5JT1liY1NYa2NXNElUcVpwY3NPN3BxZWNVUy05UQ?oc=5",
+    "source": "GN: MedDevice Security",
+    "source_category": "regulatory",
+    "summary": "FDA Premarket Device Software Guidance Checklist&nbsp;&nbsp;CASRAI",
+    "tags": [
+      "product",
+      "regulatory"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
   },
   {
     "id": "1af4f6fa",
@@ -1985,6 +2439,20 @@
     ],
     "companies": [],
     "fetched": "2026-10-25"
+  },
+  {
+    "id": "b6ccfefc",
+    "title": "Magnetogenetic Deep-Brain Stimulators Market Size, Share, Trends 2036 - Future Market Insights",
+    "date": "2026-10-23",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMikwFBVV95cUxNT1V3TFcydS1hMGVySVpsQ1Bab2ZtMGhzYlRDR0cxMDE1NDh2VkRfYlZBbHVVS1NELUo2MmJvZDl1bmZ3M1hUQ091UHd5TzE4NEpJMXRNS2VwTmdXUE9WbHFBLXlUaV9JRm1uXzFzZEN1dEFxbTZ6YVByNFVXaFNmVUliZlpBV25SOTBDcDloMlgtd28?oc=5",
+    "source": "GN: Gov Funding Neuro",
+    "source_category": "funding",
+    "summary": "Magnetogenetic Deep-Brain Stimulators Market Size, Share, Trends 2036&nbsp;&nbsp;Future Market Insights",
+    "tags": [
+      "opinion"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
   },
   {
     "id": "345f7815",
@@ -3020,6 +3488,22 @@
       "Science Corporation"
     ],
     "fetched": "2026-10-25"
+  },
+  {
+    "id": "dd40c62e",
+    "title": "Thomas Oxley - Founder and CEO, Synchron - yespress.io",
+    "date": "2026-09-27",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiR0FVX3lxTFBZNXcwMVhXc0N5dERMSXlUd1RTb2w3LVdBQVh5Y0hsR3Y4N29TbUl3LURqM2U5MXZ3LU9XdDhzT1U1ekxpQUtZ?oc=5",
+    "source": "GN: Gov Funding Neuro",
+    "source_category": "funding",
+    "summary": "Thomas Oxley - Founder and CEO, Synchron&nbsp;&nbsp;yespress.io",
+    "tags": [
+      "general"
+    ],
+    "companies": [
+      "Synchron"
+    ],
+    "fetched": "2026-12-06"
   },
   {
     "id": "655c37b3",
@@ -5182,6 +5666,20 @@
     ],
     "companies": [],
     "fetched": "2026-10-11"
+  },
+  {
+    "id": "83700fd6",
+    "title": "Insignary Closes SBOM Accuracy Gap With Binary-Level Clarity for Regulatory Risk - Cybersecurity Insiders",
+    "date": "2026-07-06",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMivAFBVV95cUxPQ3Jkd3lSRC1NMk1UdzRiWmhuQi1lSUluZGxhcVY1RG42YVZzaUd3X1ZySDd3eTBVVXFKZE5yT3pMcHVPMk9qeXJWOTVaVG5UUjliNm5iU0hqRzgtckhzaHFXendjM1dwNEhsRW8wazVjZ0M1a3BvRzgyQi1jcmpLU21aYTZDQmVwc2E3UG9kT2NRVTYtcmFTQThZR0ZlNGxNTXk0MWhoeTYxRExoYkhHUGNQT1VJdWtObTZrZA?oc=5",
+    "source": "GN: MedDevice Security",
+    "source_category": "regulatory",
+    "summary": "Insignary Closes SBOM Accuracy Gap With Binary-Level Clarity for Regulatory Risk&nbsp;&nbsp;Cybersecurity Insiders",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
   },
   {
     "id": "daa55ff1",
@@ -13467,6 +13965,21 @@
     ],
     "companies": [],
     "fetched": "2026-05-03"
+  },
+  {
+    "id": "bc3c76c5",
+    "title": "Evaluation of PainWaive: A consumer-grade EEG headset for remotely delivered neurofeedback and monitoring in chronic pain - medRxiv",
+    "date": "2026-03-13",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMifEFVX3lxTFBaMV9SYXpPaVlwM1VLa0QwaEtuQThuQV9rTl9GbzhJMG5iaW5aS09BNkdzc2R1UDVsZ3JId2RFS0RtU3ZpQUkwd2FOdjBQdk5ZUUh3cEpzWFoyNS1DVG9lWU1GOWlwMHdCcFhsUnpEa2NFS25TVGdGT2RCMXQ?oc=5",
+    "source": "GN: Consumer EEG",
+    "source_category": "product",
+    "summary": "Evaluation of PainWaive: A consumer-grade EEG headset for remotely delivered neurofeedback and monitoring in chronic pain&nbsp;&nbsp;medRxiv",
+    "tags": [
+      "funding",
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-06"
   },
   {
     "id": "5278210f",
