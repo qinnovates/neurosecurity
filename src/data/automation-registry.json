@@ -1,7 +1,7 @@
 {
   "$schema": "automation-registry",
   "description": "Central registry of all automation, workflows, triggers, and scheduled tasks in the qinnovate project.",
-  "last_updated": "2026-12-06T05:23:23.959Z",
+  "last_updated": "2026-12-07T05:46:11.264Z",
   "entries": [
     {
       "id": "gh-deploy",
@@ -11,8 +11,8 @@
       "type": "github_action",
       "source_file": ".github/workflows/deploy.yml",
       "status": "active",
-      "last_triggered": "2026-12-01T11:32:00Z",
-      "last_status": "unknown",
+      "last_triggered": "2026-12-06T10:37:45Z",
+      "last_status": "failure",
       "dependencies": [
         "src/",
         "package.json",
@@ -52,7 +52,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/security-audit.yml",
       "status": "active",
-      "last_triggered": "2026-12-04T08:10:40Z",
+      "last_triggered": "2026-12-06T05:25:08Z",
       "last_status": "success",
       "dependencies": [
         ".github/security-audit/scripts/audit.py",
@@ -73,7 +73,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/update-news.yml",
       "status": "active",
-      "last_triggered": "2026-12-05T22:52:55Z",
+      "last_triggered": "2026-12-06T22:59:22Z",
       "last_status": "success",
       "dependencies": [
         "scripts/fetch-news.mjs"
@@ -580,7 +580,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/update-registry.yml",
       "status": "active",
-      "last_triggered": "2026-12-06T05:22:59Z",
+      "last_triggered": "2026-12-07T05:45:53Z",
       "last_status": "unknown",
       "dependencies": [
         "scripts/update-automation-registry.mjs",
@@ -599,7 +599,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/update-intel.yml",
       "status": "active",
-      "last_triggered": "2026-11-29T22:58:44Z",
+      "last_triggered": "2026-12-06T23:03:48Z",
       "last_status": "success",
       "dependencies": [
         "scripts/fetch-intel.mjs",
