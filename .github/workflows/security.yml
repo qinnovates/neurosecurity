@@ -26,7 +26,7 @@ jobs:
       # Runs before npm ci so a leak fails fast, before any third-party code executes.
       - name: No workstation identity, secrets or internal material in tracked files
         run: python3 src/scripts/verify/check_identity_leaks.py --github
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22.23.4'
       - run: npm ci
