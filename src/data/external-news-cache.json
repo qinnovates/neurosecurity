@@ -1,6 +1,33 @@
 [
   {
     "type": "external",
+    "title": "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony",
+    "date": "2026-12-14",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]18002",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.18002v1 Announce Type: new Abstract: The axon initial segment (AIS) is a specialized axonal compartment where action potentials are initiated. Experimental studies have revealed that activi",
+    "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly",
+    "date": "2026-12-14",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]18114",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.18114v1 Announce Type: new Abstract: Symptomatic Alzheimer's disease (AD) is associated with cortical hyperexcitability, likely reflecting neuronal dysfunction. It is not known how early th",
+    "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "What’s Really Wrong With Brain-Computer Interfaces? 5 Joe Vukov Quotes - Benedictine College",
+    "date": "2026-12-13",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMinwFBVV95cUxQNkRuSi1jQzhUR0VZMmgzM3FBTDBPblFoS0dFTzkxcTd6WFJ2TWZXX0RTMFNzZ0VqSElJMERCSnlDUnlObFVZX2MxaUlrWGZva0M5MWxFQnhYWnJrWmZJV3lBZXlpUGxUeEtJQzJKWTF5YmFEdzdhbzRwX05fUXZMbTlQMjNaVHZiZzJNdVBVZklDc3c1clphY25TQldYRTg?oc=5",
+    "source": "Google News — BCI",
+    "summary": "What’s Really Wrong With Brain-Computer Interfaces? 5 Joe Vukov Quotes&nbsp;&nbsp;Benedictine College",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
     "title": "Neuralink gets $5.8 million Texas grant for new $100M Del Valle facility - Austin American-Statesman",
     "date": "2026-12-11",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMinAFBVV95cUxQUzJHaGR5VUhGZG1DbUJwMFp4cF9PQmcwT3k3UENSaDF2MUI2OUZhRXRCZWFCSUgyYmQzeE90Z0ZJZTlSMHVPM0w1SXJPQmRpSUxHb09LOXFleUdVR0tIYUQtUy0yN3gzUkprNkExSHAydklZeXhua05wNU5BOTcxV0RYZnR4NXVwWUJwQVYzV3NlZjYxUllqd2F5SUU?oc=5",
@@ -10,11 +37,11 @@
   },
   {
     "type": "external",
-    "title": "Gov. Abbott announces $5.8M for Neuralink semiconductor plant near Austin - KVUE",
+    "title": "Elon Musk's Neuralink gets grant for $100M Del Valle facility - The Business Journals",
     "date": "2026-12-10",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi4AFBVV95cUxNVEJMV1B5UGp0ZEFmS2hIRXhSWDJybmp6bjhDcVRoQklGX0VHeEZXcVlCV3lYMGh3OFdvNmh4OWFXbkppbU5tdk1QUXpwX0UtS3VET3pyaHBCMjgzTERkY0FBR2VXUGtCSGZ1MHlud0pVd0kyMjAtelZrUXY5ZFdrVkZoN1Ztd2xDcXNLWTg5YXRoWG83ZjdBSWkzbi1Yb0hzTnRRNXlUcnNBa3hwUUdBLUgwSDV1UGlJcklhRjNIMWREd1FVTUY0S2lyemFrdVRGSFA4ZHZBQXZpMTVrQmx0Uw?oc=5",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqAFBVV95cUxNZmQ5RkN6bWdMNHI0eWNLSi1hcS1PVnVSdW9hNWNNZS10SDFlY3E0SnkxV210ZXE0VURRbldMdG95N2ZVbDNfUXl3dkZER3B3UGdOc0E5Z3N3MEczN3dqd1pnQklJZ2RwQmFoUDdoODRxRElDR1RBR3JkVHpIZFdhYmFEaTlkcVhkVVlueGd0QlJ4Ukh3Z1M5S1kxT2djcW1yeXdCWVRSU3I?oc=5",
     "source": "Google News — Neuralink",
-    "summary": "Gov. Abbott announces $5.8M for Neuralink semiconductor plant near Austin&nbsp;&nbsp;KVUE",
+    "summary": "Elon Musk's Neuralink gets grant for $100M Del Valle facility&nbsp;&nbsp;The Business Journals",
     "category": "neurotechnology"
   },
   {
@@ -24,15 +51,6 @@
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiggFBVV95cUxONjFwa2V6SjJ4c1E3enMyNnZ6amtpZnByTGpmZFZQSmhPZkVyYmNhQjRwWEttVk9WNGFGM2FJN25SVkxnTF9qM3B2dTZTQTFqeFk0UXhRWldyZktfMV9TcGlNYjFCSnNuVTdRTGxXa3FjSXItOGF2eTRzMDRkQ0lQQ0RB?oc=5",
     "source": "Google News — Neuralink",
     "summary": "Inside Neuralink’s brain-controlled robot arm&nbsp;&nbsp;The Robot Report",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Elon Musk's Neuralink gets grant for $100M Del Valle facility - The Business Journals",
-    "date": "2026-12-10",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqAFBVV95cUxNZmQ5RkN6bWdMNHI0eWNLSi1hcS1PVnVSdW9hNWNNZS10SDFlY3E0SnkxV210ZXE0VURRbldMdG95N2ZVbDNfUXl3dkZER3B3UGdOc0E5Z3N3MEczN3dqd1pnQklJZ2RwQmFoUDdoODRxRElDR1RBR3JkVHpIZFdhYmFEaTlkcVhkVVlueGd0QlJ4Ukh3Z1M5S1kxT2djcW1yeXdCWVRSU3I?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Elon Musk's Neuralink gets grant for $100M Del Valle facility&nbsp;&nbsp;The Business Journals",
     "category": "neurotechnology"
   },
   {
@@ -55,20 +73,11 @@
   },
   {
     "type": "external",
-    "title": "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface - SingularityHub",
-    "date": "2026-12-07",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMitAFBVV95cUxQNkpNWjFqZFZvMzdpUVpyUWZtUFdOeGJwQlJES1RoaEN0Uk5tSG9sbWp2NHM4UDFEemFtX3I1Mks5cUdYNEpPTDgwUXlzcDEydFlFckdJc0JhdlI0ak12SFpZcFpvUkJVUjExR093ektxdWRKazZVRDVjZm1fa21GTGJWel9kZ3hfR2tKb04zejdTSldaMHRuTkgxTUNGY1F1MS1lMjNYZjhMUU02MWgwc0plRUc?oc=5",
-    "source": "Google News — BCI",
-    "summary": "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface&nbsp;&nbsp;SingularityHub",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces - PCMag UK",
+    "title": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces - PCMag",
     "date": "2026-12-04",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMirgFBVV95cUxQNjZtT19LbUZuQk1YTk1NWk5CQmtmUC1fNjRnMFVWZ2gzRENCckVoVzBsT3dSZnpwNVFydDk5ejNWZ1k3R1Yzcml1S1lnZVRtLUZrUjFVY1pmSVJpbC1Ua0FXR1NKdk9oM3NMbXVKSEkxaXQtUjRmemdRdWlCT0hMdjlydXRrQm9vYVNnRUhOMGhfTXBXS1dSQlV2VzNpS0h2dlJ5Yk1LbVM2U2FBNkE?oc=5",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiowFBVV95cUxOdzJyanhGdkJlYzMyZFc3VnVTT3RjRWJEUFBQQWF2TnJNRmxyLTVhRVVxY3Z1eVg2MERnYkxWcG1QUExsRnotUGhYUC1QQ2pxWmRlc1ZKOTg2aUVpUzJkOUZmdjY1QTNYeEQyYjN4SkxwM1N1NTJVcDlYMEpnNHBSNHN6NHZFenhQZnRJQWEwYTBlTDY0VGFSU0R5OURtUFZvSnRF?oc=5",
     "source": "Google News — Neural Startups",
-    "summary": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces&nbsp;&nbsp;PCMag UK",
+    "summary": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces&nbsp;&nbsp;PCMag",
     "category": "neurotechnology"
   },
   {
@@ -109,12 +118,30 @@
   },
   {
     "type": "external",
+    "title": "Neuralink trial participant ditches mouth stick to play GTA 6 with his mind — brain-computer interface maps imagined ring-finger taps and hand slides to a PlayStation 5 controller - Tom's Hardware",
+    "date": "2026-11-22",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi0gJBVV95cUxQSl9zYzZLM0ZNSVVvUk1HdWlYaU9ITG9ZT04tQ0NKYmRtWjNBdWJCWmE3Nk00YTE1aVNrWFVLZ3Y5RXVyVF9kbzRtdVltYU1yNV9tWHZvbW5pR0cwb0tTbTdFU3c4bmhKSXZpNDZUbjY3VkRYZmZWVDNHQlV5SjNYTjJPOENENmtZYmxJZGJfRXdZNlBMWXFBVkhKWDlfemFLS21jaWxEbXROTjA0ZDhwZGt1REV0YVRkUVNfazhvNU1OT08ySGdxMy1sNDNUcmNYVWlrbXdlcjg3ajZ3R3lSOW1uNzlGb09qa1RSS3N0ZEFpdmJyWWJuVm1qdnU1NmtEMHRMWXN6S1N4NmhibTg1VkZPeHlUMUR2aE1BdnpFTmkxNjVMR2lRZ2QtbjFfM09palBWdURyTzlpMzFiRTlkbUlHc2l6VzJKQi1hMzB4WS16QQ?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Neuralink trial participant ditches mouth stick to play GTA 6 with his mind — brain-computer interface maps imagined ring-finger taps and hand slides to a PlayStation 5 controller&nbsp;&nbsp;Tom's Har",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
     "title": "Can Flashing Lights Slow Alzheimer’s? Only If You Start Early",
     "date": "2026-11-17",
     "url": "hxxps://spectrum[.]ieee[.]org/40-hz-therapy-alzheimers",
     "source": "IEEE Spectrum",
     "summary": "Flashing lights and beeping tones may slow Alzheimer’s disease—but only if treatment starts early enough. That’s the upshot of the largest test yet of the idea that syncing brain activity to 40 hertz ",
     "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "The Neurological Battlefield: Neurotechnology And The Challenges For The Laws Of War - Legal 500",
+    "date": "2026-11-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi6gFBVV95cUxOLUlzT0kwWDMtcHozMWxDX2R1bVNMT1R6eHN1b0pZTkt2LVdMUDJTOElUSmNWS0p5cWI1dWJsd2lKV3J4QVZzanpjZWJwYXhmdVBfNXp6RkVBbkJTOFV2RVBkN0l6RDBtVWhGbms4Z2hpazN2amRldW9uUlFuNTVTbldWM1hrelQ3dVd5Zm5LNzFBMk92aElxUnNNcXlKZVFTWFg1cnNKTTdoXy1SYWlITEJmblk2dHJhRW1jbldUdXh5U0RKeW9NUDJKZ3NFcFZWMnp5MlVxVWJfcmQzYm02Vk9kc01keW5LcVE?oc=5",
+    "source": "Google News — MIND Act",
+    "summary": "The Neurological Battlefield: Neurotechnology And The Challenges For The Laws Of War&nbsp;&nbsp;Legal 500",
+    "category": "neuroethics"
   },
   {
     "type": "external",
@@ -136,11 +163,11 @@
   },
   {
     "type": "external",
-    "title": "AI visionary Ray Kurzweil is joining a Silicon Valley startup developing a brain computer system that involves snorting nanoparticles - Fortune",
+    "title": "AI visionary Ray Kurzweil joins neurotech startup Subsense as product and vision advisor - Fortune",
     "date": "2026-09-03",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMi-gFBVV95cUxPaWsxNURtUVhjV2pRRDVFR1Zza1QwWGVlWldvQWVGa0pVQ0x3Z3I1QzV4VmY4SjhXcmEzTTd0MmNLWWFPNFZ6cUszOGNFbC1kZ0FwczVLZXBiYzB4YkZDNzdjTDJ5cjBLb3pBLUtXUlJBSXZILWxOVWtOQVNTRkxEcmVDMnoxVU1lV0VUb2RhVE5mRkFKNmwzM3BleXBMVUdxQ1hodHNYbEFNdjAwN1dNVEtDejVzTFBCYWtVYVVHU1hSYjZWRE5sNjVGMTZoRTY5ZTJDMzFtNWNicXhuMkU5SUxjRDZHZUpMOHZoUU1kU0tyVFVRa1BqNjFR?oc=5",
     "source": "Google News — Neural Startups",
-    "summary": "AI visionary Ray Kurzweil is joining a Silicon Valley startup developing a brain computer system that involves snorting nanoparticles&nbsp;&nbsp;Fortune",
+    "summary": "AI visionary Ray Kurzweil joins neurotech startup Subsense as product and vision advisor&nbsp;&nbsp;Fortune",
     "category": "neurotechnology"
   },
   {
@@ -154,15 +181,6 @@
   },
   {
     "type": "external",
-    "title": "The EU's AI Act could indirectly regulate emerging neurotechnologies - UOC",
-    "date": "2026-05-13",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMigAFBVV95cUxOTkw3WVlVWXZBOWJsOWU0bGxMbXdnaktHRFFtdmoxWlFVVEVnNkRrWHVpdUttQVdKb0t2NzlkMjJkcGdHYUhydE1kYVJpOWlOeGpQSjVjdFNSb0xGdVc2aVRLVVNTYVhmbUtnOW04UlJyVG5QQmtCMkRNcHFOWk14Tw?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "The EU's AI Act could indirectly regulate emerging neurotechnologies&nbsp;&nbsp;UOC",
-    "category": "neuroethics"
-  },
-  {
-    "type": "external",
     "title": "Safeguarding Neural Data - Neurology® Journals",
     "date": "2026-04-30",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiakFVX3lxTE1NTzE3XzVPMjd4MXB3dkZCbDRzMTNSNUpLRE96MWNaeFpuNkFhMkRaV1hDZnFBSG9hOVNPQ3dFcXhjSG5nNnd1cVdBQzg2M3c3TDlaMzU0RnNZRlZhdm1fZS1SMlg1NDhNM3c?oc=5",
@@ -172,11 +190,11 @@
   },
   {
     "type": "external",
-    "title": "When Thought Becomes Data: The MIND Act and the Coming Debate Over Neurotechnology - CSIS | Center for Strategic and International Studies",
-    "date": "2025-11-04",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMipgFBVV95cUxPanNMOEN0Yy16RElvSXJjMk4zR25qd2tGQXhDZDI2cmo0Yk5kSmZNQXJfSnhQb0tOdUJUY3BOQlc0akVlOGZ5aGpBekVWd0NNV1R6enN5Q0RVRnFKX2JhSWRuVVA2MUNkNHJOd0k4NjRLdjZtVUxkZlluWFVUNU0zN21VajFiOW9Udl9aTjhTQ1dkSEphZTAtWVR5MU5ZalQySDdJWTFB?oc=5",
+    "title": "Law, neuroscience, and authenticity by design: protecting users’ minds in the digital sphere - Frontiers",
+    "date": "2026-03-25",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMikgFBVV95cUxQZUFUOVBDMW1iS2JjRlQ0cV9zaktfTkhTWlNUTHVYbWVGVGlGYlhfY3VtUGRUbXpLbjNORWloaWVYRGxjeVVWcnBJWFFzNUFGd3JrWi1HWHFZaFVhcV9xS2N0aEttUlFoX09JeEg4QmQtcWVpbWhQdDZYR1cwUTl3OE51RDF1NVBvT3ZkYlROR2JEZw?oc=5",
     "source": "Google News — MIND Act",
-    "summary": "When Thought Becomes Data: The MIND Act and the Coming Debate Over Neurotechnology&nbsp;&nbsp;CSIS | Center for Strategic and International Studies",
+    "summary": "Law, neuroscience, and authenticity by design: protecting users’ minds in the digital sphere&nbsp;&nbsp;Frontiers",
     "category": "neuroethics"
   },
   {
