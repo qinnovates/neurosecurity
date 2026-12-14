@@ -1,5 +1,424 @@
 [
   {
+    "id": "188d1429",
+    "title": "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony",
+    "date": "2026-12-14",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]18002",
+    "source": "arXiv Neuroscience",
+    "source_category": "research",
+    "summary": "arXiv:2612.18002v1 Announce Type: new Abstract: The axon initial segment (AIS) is a specialized axonal compartment where action potentials are initiated. Experimental studies have revealed that activi",
+    "tags": [
+      "research",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "d884e51a",
+    "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly",
+    "date": "2026-12-14",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]18114",
+    "source": "arXiv Neuroscience",
+    "source_category": "research",
+    "summary": "arXiv:2612.18114v1 Announce Type: new Abstract: Symptomatic Alzheimer's disease (AD) is associated with cortical hyperexcitability, likely reflecting neuronal dysfunction. It is not known how early th",
+    "tags": [
+      "research",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "9102c811",
+    "title": "A Negative-Control Protocol for Clinical EEG Foundation-Model Benchmarks: Dataset Identity and External-Cohort Stress Testing",
+    "date": "2026-12-14",
+    "url": "hxxps://arxiv[.]org/abs/2607[.]24519",
+    "source": "arXiv Neural Computing",
+    "source_category": "research",
+    "summary": "arXiv:2607.24519v4 Announce Type: replace-cross Abstract: EEG foundation-model gains may depend on cohort, montage, or probe design. We evaluated five models on five tasks across four benchmark datase",
+    "tags": [
+      "research",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "101a4cdd",
+    "title": "Revisiting a previously identified TMS-related depression circuit: Dependence on clinical response windows and lack of detection of clinical predictive value",
+    "date": "2026-12-14",
+    "url": "hxxps://www[.]sciencedirect[.]com/science/article/pii/S1935861X2600255X?dgcid=rss_sd_all",
+    "source": "Brain Stimulation",
+    "source_category": "research",
+    "summary": "Publication date: January–February 2027Source: Brain Stimulation, Volume 20, Issue 1Author(s): Debby C.W. Klooster, Rob M.C. Mestrom, Chris Baeken",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "a0f0de4c",
+    "title": "From rigid silicon to tissue-equivalent systems: advanced materials and architectures for chronic neural bioelectronics",
+    "date": "2026-12-14",
+    "url": "hxxps://www[.]frontiersin[.]org/articles/10[.]3389/fnins[.]2026[.]2010020",
+    "source": "Frontiers Neuroscience",
+    "source_category": "research",
+    "summary": "The integration of electronics with biological systems is entering a period of rapid change. Rigid, flat silicon and metal devices remain the clinical standard, but a growing body of largely preclinic",
+    "tags": [
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "521f5a13",
+    "title": "Transcutaneous auricular vagus nerve stimulation enhances the response to subsequent intermittent theta burst stimulation",
+    "date": "2026-12-14",
+    "url": "hxxps://www[.]frontiersin[.]org/articles/10[.]3389/fnhum[.]2026[.]2013212",
+    "source": "Frontiers Human Neuro",
+    "source_category": "research",
+    "summary": "The effects of plasticity-inducing brain stimulation depend not only on stimulation parameters but also on the physiological state of the cortex at the time of stimulation. Transcutaneous auricular va",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "11a8da37",
+    "title": "How Should a Brain Learn?",
+    "date": "2026-12-14",
+    "url": "hxxps://kingcnut[.]substack[.]com/p/how-should-a-brain-learn",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Article URL: https://kingcnut.substack.com/p/how-should-a-brain-learn Comments URL: https://news.ycombinator.com/item?id=50885232 Points: 2 # Comments: 0",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "8519c43b",
+    "title": "Fastest Path to Emulating a Human Brain [video]",
+    "date": "2026-12-14",
+    "url": "hxxps://www[.]youtube[.]com/watch?v=03kRZJMfMO4",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Article URL: https://www.youtube.com/watch?v=03kRZJMfMO4 Comments URL: https://news.ycombinator.com/item?id=50883888 Points: 1 # Comments: 1",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "1f5ad541",
+    "title": "AI boom drives record rise in computer prices",
+    "date": "2026-12-14",
+    "url": "hxxps://www[.]ft[.]com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Article URL: https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06 Comments URL: https://news.ycombinator.com/item?id=50883720 Points: 19 # Comments: 9",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "9a79832d",
+    "title": "Rule 30 Is a Programmable Computer",
+    "date": "2026-12-14",
+    "url": "hxxps://skryl[.]github[.]io/rule30/",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Article URL: https://skryl.github.io/rule30/ Comments URL: https://news.ycombinator.com/item?id=50883716 Points: 3 # Comments: 1",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "87efe8e6",
+    "title": "Universal Brainrot: Perspective on Meta's Universal Brain Model",
+    "date": "2026-12-13",
+    "url": "hxxps://predbra[.]in/p/universal-brainrot",
+    "source": "Hacker News BCI",
+    "source_category": "news",
+    "summary": "Article URL: https://predbra.in/p/universal-brainrot Comments URL: https://news.ycombinator.com/item?id=50882489 Points: 2 # Comments: 0",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "83b19478",
+    "title": "BCI SONICS Approaches $42 Million In Total Funding To Advance NeuroAI Platform - Pulse 2.0",
+    "date": "2026-12-13",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMingFBVV95cUxQQkVzcThsNHgwa2Fibng2eGlWZzUwTmEtVzVYYWhvSTM4M3FXd1pxQmhrcVJLWi1sNzRmSUp4ck1YWGlHTDBqQ1RleW1YVW9DS25aNEJGWmsxUVZIS1dzVDlTV0F4QmpMLW00VzJWeWdmMlRSSTJhSWZNaHhWbVpTMnJJWVJ1WTdrTmhaaGo1MllMYXZfODlKYjVPbkFqZw?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "BCI SONICS Approaches $42 Million In Total Funding To Advance NeuroAI Platform&nbsp;&nbsp;Pulse 2.0",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "4f3c59e7",
+    "title": "Distinct encoding of social competition by nucleus accumbens and prefrontal cortical dopamine signals",
+    "date": "2026-12-12",
+    "url": "hxxps://www[.]biorxiv[.]org/content/10[.]64898/2026[.]12[.]10[.]772647v1?rss=1",
+    "source": "bioRxiv Neuro",
+    "source_category": "research",
+    "summary": "When resources are limited, social animals must interpret social contexts to decide whether to compete for food. In rodents, dominance and competitive behaviors are associated with higher dopamine (DA",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "6054d702",
+    "title": "Energy management platform Edgecom raises $8-million Series A round",
+    "date": "2026-12-11",
+    "url": "hxxps://betakit[.]com/energy-management-platform-edgecom-raises-8-million-series-a-round/",
+    "source": "BetaKit",
+    "source_category": "news",
+    "summary": "The round was led by BDC, GreenSky Ventures, No Bull Capital and ABB. The post Energy management platform Edgecom raises $8-million Series A round first appeared on BetaKit.",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "d59eb45a",
+    "title": "Dublin-headquartered Priothera raises $90m in Series B funding round",
+    "date": "2026-12-11",
+    "url": "hxxps://www[.]siliconrepublic[.]com/business/dublin-headquartered-priothera-raises-series-b-funding-round",
+    "source": "Silicon Republic",
+    "source_category": "news",
+    "summary": "The funds will allow the biopharma company to complete the phase 3 trial of its drug, Mocravimod, ahead of potentially seeking approval for the product. Read more: Dublin-headquartered Priothera raise",
+    "tags": [
+      "funding",
+      "product",
+      "regulatory",
+      "research",
+      "clinical"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "6f6b8818",
+    "title": "Why role models are vital for encouraging women into STEM",
+    "date": "2026-12-11",
+    "url": "hxxps://www[.]siliconrepublic[.]com/careers/why-role-models-are-vital-for-encouraging-women-into-stem",
+    "source": "Silicon Republic",
+    "source_category": "news",
+    "summary": "PwC Ireland’s Megan O’Neill discusses her career and why recognising women's achievements helps others see what's possible for their own careers. Read more: Why role models are vital for encouraging w",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "8dcfad22",
+    "title": "Stryker wins FDA clearance for intravascular lithotripsy system",
+    "date": "2026-12-11",
+    "url": "hxxps://www[.]medtechdive[.]com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
+    "source": "MedTech Dive",
+    "source_category": "product",
+    "summary": "The 510(k) clearance would give Stryker more options for treating calcified lesions in arterial disease.",
+    "tags": [
+      "product",
+      "regulatory"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "c2baf42c",
+    "title": "USPTO grants Cognixion AI assistance patent - Denkstrom",
+    "date": "2026-12-11",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMihAFBVV95cUxNdlFSQVNZUHp1R0Z3R1YxZkdrVDczZTJ1ZkYxam1HQWlYbGlyeDNqRV9pTGxmMHl3VktqQjZvZG96SDNFUG14QVBJUFFUOHJOeFVRQ3pmMWlESzNIelhnaFJtYm90RndtMHlMLXNpckNnUllqMS1DZTRDYlNtNlNIdzM1dlA?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "USPTO grants Cognixion AI assistance patent&nbsp;&nbsp;Denkstrom",
+    "tags": [
+      "patent"
+    ],
+    "companies": [
+      "Cognixion"
+    ],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "14a028dc",
+    "title": "Texas awards Neuralink nearly $6M grant for Del Valle semiconductor facility - Community Impact",
+    "date": "2026-12-11",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiwwFBVV95cUxQTmYyTmtKWmtKZTVhMVBSWmRHWURVdFEzcjNfX04tVlY2djFuYlZXam5wNFJBYnVjM2hSUG5XSHN3M1VnRjJOaXhrMm1QMGVKZkxHX04xOTYyaG9qU1I2UUctbXFXNlJQVjcxTHhiVXRyQkdXWlAtUF9WYTdPaG5LWERoRDE5bXZmOXV0dWZ5YjdNOGJUT2xNSDJMS0xaN1l0eXRNWVE2Sm1iOFZHVml2WTVST29zMlJsbkpoOUtNRHZJeUU?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Texas awards Neuralink nearly $6M grant for Del Valle semiconductor facility&nbsp;&nbsp;Community Impact",
+    "tags": [
+      "policy"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "a106b98d",
+    "title": "Kaon raises $265M to decode brain signals and restore communication",
+    "date": "2026-12-10",
+    "url": "hxxps://www[.]medtechdive[.]com/news/kaon-raises-265m-to-decode-brain-signals-and-restore-communication/876920/",
+    "source": "MedTech Dive",
+    "source_category": "product",
+    "summary": "The startup is building on studies that enabled people living with paralysis to communicate.",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "76081abc",
+    "title": "Stryker snags FDA clearance for peripheral IVL system",
+    "date": "2026-12-10",
+    "url": "hxxps://www[.]medicaldevice-network[.]com/news/stryker-snags-fda-clearance-for-peripheral-ivl-system/",
+    "source": "Medical Device Network",
+    "source_category": "product",
+    "summary": "Stryker inherited the peripheral IVL system following its acquisition of Amplitude Vascular Systems in April 2026. The post Stryker snags FDA clearance for peripheral IVL system appeared first on Medi",
+    "tags": [
+      "funding",
+      "product",
+      "regulatory"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "02e8b464",
+    "title": "Brain-computer interface startup Kaon launches with $265M - MassDevice",
+    "date": "2026-12-09",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMijAFBVV95cUxPaUhtWV9qWFhsQ3AyclR0dG14TFNCQ2MwekdOb2lIY1RyV3NKcVdCNzBYZ2pOSk04aWhSVV9GaE0zcXhVMVNFbHVuUUR1RHdwUDZQWWtJT2lEaTFzTlplb2VwMms3T2RfekJQbjFNOVVHeVAyaEpSTURKelA5VUR1NmlkR3FNcGlyY0U0UA?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Brain-computer interface startup Kaon launches with $265M&nbsp;&nbsp;MassDevice",
+    "tags": [
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "88b26239",
+    "title": "Kaon Brain Implant Start-Up Launches With A16z-Backed $265M In Funding - Medtech Insight",
+    "date": "2026-12-09",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi9AFBVV95cUxNZ0lTWlYtbWVKbFJkdjQ3YndFMng4UEFsRWR1RzFpVTVpRzJIWGdhbEd5SWwtSHh5NkdvdkNfWEN2X0MybXVuOUFHZHFyQVlFWVVZZV9OaVM3VHJjWG5FWWlaQzVZZEY5d0VoYnJ1YVhYZjBEX2t1eWRjWGwwN3F6WVFtZzA4SG5mNnUydjFGcW1jUTJ2cFlIYkFTS09weFhwQVBKWnZBY256LTNITFcwOUt5eEwzMkN1bkZxbGtxc2YtSmFyZTFFMGVhWFNTVHY1WVBpUHg2eDhSbjhsVmdUeHB6ZzVuWTNnVDRxeHVpWjQ2WS10?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Kaon Brain Implant Start-Up Launches With A16z-Backed $265M In Funding&nbsp;&nbsp;Medtech Insight",
+    "tags": [
+      "funding",
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "96d8411a",
+    "title": "Cognixion Granted U.S. Patent as It Builds at the Intersection of Brain-Computer Interfaces, Augmented Reality and AI - Yahoo Finance",
+    "date": "2026-12-08",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMingFBVV95cUxPRE93RTEzdWdVYXhodTJ4OUdIaXJweTRPc3pDYi1oNXFtb0tPVWFPbmwtNU14X1JDNWtWM25Hekdqd01GeWlVTnBvd05vUmRBZ1JXa1pvZUVQX1JvMGE3SE00S1pZb3REcWlVMVYyNHhDN2dLQTlqQk82ck5ybThfWW45dlhPR2UtM0RLNGFndWtBU0NmVzdIQTctSnJ2Zw?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Cognixion Granted U.S. Patent as It Builds at the Intersection of Brain-Computer Interfaces, Augmented Reality and AI&nbsp;&nbsp;Yahoo Finance",
+    "tags": [
+      "patent"
+    ],
+    "companies": [
+      "Cognixion"
+    ],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "ae07750f",
+    "title": "Elon Musk's Neuralink Gets FDA Green Light for First-Ever Pivotal Brain Implant Trial - Medical Device and Diagnostic industry",
+    "date": "2026-12-08",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi0AFBVV95cUxPVjRZTVVGNlJKXzRwSjVKaEt1cjF4emlFOXhHMjV4RDVqNkZhR2l4M0NGV3poc01IcHJmX0tzWE9tLWpRVTZZckJpUU1NQjdtQmltblhtNVJzYnZDYVBlTmpSV3RJWVd0MVVqSzk1bTZYUElFTzRxT0Y1d1NFVVJ5aXNnU3Y0Q0J1RHpQUjBLcVBLUTZlVG5rc09HWld4ejZNZGNWa0NNd1hZaFV5a1RKc0pBQnduaFdvRW5Zbk1rVGo0RVhvNk5OQXVMZzdDQTNv?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "Elon Musk's Neuralink Gets FDA Green Light for First-Ever Pivotal Brain Implant Trial&nbsp;&nbsp;Medical Device and Diagnostic industry",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "cac5bbab",
+    "title": "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface - SingularityHub",
+    "date": "2026-12-07",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMitAFBVV95cUxQNkpNWjFqZFZvMzdpUVpyUWZtUFdOeGJwQlJES1RoaEN0Uk5tSG9sbWp2NHM4UDFEemFtX3I1Mks5cUdYNEpPTDgwUXlzcDEydFlFckdJc0JhdlI0ak12SFpZcFpvUkJVUjExR093ektxdWRKazZVRDVjZm1fa21GTGJWel9kZ3hfR2tKb04zejdTSldaMHRuTkgxTUNGY1F1MS1lMjNYZjhMUU02MWgwc0plRUc?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface&nbsp;&nbsp;SingularityHub",
+    "tags": [
+      "product",
+      "regulatory",
+      "research",
+      "clinical"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "2c172404",
+    "title": "Tech Editors Reunite to Launch Authoritative Resource for Consumer Neurotech - WINK News - Southwest Florida",
+    "date": "2026-12-07",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi_wFBVV95cUxNcWZUYjFPdFU4UldKLVAtMFNLSWNiT3lZQTJGQUU1T1R6cDliSmtGWFZMbHhXNkp2YzI5aWNpSXctZ3FtWWpINDFvajFwQzY2YWlJM2p1MlRDcC1iVjdUbWNrRHZNNGd4TnRrNnM4cnMtZ082OXlyWEsta2FvbDVZRWNUVEd1Wnkwc0ljMlVESnRqN0xEN01fMlVMVFBZT005YjMtVXZSWkNmRURJTkV5aEdSTzgzdnFWNEl0SFpRcVU2VjBOOWJuZXZBYmtPc2d6dGtRSUxLVnNVSnZWbXc4UG9RZzNMdDhFTmdPSGw2eDQ0RVFYdHl3RDB4bFJWb3c?oc=5",
+    "source": "GN: Consumer EEG",
+    "source_category": "product",
+    "summary": "Tech Editors Reunite to Launch Authoritative Resource for Consumer Neurotech&nbsp;&nbsp;WINK News - Southwest Florida",
+    "tags": [
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "e1beebc1",
+    "title": "CNIPA Releases Patent Application Guidance for Brain-Computer Interface Technology - The National Law Review",
+    "date": "2026-12-07",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMisAFBVV95cUxOaXZmRTV2OW1Bek9nOWt3UUZBMEp1dDB0X3ZPLTlncVhCQ01KMGl0Y0l3R2xnaWJTZVVVdlh6dThaenl6cHhSXzFtdUZtQldXd01aRUV6am55ZnAxbnA0UURNaC1lTzZwZ0cwSTlLMm5zcGpUTVdEVXUxckx4elh0SzFEWldCTTF0T2g1TTJJNWpQWUE3ci1YQ01jNVNHN2JuNllvZG1ieUs2czVRYTExTg?oc=5",
+    "source": "GN: Neurotech Patents",
+    "source_category": "product",
+    "summary": "CNIPA Releases Patent Application Guidance for Brain-Computer Interface Technology&nbsp;&nbsp;The National Law Review",
+    "tags": [
+      "policy",
+      "patent"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
     "id": "de78b670",
     "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
     "date": "2026-12-06",
@@ -1070,6 +1489,22 @@
       "Synchron"
     ],
     "fetched": "2026-11-22"
+  },
+  {
+    "id": "48a12fcb",
+    "title": "Neuralink Patent Covers Brain Interface Built From Grafted Neurons - Glitchwire",
+    "date": "2026-11-19",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMimwFBVV95cUxPYkVZcHFaSDBRM29NX0MxYTNzcFY1T1JUTkRCYWRGNGJWM25UV21KSENaY3RkN1A2VW5ITDBtUzlPZ3dlaHlsQ0RINEUwOFE1TllkSDlxMC1tbjZJUTdoUXZXVGlNcnQtZUFONGxkNXJHN1RHV1FtdXptTFJ0cF85Y1RVN0V6MEpIQ0cxZjNLUEoxMEhCa3lrUFE4OA?oc=5",
+    "source": "GN: Neurotech Patents",
+    "source_category": "product",
+    "summary": "Neuralink Patent Covers Brain Interface Built From Grafted Neurons&nbsp;&nbsp;Glitchwire",
+    "tags": [
+      "patent"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-14"
   },
   {
     "id": "beb84305",
@@ -2541,6 +2976,21 @@
     "fetched": "2026-10-25"
   },
   {
+    "id": "2da4e46f",
+    "title": "Feature Selection and Explainability for Machine Learning-Based Outcome Prediction in Robot-Assisted Upper Limb Stroke Rehabilitation",
+    "date": "2026-10-19",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11740809",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Accurate and interpretable prediction of rehabilitation outcomes is critical for enabling data-driven clinical decision support in post-stroke robotic therapy. This study systematically investigates f",
+    "tags": [
+      "research",
+      "opinion"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
     "id": "2a17b9a2",
     "title": "Sex shapes capillary flows and oxygen extraction in the middle-aged mouse brain",
     "date": "2026-10-18",
@@ -2755,6 +3205,21 @@
     "fetched": "2026-11-01"
   },
   {
+    "id": "737221bf",
+    "title": "Skeleton-Based Multi-Action Fusion Framework for Binary Classification of FIM Score From Simplified Rehabilitation Actions",
+    "date": "2026-10-16",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11739602",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Accurate assessment of each patient’s physical status is essential for individualized rehabilitation planning. The functional independence measure (FIM) is widely used for this purpose, enabling compr",
+    "tags": [
+      "policy",
+      "clinical"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
     "id": "07440460",
     "title": "Exclusive: Chariot Raises $10M To Help Consumers Fight Back Against Hidden Fees And Hard-To-Cancel Subscriptions",
     "date": "2026-10-15",
@@ -2886,6 +3351,65 @@
       "Science Corporation"
     ],
     "fetched": "2026-10-18"
+  },
+  {
+    "id": "ed46075e",
+    "title": "WPTNet-WPL: A Wave-Prior Transformer With Wasserstein Prior Learning for Interpretable Auditory Brainstem Response Assessment",
+    "date": "2026-10-13",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11735279",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Auditory brainstem response (ABR) testing typically relies on repeated recordings under multiple sound pressure level (dB) conditions and manual interpretation based on clinical experience. This appro",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "d814da39",
+    "title": "Personalized Deep Brain Stimulation Programming for Treatment-Resistant Depression: A Dual-Level Bayesian Optimization Framework",
+    "date": "2026-10-13",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11735250",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Objective: Postoperative deep brain stimulation (DBS) programming for intractable depression requires navigating a large parameter space under tight clinical time constraints. As the number of electro",
+    "tags": [
+      "funding",
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "317c1a98",
+    "title": "Haptic Connection to a Partner Enhances Motor Learning Retention in Older Adults: Implications for Multiplayer Robotic Rehabilitation",
+    "date": "2026-10-12",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11733302",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "There is a growing interest in understanding how haptic communication between individuals can improve motor learning, particularly in the context of robot-assisted neurorehabilitation. Multi-user robo",
+    "tags": [
+      "partnership"
+    ],
+    "companies": [],
+    "fetched": "2026-12-14"
+  },
+  {
+    "id": "adf15ebd",
+    "title": "2 Brain-Computer Interface Stocks to Watch While Neuralink Stays Private - InvestorPlace",
+    "date": "2026-10-12",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMixwFBVV95cUxNYm1relItOHNDSjA1ZVlocGRmR01HZFZoY0lyWEpOWElDbGVkY3FWZlNrWHA0MGFtcGlzZ3o0eDVlVXROMDlyRnJPeWZVcTNpRUNWZWhEMnlsZVhIMkpnaXZ3TGVmaDJtWnc3WnFyRkcwaFZPVVhNUjdmV3VBRHpoT3pybXlGbThwTWhSOW9fd25UcEd6VTJnMUUxT3dlSG9DUGwya1Y1TWJSMmd6RUM3SkgxZmZFOFVrdGtGck5vNWpRNTYxMjJz?oc=5",
+    "source": "GN: Neurotech M&A",
+    "source_category": "funding",
+    "summary": "2 Brain-Computer Interface Stocks to Watch While Neuralink Stays Private&nbsp;&nbsp;InvestorPlace",
+    "tags": [
+      "general"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-14"
   },
   {
     "id": "f6ebe224",
