@@ -1,21 +1,48 @@
 [
   {
     "type": "external",
-    "title": "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony",
-    "date": "2026-12-14",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]18002",
+    "title": "Unity requires physically enforced agreement",
+    "date": "2026-12-15",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]19061",
     "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.18002v1 Announce Type: new Abstract: The axon initial segment (AIS) is a specialized axonal compartment where action potentials are initiated. Experimental studies have revealed that activi",
+    "summary": "arXiv:2612.19061v1 Announce Type: new Abstract: A conscious scene is experienced as one scene, although many brain regions contribute to it. We propose that this unity requires physically enforced agr",
     "category": "research"
   },
   {
     "type": "external",
-    "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly",
-    "date": "2026-12-14",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]18114",
+    "title": "Evaluation of Classifier Performance and Reduced-Electrode Montages for a Pediatric Pictorial P300 BCI",
+    "date": "2026-12-15",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]19118",
     "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.18114v1 Announce Type: new Abstract: Symptomatic Alzheimer's disease (AD) is associated with cortical hyperexcitability, likely reflecting neuronal dysfunction. It is not known how early th",
+    "summary": "arXiv:2612.19118v1 Announce Type: new Abstract: Objective. P300-based brain-computer interfaces (BCIs) may provide access to augmentative and alternative communication (AAC), but classification method",
     "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "jamica: A JAX-Based Implementation of Adaptive Mixture ICA with an MNE-Python Interface",
+    "date": "2026-12-15",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]19610",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.19610v1 Announce Type: new Abstract: Independent component analysis (ICA) is widely used in electroencephalography (EEG). Adaptive Mixture ICA (AMICA) learns the probability distribution of",
+    "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "What Is a Brain-Computer Interface (BCI)? - UC Davis",
+    "date": "2026-12-14",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiekFVX3lxTFA0NmpmQnJwXy1BUkhkUGRhNFh5R01qQWpNWk5rYlM5eV90My1wVHpPU3pWaWk3VmRwNHJYRkpYQkJEUGRwQWVwUnd4YlBCUFhZTDFhNWhvSUVnMWlRM0RaZWtlN0w4ZEpiWGdnQVNOQm1LYVg3Z2FzS09n?oc=5",
+    "source": "Google News — BCI",
+    "summary": "What Is a Brain-Computer Interface (BCI)?&nbsp;&nbsp;UC Davis",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "ProShares OpenAI and Neuralink ETFs: How Pre-IPO Investing Works and When They Could Launch - EBC Financial Group",
+    "date": "2026-12-14",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMic0FVX3lxTFBWWlZwa0JRQXFGN0lURktIRDdpUmQ3RWtLdjJSSE8zTGk4SnBfNTJJdUNzQW4wVU5wbUdwMnNyY0RKbzFjR1NZcGJ6QVRIZlNmYWx5enhydVRXbWI2TGQ3YXIzdzVTZFluZExmb1JkbHY5UGc?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "ProShares OpenAI and Neuralink ETFs: How Pre-IPO Investing Works and When They Could Launch&nbsp;&nbsp;EBC Financial Group",
+    "category": "neurotechnology"
   },
   {
     "type": "external",
@@ -24,24 +51,6 @@
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMinwFBVV95cUxQNkRuSi1jQzhUR0VZMmgzM3FBTDBPblFoS0dFTzkxcTd6WFJ2TWZXX0RTMFNzZ0VqSElJMERCSnlDUnlObFVZX2MxaUlrWGZva0M5MWxFQnhYWnJrWmZJV3lBZXlpUGxUeEtJQzJKWTF5YmFEdzdhbzRwX05fUXZMbTlQMjNaVHZiZzJNdVBVZklDc3c1clphY25TQldYRTg?oc=5",
     "source": "Google News — BCI",
     "summary": "What’s Really Wrong With Brain-Computer Interfaces? 5 Joe Vukov Quotes&nbsp;&nbsp;Benedictine College",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Neuralink gets $5.8 million Texas grant for new $100M Del Valle facility - Austin American-Statesman",
-    "date": "2026-12-11",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMinAFBVV95cUxQUzJHaGR5VUhGZG1DbUJwMFp4cF9PQmcwT3k3UENSaDF2MUI2OUZhRXRCZWFCSUgyYmQzeE90Z0ZJZTlSMHVPM0w1SXJPQmRpSUxHb09LOXFleUdVR0tIYUQtUy0yN3gzUkprNkExSHAydklZeXhua05wNU5BOTcxV0RYZnR4NXVwWUJwQVYzV3NlZjYxUllqd2F5SUU?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Neuralink gets $5.8 million Texas grant for new $100M Del Valle facility&nbsp;&nbsp;Austin American-Statesman",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Elon Musk's Neuralink gets grant for $100M Del Valle facility - The Business Journals",
-    "date": "2026-12-10",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqAFBVV95cUxNZmQ5RkN6bWdMNHI0eWNLSi1hcS1PVnVSdW9hNWNNZS10SDFlY3E0SnkxV210ZXE0VURRbldMdG95N2ZVbDNfUXl3dkZER3B3UGdOc0E5Z3N3MEczN3dqd1pnQklJZ2RwQmFoUDdoODRxRElDR1RBR3JkVHpIZFdhYmFEaTlkcVhkVVlueGd0QlJ4Ukh3Z1M5S1kxT2djcW1yeXdCWVRSU3I?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Elon Musk's Neuralink gets grant for $100M Del Valle facility&nbsp;&nbsp;The Business Journals",
     "category": "neurotechnology"
   },
   {
@@ -64,11 +73,11 @@
   },
   {
     "type": "external",
-    "title": "Tether Evo’s latest research addresses one of the biggest challenges in brain-computer interfaces - TechCrunch",
-    "date": "2026-12-09",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi0AFBVV95cUxPYW9udFBiLWFEWGZfVVVxcFUxVHFuX1hRWDIyNzZLSENPSEtsX2JCQjZYd2J2eDByQXh3SEZlY1RvQV9lbW5FVnZEVE5DaG9md2pTVEhnd01UY29zUFNBWk9xeEpHNnQzM0VCY0g0cnYydF9qajQtZFM1QmNvaWVSTjJqTTgwdmhNaEtqVzl3ZmVjeDktYXBIcFM2LUQ5LTVsa0dQbldtRWpSSGI2cEhNYnRzNUlvV3RiLVp1QUlndVQ2RXBzaEJqMVZTZnVyOFZX?oc=5",
+    "title": "Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant - The University of North Carolina at Chapel Hill",
+    "date": "2026-12-04",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiZEFVX3lxTFB2TlMzc3RLLXpBUUVkOG9zeVBTNS1RcTRnbnQ0ZGg4YVVfNkNDN2xKYTlUOWZ4emdoWFBzYXVCZ3pLeE1uT0pqT3p6RVVGNk9ja09PaWxGejQtQnNRNDdaTV9MNHk?oc=5",
     "source": "Google News — BCI",
-    "summary": "Tether Evo’s latest research addresses one of the biggest challenges in brain-computer interfaces&nbsp;&nbsp;TechCrunch",
+    "summary": "Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant&nbsp;&nbsp;The University of North Carolina at Chapel Hill",
     "category": "neurotechnology"
   },
   {
@@ -100,15 +109,6 @@
   },
   {
     "type": "external",
-    "title": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period - Nature",
-    "date": "2026-11-26",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiX0FVX3lxTE1NSUE4VGxPbmVtdnhjNVo2c0FJUHh6RjNmTjB3WmNuWnhLbV9XOE9fdVpGMm5vNHNNZHNIdGxYVDBoZzhNeVhKOFZ6dG5NdWlSV2Z5OFdySzV2RnVacHN3?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period&nbsp;&nbsp;Nature",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
     "title": "Conductive Dyes Could Turn Hair Into EEG Electrodes",
     "date": "2026-11-25",
     "url": "hxxps://spectrum[.]ieee[.]org/hair-dye-eeg-electroencephalography",
@@ -136,15 +136,6 @@
   },
   {
     "type": "external",
-    "title": "The Neurological Battlefield: Neurotechnology And The Challenges For The Laws Of War - Legal 500",
-    "date": "2026-11-04",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi6gFBVV95cUxOLUlzT0kwWDMtcHozMWxDX2R1bVNMT1R6eHN1b0pZTkt2LVdMUDJTOElUSmNWS0p5cWI1dWJsd2lKV3J4QVZzanpjZWJwYXhmdVBfNXp6RkVBbkJTOFV2RVBkN0l6RDBtVWhGbms4Z2hpazN2amRldW9uUlFuNTVTbldWM1hrelQ3dVd5Zm5LNzFBMk92aElxUnNNcXlKZVFTWFg1cnNKTTdoXy1SYWlITEJmblk2dHJhRW1jbldUdXh5U0RKeW9NUDJKZ3NFcFZWMnp5MlVxVWJfcmQzYm02Vk9kc01keW5LcVE?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "The Neurological Battlefield: Neurotechnology And The Challenges For The Laws Of War&nbsp;&nbsp;Legal 500",
-    "category": "neuroethics"
-  },
-  {
-    "type": "external",
     "title": "U.K. Startup Demonstrates Controlling Drones via Brain Signals - National Defense Magazine",
     "date": "2026-10-26",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMivAFBVV95cUxQVk5HcW1BNjY2M295M1k4YjFSNl9jS09WZ0ZSUktPU1ZVRDYxMVMwNEdib0g2QmU0UzlTZThWRGRDSWFfck9Id1RfTFNBcGZLOElIaV9nbUFWT3dJZkVpd2g3WGFpazNiUWlScEJ4TE1hZlI5a21CUGlDdkJHTDNLaXdKT1pDOGdSN3RFTHo3SmpkWTJ3X25SWHlwLUtRemNCd1JBRkpMMWoxMVhrOExWSzJCRmxXNGRENzVYYg?oc=5",
@@ -163,11 +154,11 @@
   },
   {
     "type": "external",
-    "title": "AI visionary Ray Kurzweil joins neurotech startup Subsense as product and vision advisor - Fortune",
+    "title": "AI visionary Ray Kurzweil is joining a Silicon Valley startup developing a brain computer system that involves snorting nanoparticles - Fortune",
     "date": "2026-09-03",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMi-gFBVV95cUxPaWsxNURtUVhjV2pRRDVFR1Zza1QwWGVlWldvQWVGa0pVQ0x3Z3I1QzV4VmY4SjhXcmEzTTd0MmNLWWFPNFZ6cUszOGNFbC1kZ0FwczVLZXBiYzB4YkZDNzdjTDJ5cjBLb3pBLUtXUlJBSXZILWxOVWtOQVNTRkxEcmVDMnoxVU1lV0VUb2RhVE5mRkFKNmwzM3BleXBMVUdxQ1hodHNYbEFNdjAwN1dNVEtDejVzTFBCYWtVYVVHU1hSYjZWRE5sNjVGMTZoRTY5ZTJDMzFtNWNicXhuMkU5SUxjRDZHZUpMOHZoUU1kU0tyVFVRa1BqNjFR?oc=5",
     "source": "Google News — Neural Startups",
-    "summary": "AI visionary Ray Kurzweil joins neurotech startup Subsense as product and vision advisor&nbsp;&nbsp;Fortune",
+    "summary": "AI visionary Ray Kurzweil is joining a Silicon Valley startup developing a brain computer system that involves snorting nanoparticles&nbsp;&nbsp;Fortune",
     "category": "neurotechnology"
   },
   {
@@ -177,6 +168,15 @@
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMimwFBVV95cUxNSlR3UERFeVEtdWVqVHFfR19fUldCYTB4RXFXSVBqUkFZSVgtMG1oMF9PNV9scU5VRnAtdDFobmVjeDcydWR0MXhGLU5KT2pGdERMWVFCYVpoM1B2VC1xSEt0R2tMdkxja2RaaVl3TWpEZGVaTmdTdFB4TUVLU3dMdWlPa2hqak1CUWZyeUdqMmpFbnZ4TVk0aXBucw?oc=5",
     "source": "Google News — MIND Act",
     "summary": "Would you trust your boss with data about your brain? California moves to regulate neurotech&nbsp;&nbsp;CalMatters",
+    "category": "neuroethics"
+  },
+  {
+    "type": "external",
+    "title": "The battle for your brain data is underway, and CA may step in - CalMatters",
+    "date": "2026-08-10",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMibkFVX3lxTE9rTEVzaEFreG9DZWZTaUZ3emdpMkdzY21kQ0N5N041VGZ1bGZxdnJmbDBKaVUzZExkX0phN3oyWlZPYzkxZFduZGxzbm54M3NBaUNsRlJGbVFhRk5BUWNEanJ0b1QzU2JjSHVfZWdn?oc=5",
+    "source": "Google News — MIND Act",
+    "summary": "The battle for your brain data is underway, and CA may step in&nbsp;&nbsp;CalMatters",
     "category": "neuroethics"
   },
   {
@@ -205,5 +205,14 @@
     "source": "Google News — MIND Act",
     "summary": "U.S. Senators Propose \"MIND Act\" to Study and Recommend National Standards for Protecting Consumers' Neural Data&nbsp;&nbsp;Davis Wright Tremaine",
     "category": "neuroethics"
+  },
+  {
+    "type": "external",
+    "title": "It Begins: Elon Musk Reveals First Human Patient Has Received ‘Neuralink’ Brain Implant - DMARGE",
+    "date": "2024-01-30",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiWEFVX3lxTFA4ZmtmT1NzN0RQd09uZkp6VXdFNlkyWXMxWnFoazBha1VyNlNmd2dhc3FjWmhJYXJJSVI5d3NhSjFRZjU5RTBVcVhkQUFwWHk0ekhoWDc0NmM?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "It Begins: Elon Musk Reveals First Human Patient Has Received ‘Neuralink’ Brain Implant&nbsp;&nbsp;DMARGE",
+    "category": "neurotechnology"
   }
 ]
