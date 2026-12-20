@@ -1,5 +1,219 @@
 [
   {
+    "id": "9dae844e",
+    "title": "EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm",
+    "date": "2026-12-20",
+    "url": "hxxps://www[.]biorxiv[.]org/content/10[.]64898/2026[.]12[.]18[.]775182v1?rss=1",
+    "source": "bioRxiv Neuro",
+    "source_category": "research",
+    "summary": "EEG microstates, brief periods of quasi-stable scalp topography, are increasingly used to study brain development, but whether their development reflects maturing brain states or the maturing EEG spec",
+    "tags": [
+      "research"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "341da649",
+    "title": "Ultrasound-based sulcal depth as a bedside biomarker of cortical maturation in newborns: establishment of gestational age-specific reference curves",
+    "date": "2026-12-20",
+    "url": "hxxps://www[.]sciencedirect[.]com/science/article/pii/S1053811926007123?dgcid=rss_sd_all",
+    "source": "NeuroImage",
+    "source_category": "research",
+    "summary": "Publication date: January 2027Source: NeuroImage, Volume 345Author(s): Wen Yao, Hanqi Zhang, Yi Zhou, Xiufang Shuai, Yun Liu, Canxiu Yang, Fangfang Xu, Chuanfen Gao, Chaoxue Zhang",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "8fa7ad35",
+    "title": "Task-state EEG brain network metrics are associated with maximum shoulder abduction strength in patients with rotator cuff injury",
+    "date": "2026-12-20",
+    "url": "hxxps://www[.]frontiersin[.]org/articles/10[.]3389/fnins[.]2026[.]1847800",
+    "source": "Frontiers Neuroscience",
+    "source_category": "research",
+    "summary": "BackgroundShoulder abduction weakness is common in patients with rotator cuff injury and may reflect both peripheral musculoskeletal impairment and altered central neural regulation. Whether task-stat",
+    "tags": [
+      "funding",
+      "regulatory",
+      "clinical"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "0a8f2b7e",
+    "title": "Nerve growth factor beyond neuroprotection: from developmental plasticity to neuromodulation in early brain injury",
+    "date": "2026-12-20",
+    "url": "hxxps://www[.]frontiersin[.]org/articles/10[.]3389/fnhum[.]2026[.]1961760",
+    "source": "Frontiers Human Neuro",
+    "source_category": "research",
+    "summary": "Nerve Growth Factor (NGF), discovered by Rita Levi-Montalcini, has long been recognized as a pivotal regulator of neuronal survival and differentiation. Despite decades of experimental evidence suppor",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "02791596",
+    "title": "Elon Musk responds as Alex, a Neuralink clinical trial participant, shares how he uses his implant to des - The Times of India",
+    "date": "2026-12-20",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiwgJBVV95cUxQYnRUczF2WFNpWjA2SWQycjRGcTNDZ3Y3MUlianlYZGpKQWFycXhXYnlxVWJsdGNRT2tGUnRsajVtc0xBWXoxOElheDNtSE1LcGFfQmF3a3FzamhIVWIyUHp1NkwwbDdfTkt4WnF6akxKbFQ3dWk5bVVWR2JUM251OVc0enhSN3Raa2wycThvVmVnRjZYTGMyd3RSd2MxVjVmc3p6OUdXLUlmN0cyQ0w2ZGZLMG1lWU9QOU0tUHE1X1dMNjJ5V2RWMUtzeVlUR1B2OWtrSkh1azdmMGljeDBxRXc4Ykk4XzFDX25vZWdIUEVlUHMzRDFYYzJiLThjbnNaT2otUnBLOXlXYXpwb0lscmZDNWZXdUdpMENwZkNBTnZOcGRtRFpsaDM2ZnduUEVfdnRTa1YtbFItWko2RExzRG9R0gHHAkFVX3lxTE9Yd0tUcVF2b2E2bkRyRHViUGRaRzYtSFZhSGszVFFTeDBmUHdoR1dPbngtZmxRX3lCMmg2aHlKOEowQlpRNlFTTUR3X2plRklKWUxsTmhCMFV0WDcyazdmci1LSE1IWWx6d0RLRmpZSU1zUGRXdTZBZ2ZHQjFscEhxcy01NVB4S29YcEFJOEN2N1J5V1VUWnAwdnVfV1lWSFR6Z0EwMjJUNUdOSzBWbWQxRmZyRjNUQnFLZlZKSjZtdWh4VXFXeXJXTTQ4LVVUY09zaUpGZ0tvX3RJaE1FUkVBM1lCRUhBb1JIZU16UTRQLU1idExsREQyRnZNZ2FlN1JrLWhydUdwZzFabXVnQzBDVDRlOHRMT08zSUpZVlFnVkRJU0hoZ3JqT3ZDNURhVEFyMDFjMEdnb0pRWXI3NTRsRldLTno5Yw?oc=5",
+    "source": "GN: BCI Trials",
+    "source_category": "clinical",
+    "summary": "Elon Musk responds as Alex, a Neuralink clinical trial participant, shares how he uses his implant to des&nbsp;&nbsp;The Times of India",
+    "tags": [
+      "product",
+      "research",
+      "clinical"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "a03b2874",
+    "title": "MEG interference rejection with surface harmonics",
+    "date": "2026-12-19",
+    "url": "hxxps://www[.]biorxiv[.]org/content/10[.]64898/2026[.]12[.]18[.]775153v1?rss=1",
+    "source": "bioRxiv Neuro",
+    "source_category": "research",
+    "summary": "Magnetoencephalography (MEG) data are typically preprocessed using model-based interference-rejection techniques such as the signal-space separation (SSS) method. Traditionally, SSS has utilized vecto",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "f34670aa",
+    "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+    "date": "2026-12-18",
+    "url": "hxxps://news[.]crunchbase[.]com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+    "source": "Crunchbase News",
+    "source_category": "funding",
+    "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass eve",
+    "tags": [
+      "funding"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "7ff9fbf3",
+    "title": "Nyra Medical raises $77M to develop mitral valve repair device",
+    "date": "2026-12-18",
+    "url": "hxxps://www[.]medtechdive[.]com/news/nyra-medical-raises-77m-to-develop-mitral-valve-repair-device/886278/",
+    "source": "MedTech Dive",
+    "source_category": "product",
+    "summary": "The Series B round, to which Medtronic contributed, will support development of a challenger to devices from Abbott and Edwards Lifesciences.",
+    "tags": [
+      "funding",
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "78e302dd",
+    "title": "Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price",
+    "date": "2026-12-18",
+    "url": "hxxps://medcitynews[.]com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News",
+    "source_category": "funding",
+    "summary": "Novo’s Glemway is a next-generation obesity drug comprised of two peptides. While the greater weight reduction achieved by this combination was sufficient to secure FDA approval, Glemway still fell sh",
+    "tags": [
+      "product",
+      "regulatory"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "ffa2d930",
+    "title": "Neuralink Wins First FDA Pivotal Trial for an Intracortical Brain Implant, Says Chandan Lodha - BigGo Finance",
+    "date": "2026-12-18",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiW0FVX3lxTFBSR0RwVV9MY19lSVo0YUlpSVN2QmREb19veU4tYkZYZ3lURG9uV1FHbzZhcEE0YmdMUnNJWXp1ajRaa2hneVB0UUtrYXUydm15eUhvcWlJbElibk0?oc=5",
+    "source": "GN: BCI FDA",
+    "source_category": "regulatory",
+    "summary": "Neuralink Wins First FDA Pivotal Trial for an Intracortical Brain Implant, Says Chandan Lodha&nbsp;&nbsp;BigGo Finance",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [
+      "Neuralink"
+    ],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "56169c4e",
+    "title": "Edwards recalls Ecliptis left atrial appendage device",
+    "date": "2026-12-17",
+    "url": "hxxps://www[.]medtechdive[.]com/news/edwards-recalls-ecliptis-left-atrial-appendage-device/886184/",
+    "source": "MedTech Dive",
+    "source_category": "product",
+    "summary": "Following FDA clearance of the LAA exclusion device in June, Edwards told customers in November to stop using Ecliptis due to a clip detachment issue.",
+    "tags": [
+      "product",
+      "regulatory",
+      "research"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "c9625676",
+    "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT® Clinical Trial for Recurrent Brain Metastases",
+    "date": "2026-12-17",
+    "url": "hxxps://www[.]globenewswire[.]com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases[.]html",
+    "source": "GlobeNewswire MedEquip",
+    "source_category": "funding",
+    "summary": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT® Clinical Trial for Recurrent Brain Metastases",
+    "tags": [
+      "product",
+      "regulatory",
+      "research",
+      "clinical"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "4f6754dc",
+    "title": "A cortical functional network mediating naturalistic navigation in humans",
+    "date": "2026-12-15",
+    "url": "hxxps://www[.]nature[.]com/articles/s41593-026-02528-1",
+    "source": "Nature Neuroscience",
+    "source_category": "research",
+    "summary": "",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "89390a07",
+    "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+    "date": "2026-12-15",
+    "url": "hxxp://www[.]fda[.]gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+    "source": "FDA Press Releases",
+    "source_category": "regulatory",
+    "summary": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspe",
+    "tags": [
+      "product",
+      "regulatory"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
     "id": "188d1429",
     "title": "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony",
     "date": "2026-12-14",
@@ -141,6 +355,34 @@
     ],
     "companies": [],
     "fetched": "2026-12-14"
+  },
+  {
+    "id": "3dae77c2",
+    "title": "What Is a Brain-Computer Interface (BCI)? - UC Davis",
+    "date": "2026-12-14",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiekFVX3lxTFA0NmpmQnJwXy1BUkhkUGRhNFh5R01qQWpNWk5rYlM5eV90My1wVHpPU3pWaWk3VmRwNHJYRkpYQkJEUGRwQWVwUnd4YlBCUFhZTDFhNWhvSUVnMWlRM0RaZWtlN0w4ZEpiWGdnQVNOQm1LYVg3Z2FzS09n?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "What Is a Brain-Computer Interface (BCI)?&nbsp;&nbsp;UC Davis",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "5f28a894",
+    "title": "Advanced Micro Devices (AMD) Pushes Brain Interface Hardware And Joins AI Rules Fight - Yahoo Finance",
+    "date": "2026-12-14",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMingFBVV95cUxPSmlNcWtKalFGdGdtQ2hWMDlxaUZIS2VSZDlPYkE2el9vcUxGY0FleS1HYTBYdWRaYkRMbDkyaVFfMXJjZEkxYUZqQWpadWhkdk9neHVkT3Z5ZGhwemJUMHRxU1pISEZaZUtleWRmT3A1ZXAtbnRaYzlkZ3FHSEltSFc4al90VmFXWUdmNWlWZDRCWlRqR1dtajQ4T1ljdw?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Advanced Micro Devices (AMD) Pushes Brain Interface Hardware And Joins AI Rules Fight&nbsp;&nbsp;Yahoo Finance",
+    "tags": [
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
   },
   {
     "id": "87efe8e6",
@@ -417,6 +659,34 @@
     ],
     "companies": [],
     "fetched": "2026-12-14"
+  },
+  {
+    "id": "8d5423d0",
+    "title": "EU: Workplace Brain Data Rules Emerge for Neurotech - Wansom AI",
+    "date": "2026-12-07",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMivwFBVV95cUxPUDNuczd2eHQ1WC1TRDJxN3ZkdjJIN3IzdjlkUENjMUVIWFV6T1VqNTNxQ1cyQnVlRWFrRXlwaDNmZWlqWkk4bXFXVk1aLWstb0VuY3hUTUhUMno2NHIwcHg5aWFpUHBiVVdmQ3ktX1RiVFhmbk9HNzd5a2xsbngtXzgydlhHbXlJU1p1UVk4Y3FTaFlTbzl5RTlVMnVqbGtsMUxMWmxjZWNyQWJVSlNVX1lmWV9uMElEZjZzeGZrbw?oc=5",
+    "source": "GN: Neurotech Regulation",
+    "source_category": "regulatory",
+    "summary": "EU: Workplace Brain Data Rules Emerge for Neurotech&nbsp;&nbsp;Wansom AI",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "4935b41e",
+    "title": "The letter nobody wants: Why cybersecurity is stalling medical device submissions - MedTech Dive",
+    "date": "2026-12-07",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMitwFBVV95cUxPTTg4X3B4TkVfZDdfS1VZRjE4S0pEWkgxbXY2cGJZY0hybFhPV3RoWEdSdVJLMTJHbFo4dlNCcUM1MGo4WFBGMDdGa2t2Y0szS1BJTWdDdEx2MXU5V3djdlpHbHNsNzFFeVpETm14eU9aYnBSczVseXdzdWVmR0ppNlZiVFl1WUpkYk9YbWpmbzlsV2t6T0tFc0dXbEppWDFVVklhSkxFTThDam1VZWtwUFZtSWZUZzQ?oc=5",
+    "source": "GN: MedDevice Security",
+    "source_category": "regulatory",
+    "summary": "The letter nobody wants: Why cybersecurity is stalling medical device submissions&nbsp;&nbsp;MedTech Dive",
+    "tags": [
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
   },
   {
     "id": "de78b670",
@@ -1023,6 +1293,20 @@
     "fetched": "2026-11-29"
   },
   {
+    "id": "22c06645",
+    "title": "[Comment] Deep brain stimulation for Tourette's syndrome",
+    "date": "2026-11-27",
+    "url": "hxxps://www[.]thelancet[.]com/journals/laneur/article/PIIS1474-4422(26)00431-X/fulltext?rss=yes",
+    "source": "Lancet Neurology",
+    "source_category": "research",
+    "summary": "Tourette's syndrome is a neurodevelopmental disorder characterised by motor and vocal tics that, in severe cases, can substantially impair everyday functioning and cause pain or self-injury. Although ",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
     "id": "1e99f8fa",
     "title": "Comprehensive benchmarking of EEG biomarkers for Parkinson’s disease: robustness, reliability, and clinical discriminability across multiple datasets",
     "date": "2026-11-26",
@@ -1284,6 +1568,22 @@
       "Neuralink"
     ],
     "fetched": "2026-11-29"
+  },
+  {
+    "id": "3ed257a6",
+    "title": "Paradromics partners with NVIDIA on brain interfaces - MobiHealthNews",
+    "date": "2026-11-23",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMihwFBVV95cUxQTF8tWFh5SEZLbmpCcFp3REQ0a0drQjlBMUdwbnVGSnA0N2dRQzFiTDJXczdaYktGWktPOFA4MlRBM0tzblVqcUZadEkwRUtGdEd4TWZ4SFRnS0s0aTlZWnZvOURTMnA3RkszaDVQS19ObXZfM19kTW9JdlptSktlcFR5YklYc2s?oc=5",
+    "source": "GN: BCI Funding",
+    "source_category": "funding",
+    "summary": "Paradromics partners with NVIDIA on brain interfaces&nbsp;&nbsp;MobiHealthNews",
+    "tags": [
+      "partnership"
+    ],
+    "companies": [
+      "Paradromics"
+    ],
+    "fetched": "2026-12-20"
   },
   {
     "id": "ea3765f3",
@@ -1609,6 +1909,23 @@
     ],
     "companies": [],
     "fetched": "2026-11-29"
+  },
+  {
+    "id": "2ce7733c",
+    "title": "Science Corporation’s brain tech is worth $3.5 billion after new funding - Yahoo Finance",
+    "date": "2026-11-17",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMingFBVV95cUxNVVMxeDVoRlNFMFdjdTNWRVZOVUg5a0oycHBYU3RmT2FiQWpIRmZvMVlva3BOeGVVb3BCZFdwZ3VDcmYzTXNRWHBHQnhvZHhfYzg5a2lsMFRMU2NNY0dlVEw3VzByc01kT1dWeVRjRjdRVDd5N2JzVHkwaWttWTQ4bUswMS1QTmdkTnRQbC14clNNV19GaXVWT0tHdm9qZw?oc=5",
+    "source": "GN: BCI Companies",
+    "source_category": "product",
+    "summary": "Science Corporation’s brain tech is worth $3.5 billion after new funding&nbsp;&nbsp;Yahoo Finance",
+    "tags": [
+      "funding",
+      "policy"
+    ],
+    "companies": [
+      "Science Corporation"
+    ],
+    "fetched": "2026-12-20"
   },
   {
     "id": "f7643229",
@@ -2079,6 +2396,20 @@
     ],
     "companies": [],
     "fetched": "2026-12-06"
+  },
+  {
+    "id": "02278994",
+    "title": "Wearable sleep trackers are using your brainwaves to train AI models without explicit user consent — tens of millions of hours of EEG data harvested - Tom's Hardware",
+    "date": "2026-11-09",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqAJBVV95cUxQR2dnR0xsTnY1MTJkcWlOSWdIaUp5TEk2TWdDZnpEVkdGcnotWTBVWkVwUXB6Qnp2UHZHZjRtT2dQUGhPUzJ1Z1VOOWtCTzgtcVpONlhpU3lrNEM1dU5pTGs1azVmNkNrbTJFWVVKN2xvUzVjSzFKYTlZUWE2MWxFVkZ6U1VXTkxHUEJIUHBwRGxGRTlCYUViLVlzb0xXSFNmekV2b0JoUDhNdmQ1ZmpJWUdMcHhhMWlMV1REbkVuUXRCdGw1UFIwa1JGVjdkYW1NQTVfOVRYMUNxWGpxd3E3WE1WZ0dTUy1qX2I2SWhtQ0k5X2dVVUtZeExPVXFveFQ2UDk4TUZwc3VZblpjOGxmLXVNZFlyTmh5a1ZaQ1RCWmgxbkw4dkZKMg?oc=5",
+    "source": "GN: Consumer EEG",
+    "source_category": "product",
+    "summary": "Wearable sleep trackers are using your brainwaves to train AI models without explicit user consent — tens of millions of hours of EEG data harvested&nbsp;&nbsp;Tom's Hardware",
+    "tags": [
+      "product"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
   },
   {
     "id": "1af4f6fa",
@@ -2651,6 +2982,20 @@
     "fetched": "2026-11-01"
   },
   {
+    "id": "5b87fb74",
+    "title": "Evolution of Residual Forearm Muscle Synergies During Intact-Limb sEMG Template-Guided Control Training",
+    "date": "2026-10-29",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11763711",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Residual-limb myoelectric control training involves motor learning and progressive adaptation of residual-limb muscle activation patterns. However, conventional assessments predominantly rely on behav",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
     "id": "090aeab0",
     "title": "Brain-computer interface startup NeuroXess raises RMB 700 million in Series B funding - TechNode",
     "date": "2026-10-28",
@@ -2890,6 +3235,20 @@
     "fetched": "2026-12-06"
   },
   {
+    "id": "3e75d543",
+    "title": "Muscle Synergy and Kinematic Alterations During Rapid Arm Raising in Chronic Low Back Pain",
+    "date": "2026-10-23",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11751654",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Chronic nonspecific low back pain (CNLBP) is persistently associated with altered motor control strategies, yet how these underlying muscle coordination changes translate into observable functional mo",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
     "id": "345f7815",
     "title": "From confidence to caution: conformal gating for cross-session motor imagery brain–computer interfaces",
     "date": "2026-10-22",
@@ -2904,6 +3263,34 @@
     ],
     "companies": [],
     "fetched": "2026-10-25"
+  },
+  {
+    "id": "c4bb75d3",
+    "title": "Time-Delay-Aware Causal Autoencoder for Neurological Disorder Recognition",
+    "date": "2026-10-22",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11746101",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Brain networks have become a crucial approach for characterizing interactions among brain regions, offering a powerful tool for understanding the pathological mechanisms underlying neurological disord",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
+    "id": "ee3a8893",
+    "title": "Beyond BMI: The Role of Anthropometric Measurements in Predicting Plantar Pressure Distribution and Gait Biomechanics",
+    "date": "2026-10-22",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11746139",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Plantar pressure (PP) is a key biomechanical parameter for assessing foot function, gait abnormalities, and injury risk. Although body mass index (BMI) correlates with PP magnitude/distribution during",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
   },
   {
     "id": "81fa3198",
@@ -2989,6 +3376,20 @@
     ],
     "companies": [],
     "fetched": "2026-12-14"
+  },
+  {
+    "id": "2a51d467",
+    "title": "Motor Unit Number Alteration in Parkinson’s Disease Revealed by a Novel Compound Muscle Action Potential Scan Examination",
+    "date": "2026-10-19",
+    "url": "hxxp://ieeexplore[.]ieee[.]org/document/11740773",
+    "source": "IEEE TNSRE",
+    "source_category": "research",
+    "summary": "Parkinson’s disease (PD) is a common central nervous system neurodegenerative disease. The peripheral neuromuscular changes underlying its typical motor symptoms have yet to be fully elucidated. In th",
+    "tags": [
+      "policy"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
   },
   {
     "id": "2a17b9a2",
@@ -3875,6 +4276,20 @@
     "fetched": "2026-11-29"
   },
   {
+    "id": "44bf8654",
+    "title": "These EEG Headphones Turn Your Daily Habits Into Brain Health Data - IEEE Spectrum",
+    "date": "2026-10-01",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiY0FVX3lxTE9CMHFrdTZueGlrb212UHV6QzlEbnBYelZESGtyWWFfZTQ3ZzE3bHYtZHNBNjRaOUoxWFR3aHoyaWhBT2VhQzl1S1c0bU5yaU5kTHlybFNCczJXSng4NWFCSGJYMA?oc=5",
+    "source": "GN: Consumer EEG",
+    "source_category": "product",
+    "summary": "These EEG Headphones Turn Your Daily Habits Into Brain Health Data&nbsp;&nbsp;IEEE Spectrum",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
+  },
+  {
     "id": "365395a7",
     "title": "World’s First Fully Implanted Cochlear Implant Reaches Patients",
     "date": "2026-09-30",
@@ -4717,6 +5132,20 @@
     ],
     "companies": [],
     "fetched": "2026-10-18"
+  },
+  {
+    "id": "c74ce1ca",
+    "title": "PL Capital Is Building a Venture Firm for the Research That Looks Too Early - yespress.io",
+    "date": "2026-08-16",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiREFVX3lxTE9ZSENoaE1EYnFHMTM0a0ZkNnlDTzNVRlVuSG50MnVnSDVIWG1rbHluZi1qNkl5VGFNbGVKT1lhcGN4ZGdu?oc=5",
+    "source": "GN: Neurotech VC",
+    "source_category": "funding",
+    "summary": "PL Capital Is Building a Venture Firm for the Research That Looks Too Early&nbsp;&nbsp;yespress.io",
+    "tags": [
+      "general"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
   },
   {
     "id": "3dafe69f",
@@ -7396,6 +7825,21 @@
       "Science Corporation"
     ],
     "fetched": "2026-10-11"
+  },
+  {
+    "id": "8301baa1",
+    "title": "US CISA, G7 Partners in Europe and Asia Release Minimum Elements for AI Software Bills of Materials - Morgan Lewis",
+    "date": "2026-06-16",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi1gFBVV95cUxPUVZJMjJaZnhKdlFHWmFLSE9QSnl1V0QtQnBvd183YUxtczhCY0pwSFkzODJJU0VZLXlfNU5udmJEcTlxS05IenhQdjdvMzdYcFZhVW5XUUUwdEZSakVMNnJMaS0ySFFWTFA0dHRWc3FFMUNCb3RGR0pRTkYtWmRpT1BHekd6WmJ2aEZLRXRNdUd1UDJtOTBiS2ZJUzkwd0NSeElQdE1SSVBnMkFhV2JsY3RGdlBhajFhTWNRdEVSaEJ6S1FncHh4S0dHUE9pMXhPb2pLSUlB?oc=5",
+    "source": "GN: MedDevice Security",
+    "source_category": "regulatory",
+    "summary": "US CISA, G7 Partners in Europe and Asia Release Minimum Elements for AI Software Bills of Materials&nbsp;&nbsp;Morgan Lewis",
+    "tags": [
+      "policy",
+      "partnership"
+    ],
+    "companies": [],
+    "fetched": "2026-12-20"
   },
   {
     "id": "495e843c",
