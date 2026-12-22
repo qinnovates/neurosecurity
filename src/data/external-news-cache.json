@@ -1,11 +1,47 @@
 [
   {
     "type": "external",
-    "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-    "date": "2026-12-21",
-    "url": "hxxps://www[.]wired[.]com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-    "source": "Wired",
-    "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+    "title": "Biomedicine | China’s brain-computer interface gains put it ahead in tech race - South China Morning Post",
+    "date": "2026-12-22",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMivgFBVV95cUxNTXRVQnRFZVYteTR6NlhENnphMzhfakR2azNWU2pXd0I1QU9VTmFrY1J2SEE2SVlBSWswRkpTM3VxcEpNWl9rMmpObUdxVG1jbkplVG9iajJvaE1kY0tLaUY5bEVDc3R6TGZnVUJ1clRDZ21hakczdFFuT1lLRFU3MFZieWFOTHV0OC1iem1pRTJNU2hlVFhWVzltdVpzenNZUExTMHdwcXV6MzAxT09ESUJaUk1QbExpWGxZbW9n?oc=5",
+    "source": "Google News — BCI",
+    "summary": "Biomedicine | China’s brain-computer interface gains put it ahead in tech race&nbsp;&nbsp;South China Morning Post",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Elon Musk called med school 'pointless.' Now Neuralink wants an M.D. to help improve its surgical robot - Fortune",
+    "date": "2026-12-22",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMilAFBVV95cUxOQlNJc3BmNkZ2eWdsbkVaM2t0SGE3X0VtWmVxUlAyYXFrbHF3TGNaM29mZEJIRGhhWmFNVmFRQ1I4SW15c1JsYzI1N0xFOFVFaHlkMlRiUGd6ejJOS2YtT3VpOHJSX3NxTUZ3Z1UwUWIyUEhfdzRtdzFVaTd1QjdKVWd2NUd2ZC1ORG9aS0tGZjUyYk1W?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Elon Musk called med school 'pointless.' Now Neuralink wants an M.D. to help improve its surgical robot&nbsp;&nbsp;Fortune",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Musk: Neuralink Blindsight awaiting FDA approval - Breakingthenews.net",
+    "date": "2026-12-22",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMimAFBVV95cUxPYVhTWEstNmRwdTZEMmJmVDZJNzFmbm4yQWdHNmNwT2h3ZzlFUDRqWlFHM3lNYi1FTkFaUVpqVVAtNEtqWTNCNUtkR054RHo4QmJQWEQ5ZFdyeXA4VEt4MlY3LTlFQnY2WHRZRDZHQV85bDlqemVEUW9iUnBiX3p4TW5tMDczMzZ5dWpXSmY2TGg0LUtKaThDdQ?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Musk: Neuralink Blindsight awaiting FDA approval&nbsp;&nbsp;Breakingthenews.net",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "edgeofpy: a Python toolbox for measuring the distance to criticality in brain dynamics",
+    "date": "2026-12-22",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]31634",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.31634v1 Announce Type: new Abstract: The hypothesis that the brain operates near a critical point, poised between order and disorder, has motivated many ways of measuring how close neural a",
+    "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "The Top 5 Biomedical Stories of 2026",
+    "date": "2026-12-22",
+    "url": "hxxps://spectrum[.]ieee[.]org/top-biomedical-news-2026",
+    "source": "IEEE Spectrum",
+    "summary": "IEEE Spectrum’s biomedical coverage this year spanned a wide range of technologies, all designed to help keep us healthy. In some stories, we explored the devices that can help people in daily life. O",
     "category": "neurotechnology"
   },
   {
@@ -19,33 +55,6 @@
   },
   {
     "type": "external",
-    "title": "Biomedicine | China moves ahead on brain-computer interfaces - South China Morning Post",
-    "date": "2026-12-21",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMivgFBVV95cUxNTXRVQnRFZVYteTR6NlhENnphMzhfakR2azNWU2pXd0I1QU9VTmFrY1J2SEE2SVlBSWswRkpTM3VxcEpNWl9rMmpObUdxVG1jbkplVG9iajJvaE1kY0tLaUY5bEVDc3R6TGZnVUJ1clRDZ21hakczdFFuT1lLRFU3MFZieWFOTHV0OC1iem1pRTJNU2hlVFhWVzltdVpzenNZUExTMHdwcXV6MzAxT09ESUJaUk1QbExpWGxZbW9n?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Biomedicine | China moves ahead on brain-computer interfaces&nbsp;&nbsp;South China Morning Post",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Prevalence of rhythmic brain oscillations in EEG dynamics",
-    "date": "2026-12-21",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]29490",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.29490v1 Announce Type: new Abstract: Oscillatory brain dynamics has been studied extensively for a century using electroencephalography, and spatial and temporal characteristics of oscillat",
-    "category": "research"
-  },
-  {
-    "type": "external",
-    "title": "Across-Brain Rhythms",
-    "date": "2026-12-21",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]29661",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.29661v1 Announce Type: new Abstract: Neural oscillations are usually studied within single brains, yet human behaviour unfolds between them. Hyperscanning shows that partners converge and d",
-    "category": "research"
-  },
-  {
-    "type": "external",
     "title": "Tether Evo’s latest research addresses one of the biggest challenges in brain-computer interfaces - TechCrunch",
     "date": "2026-12-20",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMi0AFBVV95cUxPYW9udFBiLWFEWGZfVVVxcFUxVHFuX1hRWDIyNzZLSENPSEtsX2JCQjZYd2J2eDByQXh3SEZlY1RvQV9lbW5FVnZEVE5DaG9md2pTVEhnd01UY29zUFNBWk9xeEpHNnQzM0VCY0g0cnYydF9qajQtZFM1QmNvaWVSTjJqTTgwdmhNaEtqVzl3ZmVjeDktYXBIcFM2LUQ5LTVsa0dQbldtRWpSSGI2cEhNYnRzNUlvV3RiLVp1QUlndVQ2RXBzaEJqMVZTZnVyOFZX?oc=5",
@@ -55,47 +64,20 @@
   },
   {
     "type": "external",
-    "title": "Elon Musk responds as Alex, a Neuralink clinical trial participant, shares how he uses his implant to des - The Times of India",
-    "date": "2026-12-20",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiwgJBVV95cUxQYnRUczF2WFNpWjA2SWQycjRGcTNDZ3Y3MUlianlYZGpKQWFycXhXYnlxVWJsdGNRT2tGUnRsajVtc0xBWXoxOElheDNtSE1LcGFfQmF3a3FzamhIVWIyUHp1NkwwbDdfTkt4WnF6akxKbFQ3dWk5bVVWR2JUM251OVc0enhSN3Raa2wycThvVmVnRjZYTGMyd3RSd2MxVjVmc3p6OUdXLUlmN0cyQ0w2ZGZLMG1lWU9QOU0tUHE1X1dMNjJ5V2RWMUtzeVlUR1B2OWtrSkh1azdmMGljeDBxRXc4Ykk4XzFDX25vZWdIUEVlUHMzRDFYYzJiLThjbnNaT2otUnBLOXlXYXpwb0lscmZDNWZXdUdpMENwZkNBTnZOcGRtRFpsaDM2ZnduUEVfdnRTa1YtbFItWko2RExzRG9R0gHHAkFVX3lxTE9Yd0tUcVF2b2E2bkRyRHViUGRaRzYtSFZhSGszVFFTeDBmUHdoR1dPbngtZmxRX3lCMmg2aHlKOEowQlpRNlFTTUR3X2plRklKWUxsTmhCMFV0WDcyazdmci1LSE1IWWx6d0RLRmpZSU1zUGRXdTZBZ2ZHQjFscEhxcy01NVB4S29YcEFJOEN2N1J5V1VUWnAwdnVfV1lWSFR6Z0EwMjJUNUdOSzBWbWQxRmZyRjNUQnFLZlZKSjZtdWh4VXFXeXJXTTQ4LVVUY09zaUpGZ0tvX3RJaE1FUkVBM1lCRUhBb1JIZU16UTRQLU1idExsREQyRnZNZ2FlN1JrLWhydUdwZzFabXVnQzBDVDRlOHRMT08zSUpZVlFnVkRJU0hoZ3JqT3ZDNURhVEFyMDFjMEdnb0pRWXI3NTRsRldLTno5Yw?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Elon Musk responds as Alex, a Neuralink clinical trial participant, shares how he uses his implant to des&nbsp;&nbsp;The Times of India",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Brain Implants in 2026: Neuralink, Synchron, Paradromics and the Race to Restore Speech - Technology Org",
-    "date": "2026-12-19",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMisgFBVV95cUxQWkZnMWtscThkV09mam9ybkI3WmxQTlF4U01FM0JSbG1yUnpSci1DTDBYNUJveDdsd0ZfSEJMMGZyQ3JjNm5wbmpUd0JzWlViOXNPQXR0eHUwSVplano2bEdQR285ZWVBQkJEaUJQWjJUa3ZmTGRNNFBQT2NqTkdXQnV5MWU5YUFSTUJFUXVNb1piNzE4NG1rZ3dVWWZnS1pKWjYzUlpQNWdETVFGNklzbTB3?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Brain Implants in 2026: Neuralink, Synchron, Paradromics and the Race to Restore Speech&nbsp;&nbsp;Technology Org",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper - Teslarati",
-    "date": "2026-12-16",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper&nbsp;&nbsp;Teslarati",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Star Brain Surgeon Takes on Musk’s Neuralink With Andreessen Horowitz Money - The Information",
-    "date": "2026-12-09",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqgFBVV95cUxOT25wbjVoNklXbm1XQTlXbEpJcEpBbnZGRl9NRTlsSWJ5alBmSVZSUG1KeXdIQldWUnFtdl9oODNILW13TDc1LUNnTl9iSVd4QlhwRVFyZmNGQWhpbHRQYjhqMWdkUnl2WUlmM29kbFUwSFQ4djdwbW9kUE9rNmYybTNldGN6T3pwQzFDVFhOZDAwcjFQQUJEVHRtdk1ZQldtSTBtVXV5RDZkdw?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Star Brain Surgeon Takes on Musk’s Neuralink With Andreessen Horowitz Money&nbsp;&nbsp;The Information",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces - PCMag Middle East",
-    "date": "2026-12-05",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMisAFBVV95cUxPNUhmSjdyNUFDbXlEdGc4VmVycDBhTmhfVFlQSGJuOHVQaXZ2QzhDdkJNLS1SUDN5TzVwSjJoVURBbFNmR1pHS01WLUoxUHNaU2txWnN3SGxaZVV0WkNFeHNXdm5qdy04dVRMMVhHOFNKaEVndXlCLWtKWjNYX3RSenI2OVdBYVhTakUtV1NRUUJGemlVUFN4YXROX2Z2UWt3Y1h0eXFrcERUU1Boc2pTUg?oc=5",
+    "title": "Brain implant startup Kaon looks to turn thoughts into speech, and it's hiring - San Francisco Business Times - The Business Journals",
+    "date": "2026-12-18",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqAFBVV95cUxNaWVmT3p1bFFtVEFqaERLUDljeUZKUlZSUERhSzVDR001UUNFQm9Oazd3U1FlanVQMVo0UXhYR0R1ZWhoaEY4cUNaMHFQN0hGV3NRNU5OdEg5aERreVdib2ljbzdUZVRoMGdGTVNsSXlUNXBkYjU4ZlJZT3lyYVVkd0JQbi1yLXNDMU83ZklldHBwU2ZDakhCekM1T1RZWGt3NHMydkZSekk?oc=5",
     "source": "Google News — Neural Startups",
-    "summary": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces&nbsp;&nbsp;PCMag Middle East",
+    "summary": "Brain implant startup Kaon looks to turn thoughts into speech, and it's hiring - San Francisco Business Times&nbsp;&nbsp;The Business Journals",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Robotic Arm Embodiment to Restore Physical Autonomy - Neuralink",
+    "date": "2026-12-08",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiY0FVX3lxTE5WMksxSFhiQkRRWldxSlBjdkZDLVdDWDl4cERwWnRWZmtZbS05cDA1WHJHZ19WYXJGSzV6MVNKM3RlODN1X0taODZERVZzMWpkZHFLSE1YX2YtU1Ata2NCLUJTSQ?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Robotic Arm Embodiment to Restore Physical Autonomy&nbsp;&nbsp;Neuralink",
     "category": "neurotechnology"
   },
   {
@@ -105,6 +87,15 @@
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiZEFVX3lxTFB2TlMzc3RLLXpBUUVkOG9zeVBTNS1RcTRnbnQ0ZGg4YVVfNkNDN2xKYTlUOWZ4emdoWFBzYXVCZ3pLeE1uT0pqT3p6RVVGNk9ja09PaWxGejQtQnNRNDdaTV9MNHk?oc=5",
     "source": "Google News — BCI",
     "summary": "Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant&nbsp;&nbsp;The University of North Carolina at Chapel Hill",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Neuralink gets FDA approval for its brain implant trial - Audacy",
+    "date": "2026-12-03",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMilwFBVV95cUxPaTFzRW5FeE40UXdBb0pKVVVZbkExN2dBQkJGc2w5RXFsVUlZaUhYZTlqQzZZdS1PX09UVVdLTlFRU0czWU55bFM2MndWdWJDUFBSTkFZRTBsaHdJQ1JzZklaVUxLZDdQb3ZmMjJ5MlgzUWE5ZjcyZ3N0ZzNUdkh3ZklOWDdKS3Ywc0R0V0hFekhSTmYyZkQ4?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Neuralink gets FDA approval for its brain implant trial&nbsp;&nbsp;Audacy",
     "category": "neurotechnology"
   },
   {
@@ -190,20 +181,20 @@
   },
   {
     "type": "external",
-    "title": "Post-2000s Tsinghua doctoral student launches a \"neural interface\" startup: turning human muscle reactions into tokens - eu.36kr.com",
+    "title": "Post-2000s Tsinghua doctoral student launches a \"neural interface\" startup: turning human muscle reactions into tokens - 36Kr",
     "date": "2026-08-23",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiU0FVX3lxTFBLOXdWeEQ1NlF3MlNyVDJmSTFxdHdxbkRzRkV1dFdVUlBYcThRbkgwQU15MExOLThCbm1PTG5NdlpCQ3o4ekc4cFhiVC16UWpKVjJr?oc=5",
     "source": "Google News — Neural Startups",
-    "summary": "Post-2000s Tsinghua doctoral student launches a \"neural interface\" startup: turning human muscle reactions into tokens&nbsp;&nbsp;eu.36kr.com",
+    "summary": "Post-2000s Tsinghua doctoral student launches a \"neural interface\" startup: turning human muscle reactions into tokens&nbsp;&nbsp;36Kr",
     "category": "neurotechnology"
   },
   {
     "type": "external",
-    "title": "The battle for your brain data is underway, and CA may step in - CalMatters",
+    "title": "Would you trust your boss with data about your brain? California moves to regulate neurotech - CalMatters",
     "date": "2026-08-10",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMibkFVX3lxTE9rTEVzaEFreG9DZWZTaUZ3emdpMkdzY21kQ0N5N041VGZ1bGZxdnJmbDBKaVUzZExkX0phN3oyWlZPYzkxZFduZGxzbm54M3NBaUNsRlJGbVFhRk5BUWNEanJ0b1QzU2JjSHVfZWdn?oc=5",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMimwFBVV95cUxNSlR3UERFeVEtdWVqVHFfR19fUldCYTB4RXFXSVBqUkFZSVgtMG1oMF9PNV9scU5VRnAtdDFobmVjeDcydWR0MXhGLU5KT2pGdERMWVFCYVpoM1B2VC1xSEt0R2tMdkxja2RaaVl3TWpEZGVaTmdTdFB4TUVLU3dMdWlPa2hqak1CUWZyeUdqMmpFbnZ4TVk0aXBucw?oc=5",
     "source": "Google News — MIND Act",
-    "summary": "The battle for your brain data is underway, and CA may step in&nbsp;&nbsp;CalMatters",
+    "summary": "Would you trust your boss with data about your brain? California moves to regulate neurotech&nbsp;&nbsp;CalMatters",
     "category": "neuroethics"
   },
   {
