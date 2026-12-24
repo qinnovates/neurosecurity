@@ -1,7 +1,7 @@
 {
   "$schema": "automation-registry",
   "description": "Central registry of all automation, workflows, triggers, and scheduled tasks in the qinnovate project.",
-  "last_updated": "2026-12-23T04:28:08.665Z",
+  "last_updated": "2026-12-24T04:35:12.971Z",
   "entries": [
     {
       "id": "gh-deploy",
@@ -52,7 +52,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/security-audit.yml",
       "status": "active",
-      "last_triggered": "2026-12-20T03:17:43Z",
+      "last_triggered": "2026-12-23T06:12:07Z",
       "last_status": "success",
       "dependencies": [
         ".github/security-audit/scripts/audit.py",
@@ -73,7 +73,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/update-news.yml",
       "status": "active",
-      "last_triggered": "2026-12-22T21:43:15Z",
+      "last_triggered": "2026-12-23T21:40:57Z",
       "last_status": "success",
       "dependencies": [
         "scripts/fetch-news.mjs"
@@ -154,7 +154,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/dependabot-auto-merge.yml",
       "status": "active",
-      "last_triggered": "2026-12-18T08:11:22Z",
+      "last_triggered": "2026-12-23T06:12:02Z",
       "last_status": "success",
       "dependencies": [
         "Dependabot PRs"
@@ -580,7 +580,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/update-registry.yml",
       "status": "active",
-      "last_triggered": "2026-12-23T04:27:48Z",
+      "last_triggered": "2026-12-24T04:34:53Z",
       "last_status": "unknown",
       "dependencies": [
         "scripts/update-automation-registry.mjs",
