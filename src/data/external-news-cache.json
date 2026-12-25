@@ -1,20 +1,38 @@
 [
   {
     "type": "external",
+    "title": "Neuralink implants first patient in pivotal ALS brain-computer interface trial - CEO Economy",
+    "date": "2026-12-25",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiowFBVV95cUxOcDNSVEFQN1NOdW5IUUxMQlVwZjNzVlJEUDM1N25PTHg2eTNrempBV0JCUmFYM2I2QTByLVdMd1kxV1JGZTdpQWF6ZFdlTko1VGxTM296MjVTZk1DR1AtZzYzeWJyRExOeXJOeUdYTFEtNDJSTXBPYTdBdnB3b0NHY3M3dnhEb0NsT2dsRUF2aGxORUZycEVIOHJGU3BPMGxmQzZF?oc=5",
+    "source": "Google News — BCI",
+    "summary": "Neuralink implants first patient in pivotal ALS brain-computer interface trial&nbsp;&nbsp;CEO Economy",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
+    "date": "2026-12-25",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]40432",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.40432v1 Announce Type: cross Abstract: Non-invasive communication brain-computer interfaces require EEG datasets that link internally generated communication with overt symbolic actions. We",
+    "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "Tether Evo’s latest research addresses one of the biggest challenges in brain-computer interfaces - TechCrunch",
+    "date": "2026-12-24",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi0AFBVV95cUxPYW9udFBiLWFEWGZfVVVxcFUxVHFuX1hRWDIyNzZLSENPSEtsX2JCQjZYd2J2eDByQXh3SEZlY1RvQV9lbW5FVnZEVE5DaG9md2pTVEhnd01UY29zUFNBWk9xeEpHNnQzM0VCY0g0cnYydF9qajQtZFM1QmNvaWVSTjJqTTgwdmhNaEtqVzl3ZmVjeDktYXBIcFM2LUQ5LTVsa0dQbldtRWpSSGI2cEhNYnRzNUlvV3RiLVp1QUlndVQ2RXBzaEJqMVZTZnVyOFZX?oc=5",
+    "source": "Google News — BCI",
+    "summary": "Tether Evo’s latest research addresses one of the biggest challenges in brain-computer interfaces&nbsp;&nbsp;TechCrunch",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
     "title": "The Top 10 Patents of 2026: Brain-Computer Interface Takes Top Spot Ahead of Space Transportation, Quantum Correction Inventions - IPWatchdog",
     "date": "2026-12-24",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMi7gFBVV95cUxQV2RMMExBeGdpRlVBeU1FcV9uQlZ1OGhUWXliWEdENlRFZEI4ZVdzcUY4WnM4ejkzemk3cWVKRWlNLXFfaElnSEE1NW9nVGF5TmhKUUtkeDM0cEVLNmZ4YV9WSzlXUmxLRTBWZ0psNEZocUgxZTVscGdsM1ZYbnhzM2dyUFY2NkNfZGI5ZHFxUl93V3pCSHU4U05TTjJoWXFBNUVvQVVEb3dXSHVYS2Z2akUxMHpsSHlONWx4YU5pczlxYTh4TVB4ang4WWNKZ1dmVHFnTm05TVU2RHhBQnJxcGcxVTdLU2l2aFA4U2Fn?oc=5",
     "source": "Google News — BCI",
     "summary": "The Top 10 Patents of 2026: Brain-Computer Interface Takes Top Spot Ahead of Space Transportation, Quantum Correction Inventions&nbsp;&nbsp;IPWatchdog",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "From \"Brain Reading\" to \"Brain Writing\": How Brain-Computer Interfaces Unlock the New Era of Visual Reconstruction - 36Kr",
-    "date": "2026-12-24",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiU0FVX3lxTE5HTTV0aEh0RXhKZlNQRWNFVndETzlLc2RZSTdwVUNfWllmN1FodWN1b1NSOWJ1dzItQ3JTMmVNYlZMLUNSWHdEOEFkYmVDSzJHQnJV?oc=5",
-    "source": "Google News — BCI",
-    "summary": "From \"Brain Reading\" to \"Brain Writing\": How Brain-Computer Interfaces Unlock the New Era of Visual Reconstruction&nbsp;&nbsp;36Kr",
     "category": "neurotechnology"
   },
   {
@@ -28,33 +46,6 @@
   },
   {
     "type": "external",
-    "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
-    "date": "2026-12-24",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]38943",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.38943v1 Announce Type: new Abstract: When we attend to a story, which brain operations unfold unconsciously, and which encode the current content of our consciousness? To address this issue",
-    "category": "research"
-  },
-  {
-    "type": "external",
-    "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
-    "date": "2026-12-24",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]37829",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.37829v1 Announce Type: cross Abstract: Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language",
-    "category": "research"
-  },
-  {
-    "type": "external",
-    "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
-    "date": "2026-12-24",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]38557",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.38557v1 Announce Type: cross Abstract: Electroencephalography (EEG) is central to diagnosing epilepsy and other neurological diseases, yet laborious to read and only moderately reproducible",
-    "category": "research"
-  },
-  {
-    "type": "external",
     "title": "Elon Musk Says Neuralink’s Blindsight for Restoring Vision Is ‘Ready for the First Human Implant’ After 5 - Benzinga",
     "date": "2026-12-23",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiqwJBVV95cUxNbGJnQ2NsRlZMZ2V2ZFZ4ZWFGejVEenNTWVBiYzE0amFpRWVmOF90SzhVdDByLWVPNXVpcDhFMjlNUlhWM0RMNGhtbUxXc0ZydHpCVGJIYndsbFltb2pmWlhTX2x0dF9fdFZadkplSnBPUS1lMk5wZFY1V2tNSzFrbV90X2ZUUEFIQjFKM2l1UHoycnV6MnJWM2ZJVlFBd24zejZCVmxCN3BfdFMzWnN1VmFPN084eU04ZWEzMWc4M1l2YWs0VFhIYVFTS0dsS1B4d1JXQVRsbENwTmgzemppeU12c3puUXllVmJPOGlFSWQtamFJemoxcnhCa0NROWZwbk9mN1NlWVkxS3pfNk1Td0plVDdLWTBBZHhRNlVKdm4tVWdtbDFUcURMRQ?oc=5",
@@ -64,20 +55,11 @@
   },
   {
     "type": "external",
-    "title": "RunYoung Raises $44m On Bet That BCIs Need Cause, Not Correlation - Medtech Insight",
-    "date": "2026-12-23",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi7AFBVV95cUxQaEQxWS1hU2FaemowR1VKQWJyWWNmVHMtdU9ZcGVDWFBCOVhYdW1sOTA4R2poSEQ0bmRIZ3NSSHdxVXZBMHlUMWxjSGZtakNnLUlITTB5dUR2eWM0cDE2TXRMTnF5OUNLb2pPRXZFSktSbmFJUHMxTTFiSExtVG94U2JpRHdXX0dQUDNTREFQb3BnNHVyaHZ1N0VOdERHSWtrSkdxZi1wRE1SUzY4VjlVdDM0S2N3Z1JsNjI1RmFDeU8tZ0FaQmlJelh3T2dyOVB0NDBzWjJoMXVLVE1xaVRQRmtvVHZiOTY4MERaMg?oc=5",
-    "source": "Google News — Neural Startups",
-    "summary": "RunYoung Raises $44m On Bet That BCIs Need Cause, Not Correlation&nbsp;&nbsp;Medtech Insight",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Potential Uses of Brain-Computer Interfaces for Military Applications - RAND",
+    "title": "Assessment of the Impact of Brain-Computer Interfaces for Military Applications - RAND",
     "date": "2026-12-22",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiaEFVX3lxTE90X0VYckpVTHBYbVJoaUJGaFdid0c2OUlwRTNwWnJjMzNTTS11YTN3dVVBOS1vd1c4T2RPTHZxY3o2S0hMQXIxd1FnYXVWRWNwcFZkUGRGVjJYTTJ1NnZRd3o0ZHlEN3lH?oc=5",
     "source": "Google News — BCI",
-    "summary": "Potential Uses of Brain-Computer Interfaces for Military Applications&nbsp;&nbsp;RAND",
+    "summary": "Assessment of the Impact of Brain-Computer Interfaces for Military Applications&nbsp;&nbsp;RAND",
     "category": "neurotechnology"
   },
   {
@@ -100,15 +82,6 @@
   },
   {
     "type": "external",
-    "title": "Tether Evo’s latest research addresses one of the biggest challenges in brain-computer interfaces - TechCrunch",
-    "date": "2026-12-20",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi0AFBVV95cUxPYW9udFBiLWFEWGZfVVVxcFUxVHFuX1hRWDIyNzZLSENPSEtsX2JCQjZYd2J2eDByQXh3SEZlY1RvQV9lbW5FVnZEVE5DaG9md2pTVEhnd01UY29zUFNBWk9xeEpHNnQzM0VCY0g0cnYydF9qajQtZFM1QmNvaWVSTjJqTTgwdmhNaEtqVzl3ZmVjeDktYXBIcFM2LUQ5LTVsa0dQbldtRWpSSGI2cEhNYnRzNUlvV3RiLVp1QUlndVQ2RXBzaEJqMVZTZnVyOFZX?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Tether Evo’s latest research addresses one of the biggest challenges in brain-computer interfaces&nbsp;&nbsp;TechCrunch",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
     "title": "Elon Musk responds as Alex, a Neuralink clinical trial participant, shares how he uses his implant to des - The Times of India",
     "date": "2026-12-20",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiwgJBVV95cUxQYnRUczF2WFNpWjA2SWQycjRGcTNDZ3Y3MUlianlYZGpKQWFycXhXYnlxVWJsdGNRT2tGUnRsajVtc0xBWXoxOElheDNtSE1LcGFfQmF3a3FzamhIVWIyUHp1NkwwbDdfTkt4WnF6akxKbFQ3dWk5bVVWR2JUM251OVc0enhSN3Raa2wycThvVmVnRjZYTGMyd3RSd2MxVjVmc3p6OUdXLUlmN0cyQ0w2ZGZLMG1lWU9QOU0tUHE1X1dMNjJ5V2RWMUtzeVlUR1B2OWtrSkh1azdmMGljeDBxRXc4Ykk4XzFDX25vZWdIUEVlUHMzRDFYYzJiLThjbnNaT2otUnBLOXlXYXpwb0lscmZDNWZXdUdpMENwZkNBTnZOcGRtRFpsaDM2ZnduUEVfdnRTa1YtbFItWko2RExzRG9R0gHHAkFVX3lxTE9Yd0tUcVF2b2E2bkRyRHViUGRaRzYtSFZhSGszVFFTeDBmUHdoR1dPbngtZmxRX3lCMmg2aHlKOEowQlpRNlFTTUR3X2plRklKWUxsTmhCMFV0WDcyazdmci1LSE1IWWx6d0RLRmpZSU1zUGRXdTZBZ2ZHQjFscEhxcy01NVB4S29YcEFJOEN2N1J5V1VUWnAwdnVfV1lWSFR6Z0EwMjJUNUdOSzBWbWQxRmZyRjNUQnFLZlZKSjZtdWh4VXFXeXJXTTQ4LVVUY09zaUpGZ0tvX3RJaE1FUkVBM1lCRUhBb1JIZU16UTRQLU1idExsREQyRnZNZ2FlN1JrLWhydUdwZzFabXVnQzBDVDRlOHRMT08zSUpZVlFnVkRJU0hoZ3JqT3ZDNURhVEFyMDFjMEdnb0pRWXI3NTRsRldLTno5Yw?oc=5",
@@ -123,6 +96,15 @@
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J?oc=5",
     "source": "Google News — Neuralink",
     "summary": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper&nbsp;&nbsp;Teslarati",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces - PCMag Middle East",
+    "date": "2026-12-05",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMisAFBVV95cUxPNUhmSjdyNUFDbXlEdGc4VmVycDBhTmhfVFlQSGJuOHVQaXZ2QzhDdkJNLS1SUDN5TzVwSjJoVURBbFNmR1pHS01WLUoxUHNaU2txWnN3SGxaZVV0WkNFeHNXdm5qdy04dVRMMVhHOFNKaEVndXlCLWtKWjNYX3RSenI2OVdBYVhTakUtV1NRUUJGemlVUFN4YXROX2Z2UWt3Y1h0eXFrcERUU1Boc2pTUg?oc=5",
+    "source": "Google News — Neural Startups",
+    "summary": "Bio-Drones? Russian Startup Wants to Control Pigeons With Neural Interfaces&nbsp;&nbsp;PCMag Middle East",
     "category": "neurotechnology"
   },
   {
