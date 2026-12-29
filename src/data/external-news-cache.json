@@ -1,6 +1,60 @@
 [
   {
     "type": "external",
+    "title": "Get Ready for AI in Your Brain",
+    "date": "2026-12-29",
+    "url": "hxxps://www[.]wired[.]com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "source": "Wired",
+    "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "$15M for Brain-Computer Interface Research - Technology Org",
+    "date": "2026-12-29",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMihgFBVV95cUxOaHBOeVZ6V0kyMXhPRkpfUVhzbC1OTHFvUjA1QkNzRmJ1dlBOUGp6WjRpUURfOHFNY3JoVWMzNmpuYkpLci1wNlBvTWRSSE9Odnp3WUd4ek53TlR6Z0hWM1BOck4yS0NFdy10dUs4U0tKbGxkak5kazlPYWFWZkEtaWVoRVZjQQ?oc=5",
+    "source": "Google News — BCI",
+    "summary": "$15M for Brain-Computer Interface Research&nbsp;&nbsp;Technology Org",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Neuralink Clinical Participants Steering Wheelchairs With Thought - BASENOR",
+    "date": "2026-12-29",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiogFBVV95cUxPOUstOFo0aTFNVFhOUnVPTUgyNGRoLWpWbS1BTkVWc3d4RDBvemg5UHJGN285OHY0SEFaTTZDZi1YZkVHWE9KblV6bGlaZ3hBS0NoQU5TMnRPWUhkd2thSjkzREFZa1VLUWdyMFlzY2ZKbFEwU1lhbURLX0Voc2JPQ09Nb1FabzNTajRmbllJTjJVNS1ZNHB2Y2FUdmZiUmFUNUE?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Neuralink Clinical Participants Steering Wheelchairs With Thought&nbsp;&nbsp;BASENOR",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Neuralink's First Patient Says Brain Implant Is 'Leaps and Bounds' Above Rival Assistive Tech - BigGo Finance",
+    "date": "2026-12-29",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMidkFVX3lxTE45Q2g1UTdET0w0RnpoTHpVazh2OXRkV2hSWi1qR09fUzJSZlRxODVQVENjSjJwYnRSNkVqNkFueGQ3MmkzbHFoT0RVQ1o4VEN3NHNPLWJaMGJycDZRTnRkcGFWVGkxU2gxckNVNEU1VUpBUlVGUWc?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Neuralink's First Patient Says Brain Implant Is 'Leaps and Bounds' Above Rival Assistive Tech&nbsp;&nbsp;BigGo Finance",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Decoding image categories with low-density EEG and fNIRS",
+    "date": "2026-12-29",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]43525",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.43525v1 Announce Type: new Abstract: Noninvasive brain decoding, such as classifying seen images from brain activity, is relatively well developed with functional magnetic resonance imaging",
+    "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "Gradient-Free Cross-Subject Generalization in Intracortical Motor Decoding",
+    "date": "2026-12-29",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]43560",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.43560v1 Announce Type: new Abstract: Intracortical motor decoders translate neural activity recorded by implanted electrode arrays into intended movements, restoring control of cursors or p",
+    "category": "research"
+  },
+  {
+    "type": "external",
     "title": "First Surgery for Neuralink Pivotal Trial for ALS Patients Performed at The Miami Project to Cure Paralysis at University of Miami Miller School of Medicine - University of Miami",
     "date": "2026-12-28",
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMickFVX3lxTFBzcE12VVk2dWRyVWRqSEN4VE9PRXVEU1lnbThCTEcxUHEyTDM3ai1jT3JDRlR6VmNqRXUyN18xSDF5SU5LYVNsai02TGNGT00tbDZ3YlNMMGZqeVlDaHFKTFJRZE1XeWlRaTdRd2I3SkVQZw?oc=5",
@@ -55,24 +109,6 @@
   },
   {
     "type": "external",
-    "title": "Elon Musk Says Neuralink’s Blindsight Brain Implant Is Ready for Its First Human, Pending FDA Approval - Yahoo Tech",
-    "date": "2026-12-23",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMilAFBVV95cUxPN2xKYXEyc2xxazlUaHplem9zOU5fVUFoTm5zMGZuQ0Zxemh1UGs0eU8xN2I5NDg3UWF0RDdpUlhGSTZFQWRHZVNpRmRkdnVNQ1ktam1KSnc2OHd5cDBwQ2xheTdIWXBOSUFXWkVPcDdKdjJfeHRpQThmaTEzdjBrazdrc0IwczV1UG1LTzJQVGdHdzdz?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Elon Musk Says Neuralink’s Blindsight Brain Implant Is Ready for Its First Human, Pending FDA Approval&nbsp;&nbsp;Yahoo Tech",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Potential Uses of Brain-Computer Interfaces for Military Applications - RAND",
-    "date": "2026-12-22",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiaEFVX3lxTE90X0VYckpVTHBYbVJoaUJGaFdid0c2OUlwRTNwWnJjMzNTTS11YTN3dVVBOS1vd1c4T2RPTHZxY3o2S0hMQXIxd1FnYXVWRWNwcFZkUGRGVjJYTTJ1NnZRd3o0ZHlEN3lH?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Potential Uses of Brain-Computer Interfaces for Military Applications&nbsp;&nbsp;RAND",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
     "title": "The Top 5 Biomedical Stories of 2026",
     "date": "2026-12-22",
     "url": "hxxps://spectrum[.]ieee[.]org/top-biomedical-news-2026",
@@ -87,15 +123,6 @@
     "url": "hxxps://news[.]google[.]com/rss/articles/CBMiZEFVX3lxTFB2TlMzc3RLLXpBUUVkOG9zeVBTNS1RcTRnbnQ0ZGg4YVVfNkNDN2xKYTlUOWZ4emdoWFBzYXVCZ3pLeE1uT0pqT3p6RVVGNk9ja09PaWxGejQtQnNRNDdaTV9MNHk?oc=5",
     "source": "Google News — BCI",
     "summary": "Carolina brain-computer interface research supported by $15 million NSF ‘expeditions’ grant&nbsp;&nbsp;The University of North Carolina at Chapel Hill",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Neuralink gets FDA approval for its brain implant trial - Audacy",
-    "date": "2026-12-03",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMilwFBVV95cUxPaTFzRW5FeE40UXdBb0pKVVVZbkExN2dBQkJGc2w5RXFsVUlZaUhYZTlqQzZZdS1PX09UVVdLTlFRU0czWU55bFM2MndWdWJDUFBSTkFZRTBsaHdJQ1JzZklaVUxLZDdQb3ZmMjJ5MlgzUWE5ZjcyZ3N0ZzNUdkh3ZklOWDdKS3Ywc0R0V0hFekhSTmYyZkQ4?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Neuralink gets FDA approval for its brain implant trial&nbsp;&nbsp;Audacy",
     "category": "neurotechnology"
   },
   {
@@ -118,15 +145,6 @@
   },
   {
     "type": "external",
-    "title": "The Law on Brain Technologies in Warfare Series – Neuro Hacking: LOAC Implications of Cyber Targeting Brain-Computer Interfaces - Lieber Institute West Point",
-    "date": "2026-11-24",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMipgFBVV95cUxOZ0JLUTVCcVV5REJCQnZkel9FZktDaTZnUV9aMXFPVjc4Q2NONG5OVlVINHlKSlZLV0R6VzE4OGRiUklJeUktTHdBMkd5NE9OejhmMnRoWlFTNHgzLXZLaTFpb19KTDRMTXZrWXdyNWhnOERZMzBIaU8yeVNjS0hCZlBrOVp3WDlEYk4wTHZLaHBZajdHOFpXZ3RGS3FWSGtmRkJaQ3Fn?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "The Law on Brain Technologies in Warfare Series – Neuro Hacking: LOAC Implications of Cyber Targeting Brain-Computer Interfaces&nbsp;&nbsp;Lieber Institute West Point",
-    "category": "neuroethics"
-  },
-  {
-    "type": "external",
     "title": "Can Flashing Lights Slow Alzheimer’s? Only If You Start Early",
     "date": "2026-11-17",
     "url": "hxxps://spectrum[.]ieee[.]org/40-hz-therapy-alzheimers",
@@ -142,15 +160,6 @@
     "source": "Google News — Neural Startups",
     "summary": "U.K. Startup Demonstrates Controlling Drones via Brain Signals&nbsp;&nbsp;National Defense Magazine",
     "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Could your brain data be used against you? UN calls for limits on neurotechnology - UN News",
-    "date": "2026-10-15",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiV0FVX3lxTE9jblJRel9jTXFkbHAtVGVIeFVvdlhlRF83eE0yWGd0ZzBsMUNOejJjbVA0cVU5bEJBVHBBeERWbk15VWoxY1JHWElRSmMtQUNVU2Rsb19uYw?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "Could your brain data be used against you? UN calls for limits on neurotechnology&nbsp;&nbsp;UN News",
-    "category": "neuroethics"
   },
   {
     "type": "external",
@@ -178,32 +187,5 @@
     "source": "Google News — Neural Startups",
     "summary": "Post-2000s Tsinghua doctoral student launches a \"neural interface\" startup: turning human muscle reactions into tokens&nbsp;&nbsp;36Kr",
     "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Would you trust your boss with data about your brain? California moves to regulate neurotech - CalMatters",
-    "date": "2026-08-10",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMimwFBVV95cUxNSlR3UERFeVEtdWVqVHFfR19fUldCYTB4RXFXSVBqUkFZSVgtMG1oMF9PNV9scU5VRnAtdDFobmVjeDcydWR0MXhGLU5KT2pGdERMWVFCYVpoM1B2VC1xSEt0R2tMdkxja2RaaVl3TWpEZGVaTmdTdFB4TUVLU3dMdWlPa2hqak1CUWZyeUdqMmpFbnZ4TVk0aXBucw?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "Would you trust your boss with data about your brain? California moves to regulate neurotech&nbsp;&nbsp;CalMatters",
-    "category": "neuroethics"
-  },
-  {
-    "type": "external",
-    "title": "Safeguarding Neural Data - Neurology® Journals",
-    "date": "2026-04-30",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiakFVX3lxTE1NTzE3XzVPMjd4MXB3dkZCbDRzMTNSNUpLRE96MWNaeFpuNkFhMkRaV1hDZnFBSG9hOVNPQ3dFcXhjSG5nNnd1cVdBQzg2M3c3TDlaMzU0RnNZRlZhdm1fZS1SMlg1NDhNM3c?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "Safeguarding Neural Data&nbsp;&nbsp;Neurology® Journals",
-    "category": "neuroethics"
-  },
-  {
-    "type": "external",
-    "title": "When Thought Becomes Data: The MIND Act and the Coming Debate Over Neurotechnology - CSIS | Center for Strategic and International Studies",
-    "date": "2025-11-04",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMipgFBVV95cUxPanNMOEN0Yy16RElvSXJjMk4zR25qd2tGQXhDZDI2cmo0Yk5kSmZNQXJfSnhQb0tOdUJUY3BOQlc0akVlOGZ5aGpBekVWd0NNV1R6enN5Q0RVRnFKX2JhSWRuVVA2MUNkNHJOd0k4NjRLdjZtVUxkZlluWFVUNU0zN21VajFiOW9Udl9aTjhTQ1dkSEphZTAtWVR5MU5ZalQySDdJWTFB?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "When Thought Becomes Data: The MIND Act and the Coming Debate Over Neurotechnology&nbsp;&nbsp;CSIS | Center for Strategic and International Studies",
-    "category": "neuroethics"
   }
 ]
