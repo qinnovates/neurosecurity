@@ -1,7 +1,7 @@
 {
   "$schema": "automation-registry",
   "description": "Central registry of all automation, workflows, triggers, and scheduled tasks in the qinnovate project.",
-  "last_updated": "2026-12-29T05:38:18.047Z",
+  "last_updated": "2026-12-30T04:38:12.180Z",
   "entries": [
     {
       "id": "gh-deploy",
@@ -73,7 +73,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/update-news.yml",
       "status": "active",
-      "last_triggered": "2026-12-29T00:49:31Z",
+      "last_triggered": "2026-12-29T22:30:21Z",
       "last_status": "success",
       "dependencies": [
         "scripts/fetch-news.mjs"
@@ -580,7 +580,7 @@
       "type": "github_action",
       "source_file": ".github/workflows/update-registry.yml",
       "status": "active",
-      "last_triggered": "2026-12-29T05:37:58Z",
+      "last_triggered": "2026-12-30T04:37:55Z",
       "last_status": "unknown",
       "dependencies": [
         "scripts/update-automation-registry.mjs",
