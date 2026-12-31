@@ -1,6 +1,24 @@
 [
   {
     "type": "external",
+    "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
+    "date": "2026-12-31",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]47243",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.47243v1 Announce Type: new Abstract: Brain foundation models (BFMs) learn general representations of brain structure and function from vast collections of scans and recordings. By design, a",
+    "category": "research"
+  },
+  {
+    "type": "external",
+    "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+    "date": "2026-12-31",
+    "url": "hxxps://arxiv[.]org/abs/2612[.]48753",
+    "source": "arXiv Neuroscience",
+    "summary": "arXiv:2612.48753v1 Announce Type: new Abstract: Deep neural networks have emerged as powerful models of human cortical representation, and comparing their predictions with brain responses promises to ",
+    "category": "research"
+  },
+  {
+    "type": "external",
     "title": "Job titles of the future: Neural implant trainer",
     "date": "2026-12-30",
     "url": "hxxps://www[.]technologyreview[.]com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
@@ -10,48 +28,12 @@
   },
   {
     "type": "external",
-    "title": "Brain-Computer Interface Industry Cooling Down: Key Focus Areas for the Coming Year - 36Kr",
+    "title": "Neuralink Co-Founder: Wealthy Patients Overcome Health Barriers - Yahoo",
     "date": "2026-12-30",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiU0FVX3lxTE12N0FlaHE5V2g3dWFXaWxiRTlpYmFMSDJNTzVWSWFRUDRrMmhzN1AyWkZWekRWb0YzaFhDdDAtMW1GS0pKTUdRRW1jeHQwaFBELWQ0?oc=5",
-    "source": "Google News — BCI",
-    "summary": "Brain-Computer Interface Industry Cooling Down: Key Focus Areas for the Coming Year&nbsp;&nbsp;36Kr",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Neuralink Participant Paralyzed 20 Years Creates Art With Her Mind - BASENOR",
-    "date": "2026-12-30",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiowFBVV95cUxPLVhQY0dZVjUwOFFtZnVmTGFfU1hzdVlpdGJWeDdBTlQzYTNsbHl6RUZxVmx3WXZFSmpYUThpa3dJSXVObFlFc1FXY2V6SXJEUjJzd1JfM2tjOWR2ZWxNTXR4aVhka0lOeWRIY1RacEVXNEoydF9ZLVg3LWNLZENDVGR2cDRLdjJmbmp2cEtkd0kxUGlXWmRMRG9DdWlKUmNWUUow?oc=5",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMinAFBVV95cUxOQzJxWnNhTE9JRjhFYWVnUFRZTXk2d3dfcHdmTERfek1iTmtxU2ZWMGpUblBKU3FFWjhZaFNMQWlLaG5tdHZ0b3pleUJuRVRrWVdjeURzOE5SbGdnVktHUlhpRnBoQjdPUFhMV2dwaDNITGItYmhlRXFJa0tZc3JUQTN2RDVXOWNGamgxTGNBczhJM0Y0SzRDTHh4U2M?oc=5",
     "source": "Google News — Neuralink",
-    "summary": "Neuralink Participant Paralyzed 20 Years Creates Art With Her Mind&nbsp;&nbsp;BASENOR",
+    "summary": "Neuralink Co-Founder: Wealthy Patients Overcome Health Barriers&nbsp;&nbsp;Yahoo",
     "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "Merging Humans With Artificial Intelligence: Neuralink’s Brain Interface Push - Bitcoin Foundation",
-    "date": "2026-12-30",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMitAFBVV95cUxQTC1SNjlZckg1NDM2UVJYODdpdlhhTVhBamloWmczQnBGWlpJamcwMkdfMnpDdnI3bUM2TDhUdklCV1BTRkRiaF9UbXVmbGlGNXl0aXcwVTVkNjhpNFVlVGJFbjVENEZ4eG03VFpYNG9MdFliWnB5a1RBQVhHSFNnZ056SHUxQTd1NjU2TUdJQjlNcmlEV19SSDhGdURxQlR3UVg2bEhYQl84TW5fRElyNHJtVEk?oc=5",
-    "source": "Google News — Neuralink",
-    "summary": "Merging Humans With Artificial Intelligence: Neuralink’s Brain Interface Push&nbsp;&nbsp;Bitcoin Foundation",
-    "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding",
-    "date": "2026-12-30",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]46501",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.46501v1 Announce Type: new Abstract: Cortical neurons can transmit fast changing signals efficiently and faithfully at the level of cortical populations. Experiments have firmly established",
-    "category": "research"
-  },
-  {
-    "type": "external",
-    "title": "Content and context in a computational model of cortical hierarchy",
-    "date": "2026-12-30",
-    "url": "hxxps://arxiv[.]org/abs/2612[.]46620",
-    "source": "arXiv Neuroscience",
-    "summary": "arXiv:2612.46620v1 Announce Type: new Abstract: How can cortical areas with a similar internal organisation perform such different computations? We develop a model in which a cortical area consists of",
-    "category": "research"
   },
   {
     "type": "external",
@@ -91,11 +73,11 @@
   },
   {
     "type": "external",
-    "title": "Tether Evo’s latest research addresses one of the biggest challenges in brain-computer interfaces - TechCrunch",
-    "date": "2026-12-24",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMi0AFBVV95cUxPYW9udFBiLWFEWGZfVVVxcFUxVHFuX1hRWDIyNzZLSENPSEtsX2JCQjZYd2J2eDByQXh3SEZlY1RvQV9lbW5FVnZEVE5DaG9md2pTVEhnd01UY29zUFNBWk9xeEpHNnQzM0VCY0g0cnYydF9qajQtZFM1QmNvaWVSTjJqTTgwdmhNaEtqVzl3ZmVjeDktYXBIcFM2LUQ5LTVsa0dQbldtRWpSSGI2cEhNYnRzNUlvV3RiLVp1QUlndVQ2RXBzaEJqMVZTZnVyOFZX?oc=5",
+    "title": "Potential Uses of Brain-Computer Interfaces for Military Applications - RAND",
+    "date": "2026-12-22",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiaEFVX3lxTE90X0VYckpVTHBYbVJoaUJGaFdid0c2OUlwRTNwWnJjMzNTTS11YTN3dVVBOS1vd1c4T2RPTHZxY3o2S0hMQXIxd1FnYXVWRWNwcFZkUGRGVjJYTTJ1NnZRd3o0ZHlEN3lH?oc=5",
     "source": "Google News — BCI",
-    "summary": "Tether Evo’s latest research addresses one of the biggest challenges in brain-computer interfaces&nbsp;&nbsp;TechCrunch",
+    "summary": "Potential Uses of Brain-Computer Interfaces for Military Applications&nbsp;&nbsp;RAND",
     "category": "neurotechnology"
   },
   {
@@ -127,21 +109,39 @@
   },
   {
     "type": "external",
+    "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind - Science Daily",
+    "date": "2026-12-02",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMib0FVX3lxTE0wOWtQMVQxT0ZzclhVMzk1dU82RTYyWEgxMERWNGhqMUR0MFRvMjlSanVVWFd6NElFekxnc0tqN1lvT282cVVGb3pOY1JCWURCQkdmRThHblRyS0Y1SmRxVGlJX0RBUm0wZTc2dm1jaw?oc=5",
+    "source": "Google News — BCI",
+    "summary": "Yale scientists develop brain-computer interface that lets you play video games with your mind&nbsp;&nbsp;Science Daily",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race - WIRED",
+    "date": "2026-12-01",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMiigFBVV95cUxQa2szSlczeEg3bDQwd2paNlhmU0dIblpObEI0X0oxRDFyemNaWi1LSmNOLXBsd3g2SDI4N3VpdFM4MVVXQVFqc2lheXoxV2Jpd2pTVFAzWGlCUG15bm5CaGtvN2lDdzFrUFNkaEozTkVxbTFWc0JWdzJzZU54M01vb01TUzRQQ3RWTmc?oc=5",
+    "source": "Google News — Neuralink",
+    "summary": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race&nbsp;&nbsp;WIRED",
+    "category": "neurotechnology"
+  },
+  {
+    "type": "external",
+    "title": "The Law on Brain Technologies in Warfare Series - Still Human? BCI Technologies and Human Rights Law - Lieber Institute West Point",
+    "date": "2026-11-30",
+    "url": "hxxps://news[.]google[.]com/rss/articles/CBMigAFBVV95cUxNVjcwZUN3ZVJmOGZoYXJPcWVQZjRnSVRkWFJWR283Y3FKZzF6MUhwejRDT0MySzRHejFmaGE3dlpaVlhURVdHQmdCSXVKc1d5MDJ1TFV1dC1lU1ZnV1lqRV90LThZU1ZRMTI2TUFGQXpKQVNFbHlCYnprMU1xU3BsSA?oc=5",
+    "source": "Google News — MIND Act",
+    "summary": "The Law on Brain Technologies in Warfare Series - Still Human? BCI Technologies and Human Rights Law&nbsp;&nbsp;Lieber Institute West Point",
+    "category": "neuroethics"
+  },
+  {
+    "type": "external",
     "title": "Conductive Dyes Could Turn Hair Into EEG Electrodes",
     "date": "2026-11-25",
     "url": "hxxps://spectrum[.]ieee[.]org/hair-dye-eeg-electroencephalography",
     "source": "IEEE Spectrum",
     "summary": "The most common way to analyze brain signals, electroencephalography (EEG), requires sticking electrodes onto the scalp to detect electrical activity. However, a person’s hair can hinder electrode-ski",
     "category": "neurotechnology"
-  },
-  {
-    "type": "external",
-    "title": "The Law on Brain Technologies in Warfare Series – Neuro Hacking: LOAC Implications of Cyber Targeting Brain-Computer Interfaces - Lieber Institute West Point",
-    "date": "2026-11-24",
-    "url": "hxxps://news[.]google[.]com/rss/articles/CBMipgFBVV95cUxOZ0JLUTVCcVV5REJCQnZkel9FZktDaTZnUV9aMXFPVjc4Q2NONG5OVlVINHlKSlZLV0R6VzE4OGRiUklJeUktTHdBMkd5NE9OejhmMnRoWlFTNHgzLXZLaTFpb19KTDRMTXZrWXdyNWhnOERZMzBIaU8yeVNjS0hCZlBrOVp3WDlEYk4wTHZLaHBZajdHOFpXZ3RGS3FWSGtmRkJaQ3Fn?oc=5",
-    "source": "Google News — MIND Act",
-    "summary": "The Law on Brain Technologies in Warfare Series – Neuro Hacking: LOAC Implications of Cyber Targeting Brain-Computer Interfaces&nbsp;&nbsp;Lieber Institute West Point",
-    "category": "neuroethics"
   },
   {
     "type": "external",
